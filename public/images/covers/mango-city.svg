@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" role="img" aria-label="Mango City">
+<rect width="1400" height="900" fill="#dbe6da"/>
+<g><path d="M120 520 C 300 380, 440 640, 640 470 S 980 380, 1180 520" fill="none" stroke="#123a2e" stroke-width="22" stroke-linecap="round" opacity="0.8"/><path d="M180 300 C 380 200, 520 360, 760 290 S 1020 220, 1180 300" fill="none" stroke="#123a2e" stroke-width="14" stroke-linecap="round" opacity="0.5"/>
+<circle cx="180" cy="250" r="18" fill="#ff9f1c" stroke="#123a2e" stroke-width="6"/><circle cx="353" cy="381" r="26" fill="#f6efe2" stroke="#123a2e" stroke-width="6"/><circle cx="526" cy="512" r="34" fill="#f6efe2" stroke="#123a2e" stroke-width="6"/><circle cx="699" cy="263" r="18" fill="#ff9f1c" stroke="#123a2e" stroke-width="6"/><circle cx="872" cy="394" r="26" fill="#f6efe2" stroke="#123a2e" stroke-width="6"/><circle cx="1045" cy="525" r="34" fill="#f6efe2" stroke="#123a2e" stroke-width="6"/></g>
+<text x="96" y="806" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="58" fill="#123a2e" letter-spacing="-1.5">Mango City</text>
+<text x="98" y="850" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#123a2e" opacity="0.75">London venues · shares · daily tick</text>
+</svg>

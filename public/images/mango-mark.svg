@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Dirty Mangotini mark">
+<defs><radialGradient id="g" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#ffc45a"/><stop offset="0.55" stop-color="#ff7a1a"/><stop offset="1" stop-color="#e0442a"/></radialGradient></defs>
+<rect width="800" height="1000" fill="#f0e4d6"/>
+<ellipse cx="400" cy="470" rx="250" ry="310" transform="rotate(-18 400 470)" fill="url(#g)"/>
+<path d="M470 190 C 520 120, 610 100, 670 120 C 640 180, 570 230, 500 228 Z" fill="#2f5a3e"/>
+<path d="M520 160 C 560 140, 610 128, 650 132" fill="none" stroke="#1e3e2a" stroke-width="10" stroke-linecap="round"/>
+<text x="400" y="500" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="86" fill="#141311" letter-spacing="-4">&lt;M/&gt;</text>
+<text x="400" y="900" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="42" fill="#141311" letter-spacing="2">DIRTY MANGOTINI</text>
+<text x="400" y="946" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#141311" opacity="0.65">data · dashboards · apps</text>
+</svg>
