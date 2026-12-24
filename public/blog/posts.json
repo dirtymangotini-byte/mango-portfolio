@@ -3,20 +3,34 @@
     "slug": "2026-12-24",
     "date": "2026-12-24",
     "title": "Thursday, 24 December 2026: daily brief",
-    "dek": "Today's brief covers 12 new app releases from Mango's GitHub repositories and 6 AI items from public feeds. Every item links to its source.",
+    "dek": "Today's brief covers 12 new app releases from Mango's GitHub repositories and 8 AI items from public feeds and 8 research picks from Hacker News and arXiv. Every item links to its source.",
     "kind": "mixed",
-    "intro": "Today's brief covers 12 new app releases from Mango's GitHub repositories and 6 AI items from public feeds. Every item links to its source.",
+    "intro": "Today's brief covers 12 new app releases from Mango's GitHub repositories and 8 AI items from public feeds and 8 research picks from Hacker News and arXiv. Every item links to its source.",
     "sections": [
       {
         "heading": "App updates",
         "intro": "New versions published to GitHub Releases. Each entry links to the release and its files.",
         "items": [
           {
+            "title": "Second Brain 0.4.0 released",
+            "meta": "Second Brain · v0.4.0 · 15:05 UK time",
+            "url": "https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.4.0",
+            "source": "GitHub Releases",
+            "text": "Files: second-brain-0.4.0-debug.apk.",
+            "bullets": [
+              "Meaning search on the phone: find notes by meaning, not only by their words. The bundled embedding model runs on this phone with no key and no download. Search now shows whether it is in Keyword mode or Meaning mode.…",
+              "Gradual meaning index: the app builds the index in small background batches on this phone. The Search screen says plainly how many notes are indexed and how many are not indexed yet, so a partial index never looks…",
+              "Optional on-device model: AI entry (Brain dump) and AI retrieval (Ask your notes) can now work with no key at all. Pick \"On this phone (no key)\" in AI settings. It splits a brain dump on the phone and answers notes…",
+              "Honest fallback: if a phone reports low memory and cannot run the on-device model, the app says so plainly and falls back to your own key or the no-key local options. Your own-key provider settings, encrypted key, Test…",
+              "Review screen: one place to clear the backlog. It groups tasks now due (today or overdue), open loops (open tasks with no due date), stale notes (active notes not changed for 30 days or more) and notes left in the…"
+            ]
+          },
+          {
             "title": "Story Forge v0.3.0 released",
-            "meta": "Story Forge · v0.3.0 · updated 11:47 UK time",
+            "meta": "Story Forge · v0.3.0 · 11:47 UK time",
             "url": "https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.3.0",
             "source": "GitHub Releases",
-            "text": "",
+            "text": "Files: story-forge-0.3.0-debug.apk.",
             "bullets": [
               "Scene and sequel planner: plan a chapter or scene with scene goal, conflict, and setback, then sequel reaction, dilemma, and decision.",
               "Try-fail cycles: track attempts toward a goal and their outcomes. The app counts the fails before the win and flags a goal that is won too easily.",
@@ -26,11 +40,51 @@
             ]
           },
           {
+            "title": "Story Forge v0.2.0 released",
+            "meta": "Story Forge · v0.2.0 · 03:50 UK time",
+            "url": "https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.2.0",
+            "source": "GitHub Releases",
+            "text": "Files: story-forge-0.2.0-debug.apk.",
+            "bullets": [
+              "In-app updates: check GitHub Releases, see the installed version and build, read what changed, download the APK, check its package, version, and signing key, then open the Android installer. One quiet check a day.",
+              "Beat sheets: pick a structure template, rename, reorder, or skip beats, map beats to chapters, and use each beat's plain-English purpose in the chapter-purpose check.",
+              "Continuity check: lists open bible notes and summary threads, flags chapter purposes not tied to an arc goal or beat, and flags promise sentences with no payoff yet. Uses your own text only."
+            ]
+          },
+          {
+            "title": "Second Brain 0.3.0 released",
+            "meta": "Second Brain · v0.3.0 · 03:38 UK time",
+            "url": "https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.3.0",
+            "source": "GitHub Releases",
+            "text": "Files: second-brain-0.3.0-debug.apk.",
+            "bullets": [
+              "AI provider settings with your own key: choose OpenAI-compatible, Anthropic Claude or Google Gemini, then enter a base URL, model name and your own API key. No provider is set by default and AI is off until you add a…",
+              "Your key is encrypted with Android Keystore (AES-256-GCM) and stays only on this phone. It never goes into plain preferences, exports, JSON backups or logs. Test connection says plainly whether the key and model…",
+              "Brain dump: paste a messy stream of thought. AI proposes separate notes, tasks with dates, tags and links to existing notes by title. A confirm screen lets you edit, drop or keep every proposal; nothing is saved until…",
+              "Ask your notes: the context pack is built on the phone from local search results inside a token budget. Preview exactly what is sent. Answers must cite your notes and show tappable sources. If your notes do not cover…",
+              "Plain errors for a bad key, wrong base URL, rate limit, no network and model not found."
+            ]
+          },
+          {
+            "title": "Second Brain 0.2.0 released",
+            "meta": "Second Brain · v0.2.0 · 02:50 UK time",
+            "url": "https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.2.0",
+            "source": "GitHub Releases",
+            "text": "Files: second-brain-0.2.0-debug.apk.",
+            "bullets": [
+              "Wiki links: type [[ in a note to get title suggestions, open a linked note, or create a note for an unresolved link. Links keep the target note ID, so they still work after a rename.",
+              "Backlinks: each note lists the notes that link to it, and each one opens.",
+              "Share text or a link from another app straight into the Inbox. Shared pages are not fetched.",
+              "Home screen widget and Quick Settings tile for Quick capture.",
+              "On-device Voice memo in the editor: Android's on-device English speech recogniser adds text to the note. No cloud speech fallback."
+            ]
+          },
+          {
             "title": "Willow Period Tracker 1.8.0 released",
-            "meta": "Willow Period Tracker · v1.8.0 · updated 09:46 UK time",
+            "meta": "Willow Period Tracker · v1.8.0 · 02:43 UK time",
             "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.8.0",
             "source": "GitHub Releases",
-            "text": "",
+            "text": "Files: willow-1.8.0-debug.apk.",
             "bullets": [
               "Pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak.",
               "Contraception renewals: add an implant, IUD or coil, injection, patch or ring with the date it needs renewing, and get a reminder 7 days before. Willow never guesses how long a method lasts.",
@@ -40,43 +94,11 @@
             ]
           },
           {
-            "title": "Story Forge v0.2.0 released",
-            "meta": "Story Forge · v0.2.0 · updated 03:52 UK time",
-            "url": "https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.2.0",
-            "source": "GitHub Releases",
-            "text": "",
-            "bullets": [
-              "In-app updates: check GitHub Releases, see the installed version and build, read what changed, download the APK, check its package, version, and signing key, then open the Android installer. One quiet check a day.",
-              "Beat sheets: pick a structure template, rename, reorder, or skip beats, map beats to chapters, and use each beat's plain-English purpose in the chapter-purpose check.",
-              "Continuity check: lists open bible notes and summary threads, flags chapter purposes not tied to an arc goal or beat, and flags promise sentences with no payoff yet. Uses your own text only."
-            ]
-          },
-          {
-            "title": "Second Brain 0.3.0 released",
-            "meta": "Second Brain · v0.3.0 · updated 03:38 UK time",
-            "url": "https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.3.0",
-            "source": "GitHub Releases",
-            "text": "",
-            "bullets": [
-              "Second Brain 0.3.0 adds an AI layer that uses your own key."
-            ]
-          },
-          {
-            "title": "Second Brain 0.2.0 released",
-            "meta": "Second Brain · v0.2.0 · updated 02:50 UK time",
-            "url": "https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.2.0",
-            "source": "GitHub Releases",
-            "text": "",
-            "bullets": [
-              "Second Brain 0.2.0 adds faster capture and connections."
-            ]
-          },
-          {
             "title": "Story Forge v0.1.0 released",
-            "meta": "Story Forge · v0.1.0 · updated 02:15 UK time",
+            "meta": "Story Forge · v0.1.0 · 02:15 UK time",
             "url": "https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.1.0",
             "source": "GitHub Releases",
-            "text": "",
+            "text": "Files: story-forge-0.1.0-debug.apk.",
             "bullets": [
               "Offline-first story workspace with Overview, Bible, Arcs, and Chapters tabs.",
               "Bring-your-own-key AI providers: OpenAI-compatible, Anthropic, and Gemini, with keys encrypted by Android Keystore.",
@@ -85,11 +107,24 @@
             ]
           },
           {
+            "title": "Second Brain 0.1.0 released",
+            "meta": "Second Brain · v0.1.0 · 01:58 UK time",
+            "url": "https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.1.0",
+            "source": "GitHub Releases",
+            "text": "Files: second-brain-0.1.0-debug.apk.",
+            "bullets": [
+              "First standalone release: a private, phone-first notebook with Quick capture and an Inbox, notes with tags, pin and archive, checklist tasks with due dates, a daily note and full-text search.",
+              "Exports as Markdown zip, plain-text zip or a JSON backup, with a restore preview and a local safety copy.",
+              "Local Room database, no account, no analytics, no server of ours and no Firebase. Android backup and device transfer are off.",
+              "In-app updater against this app's own GitHub Releases: one APK per version, a tag v , an android-latest catch-up page, and an APK package and signature check before Android's installer opens."
+            ]
+          },
+          {
             "title": "Willow Period Tracker 1.7.0 released",
-            "meta": "Willow Period Tracker · v1.7.0 · updated 02:05 UK time",
+            "meta": "Willow Period Tracker · v1.7.0 · 01:21 UK time",
             "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.7.0",
             "source": "GitHub Releases",
-            "text": "",
+            "text": "Files: willow-1.7.0-debug.apk.",
             "bullets": [
               "One continuous calendar you can scroll through months, with sticky month headers, a Month/Year switch and a Today jump.",
               "Earlier months without a logged period show the estimated period, fertile window and ovulation days. Recorded days always win, and no estimates appear when the forecast is refused.",
@@ -98,21 +133,11 @@
             ]
           },
           {
-            "title": "Second Brain 0.1.0 released",
-            "meta": "Second Brain · v0.1.0 · updated 01:58 UK time",
-            "url": "https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.1.0",
-            "source": "GitHub Releases",
-            "text": "",
-            "bullets": [
-              "Second Brain 0.1.0 is the first phone-first notebook build."
-            ]
-          },
-          {
             "title": "Willow Period Tracker 1.6.0 released",
-            "meta": "Willow Period Tracker · v1.6.0 · updated 00:01 UK time",
+            "meta": "Willow Period Tracker · v1.6.0 · 23:30 UK time",
             "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.6.0",
             "source": "GitHub Releases",
-            "text": "",
+            "text": "Files: willow-1.6.0-debug.apk.",
             "bullets": [
               "The database on the phone is now encrypted, with a random key sealed by the Android keystore. Installs from 1.5.4 or earlier are converted in place and keep every row.",
               "Screenshot and app-switcher blocking switch, on by default.",
@@ -122,10 +147,10 @@
           },
           {
             "title": "Willow Period Tracker 1.5.4 released",
-            "meta": "Willow Period Tracker · v1.5.4 · updated 22:37 UK time",
+            "meta": "Willow Period Tracker · v1.5.4 · 21:59 UK time",
             "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.5.4",
             "source": "GitHub Releases",
-            "text": "",
+            "text": "Files: willow-1.5.4-debug.apk.",
             "bullets": [
               "New cycle insight cards on Patterns and a clinician summary you can share as text or as a one-page PDF.",
               "A new Privacy and lock settings group with an optional app lock and a plain privacy page.",
@@ -135,27 +160,16 @@
           },
           {
             "title": "Willow Period Tracker 1.5.3 released",
-            "meta": "Willow Period Tracker · v1.5.3 · updated 21:04 UK time",
+            "meta": "Willow Period Tracker · v1.5.3 · 20:51 UK time",
             "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.5.3",
             "source": "GitHub Releases",
-            "text": "",
+            "text": "Files: willow-1.5.3-debug.apk.",
             "bullets": [
               "A calmer Today screen with one main log button and a shorter header.",
               "A Reminders card with one switch per reminder and quiet hours.",
               "The Charts tab with Your cycles inside it.",
               "A quick log with one-tap flow buttons and Undo.",
               "Settings organised into short groups."
-            ]
-          },
-          {
-            "title": "Willow Period Tracker 1.5.2 released",
-            "meta": "Willow Period Tracker · v1.5.2 · updated 20:05 UK time",
-            "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.5.2",
-            "source": "GitHub Releases",
-            "text": "",
-            "bullets": [
-              "Every month in the calendar now shows all logged history for its own dates, including months before the latest period.",
-              "Past months show flow levels, spotting, symptoms, moods and other logs."
             ]
           }
         ]
@@ -165,6 +179,34 @@
         "intro": "Recent items from public AI lab and publication feeds, newest first. The text after each headline is the feed's own summary.",
         "items": [
           {
+            "title": "Why tech made us feel insane this year",
+            "meta": "TechCrunch AI · 2026-12-24",
+            "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+            "source": "TechCrunch AI",
+            "text": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+          },
+          {
+            "title": "How Claude Codes creator Boris Cherny changed the way he works with his own tool",
+            "meta": "The Decoder · 2026-12-24",
+            "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+            "source": "The Decoder",
+            "text": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic,…"
+          },
+          {
+            "title": "Popular to-do app Things now works with ChatGPT and Claude",
+            "meta": "TechCrunch AI · 2026-12-24",
+            "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+            "source": "TechCrunch AI",
+            "text": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+          },
+          {
+            "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+            "meta": "The Verge · 2026-12-24",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+            "source": "The Verge",
+            "text": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained…"
+          },
+          {
             "title": "The night sky is not your server farm",
             "meta": "The Verge · 2026-12-24",
             "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
@@ -172,52 +214,100 @@
             "text": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data…"
           },
           {
-            "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-            "meta": "The Verge · 2026-12-24",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-            "source": "The Verge",
-            "text": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they…"
+            "title": "Gemini Helium for cyber is Googles latest AI model for cyber defense",
+            "meta": "The Decoder · 2026-12-24",
+            "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+            "source": "The Decoder",
+            "text": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the…"
           },
           {
-            "title": "AI is giving people an extreme case of future shock",
-            "meta": "MIT Technology Review · 2026-12-24",
-            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-            "source": "MIT Technology Review",
-            "text": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time,…"
+            "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+            "meta": "The Decoder · 2026-12-24",
+            "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+            "source": "The Decoder",
+            "text": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold…"
           },
           {
-            "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-            "meta": "Ars Technica · 2026-12-23",
-            "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-            "source": "Ars Technica",
-            "text": "Without good prompts, AI writes too many words too quickly."
+            "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+            "meta": "Wired AI · 2026-12-24",
+            "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+            "source": "Wired AI",
+            "text": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger."
+          }
+        ]
+      },
+      {
+        "heading": "Research picks",
+        "intro": "Recent AI and machine learning items from Hacker News and arXiv, newest first. Each entry links to its source or discussion.",
+        "items": [
+          {
+            "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+            "meta": "Hacker News · 2026-12-24",
+            "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+            "source": "Hacker News",
+            "text": "HN discussion with 464 comments."
           },
           {
-            "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-            "meta": "Ars Technica · 2026-12-23",
-            "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-            "source": "Ars Technica",
-            "text": "Feared China crackdown on rare earths could slow chip production globally."
+            "title": "Pretraining-free End-to-End Blind Guitar Effect Cloning via Hyper-Networks",
+            "meta": "arXiv cs.LG · 2026-12-24",
+            "url": "https://arxiv.org/abs/2612.34637",
+            "source": "arXiv cs.LG",
+            "text": "arXiv:2612.34637v2 Announce Type: replace-cross Abstract: Guitar effects shape the sound of electric guitars and have played an important role in many genres of popular music. Automatically…"
           },
           {
-            "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don't see it.",
-            "meta": "MIT Technology Review · 2026-12-23",
-            "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-            "source": "MIT Technology Review",
-            "text": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez…"
+            "title": "Transformers Are Hard for Machines, Not Only for Circuits",
+            "meta": "arXiv cs.LG · 2026-12-24",
+            "url": "https://arxiv.org/abs/2612.33089",
+            "source": "arXiv cs.LG",
+            "text": "arXiv:2612.33089v2 Announce Type: replace-cross Abstract: Saha, Xu, Ye, and Yu construct a transformer that no extended arithmetic circuit computes in fewer than $LH \\cdot N^{\\omega - o(1)} - O(LH…"
+          },
+          {
+            "title": "Neural Deformable Optimizer",
+            "meta": "arXiv cs.LG · 2026-12-24",
+            "url": "https://arxiv.org/abs/2612.31513",
+            "source": "arXiv cs.LG",
+            "text": "arXiv:2612.31513v2 Announce Type: replace-cross Abstract: We introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for deformables simulation. It is capable of iteratively…"
+          },
+          {
+            "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+            "meta": "arXiv cs.LG · 2026-12-24",
+            "url": "https://arxiv.org/abs/2612.30107",
+            "source": "arXiv cs.LG",
+            "text": "arXiv:2612.30107v2 Announce Type: replace-cross Abstract: Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We…"
+          },
+          {
+            "title": "Gannet: Energy Efficient Full-Batch GCN Training on Multi-SLR FPGAs",
+            "meta": "arXiv cs.LG · 2026-12-24",
+            "url": "https://arxiv.org/abs/2612.12701",
+            "source": "arXiv cs.LG",
+            "text": "arXiv:2612.12701v2 Announce Type: replace-cross Abstract: Graph Neural Networks (GNNs) have been immensely successful in social network analytics, molecular property prediction, etc. However, GNN…"
+          },
+          {
+            "title": "What a recurrent neural population must preserve to remember",
+            "meta": "arXiv cs.LG · 2026-12-24",
+            "url": "https://arxiv.org/abs/2612.10343",
+            "source": "arXiv cs.LG",
+            "text": "arXiv:2612.10343v3 Announce Type: replace-cross Abstract: Understanding how biological and artificial networks use information requires knowing which changes in neural activity affect behaviour.…"
+          },
+          {
+            "title": "Similarity-covariant Gaussian derivative residual networks for joint generalisation over scales and image orientations",
+            "meta": "arXiv cs.LG · 2026-12-24",
+            "url": "https://arxiv.org/abs/2612.05922",
+            "source": "arXiv cs.LG",
+            "text": "arXiv:2612.05922v2 Announce Type: replace-cross Abstract: Regular non-covariant deep networks often fail to recognise objects at scales and for orientations that are not spanned by the training data.…"
           }
         ]
       }
     ],
     "sources": [
       {
-        "title": "Story Forge v0.3.0",
-        "url": "https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.3.0",
+        "title": "Second Brain v0.4.0",
+        "url": "https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.4.0",
         "source": "GitHub Releases"
       },
       {
-        "title": "Willow Period Tracker v1.8.0",
-        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.8.0",
+        "title": "Story Forge v0.3.0",
+        "url": "https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.3.0",
         "source": "GitHub Releases"
       },
       {
@@ -236,18 +326,23 @@
         "source": "GitHub Releases"
       },
       {
+        "title": "Willow Period Tracker v1.8.0",
+        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.8.0",
+        "source": "GitHub Releases"
+      },
+      {
         "title": "Story Forge v0.1.0",
         "url": "https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.1.0",
         "source": "GitHub Releases"
       },
       {
-        "title": "Willow Period Tracker v1.7.0",
-        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.7.0",
+        "title": "Second Brain v0.1.0",
+        "url": "https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.1.0",
         "source": "GitHub Releases"
       },
       {
-        "title": "Second Brain v0.1.0",
-        "url": "https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.1.0",
+        "title": "Willow Period Tracker v1.7.0",
+        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.7.0",
         "source": "GitHub Releases"
       },
       {
@@ -266,9 +361,28 @@
         "source": "GitHub Releases"
       },
       {
-        "title": "Willow Period Tracker v1.5.2",
-        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.5.2",
-        "source": "GitHub Releases"
+        "title": "Why tech made us feel insane this year",
+        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "source": "TechCrunch AI",
+        "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+      },
+      {
+        "title": "How Claude Codes creator Boris Cherny changed the way he works with his own tool",
+        "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+        "source": "The Decoder",
+        "feed": "https://the-decoder.com/feed/"
+      },
+      {
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "source": "TechCrunch AI",
+        "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+      },
+      {
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "source": "The Verge",
+        "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
       {
         "title": "The night sky is not your server farm",
@@ -277,34 +391,70 @@
         "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
       {
-        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-        "source": "The Verge",
-        "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+        "title": "Gemini Helium for cyber is Googles latest AI model for cyber defense",
+        "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+        "source": "The Decoder",
+        "feed": "https://the-decoder.com/feed/"
       },
       {
-        "title": "AI is giving people an extreme case of future shock",
-        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-        "source": "MIT Technology Review",
-        "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed/"
+        "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+        "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+        "source": "The Decoder",
+        "feed": "https://the-decoder.com/feed/"
       },
       {
-        "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-        "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-        "source": "Ars Technica",
-        "feed": "https://arstechnica.com/ai/feed/"
+        "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+        "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+        "source": "Wired AI",
+        "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
       },
       {
-        "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-        "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-        "source": "Ars Technica",
-        "feed": "https://arstechnica.com/ai/feed/"
+        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "source": "Hacker News",
+        "feed": "https://news.ycombinator.com/"
       },
       {
-        "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don't see it.",
-        "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-        "source": "MIT Technology Review",
-        "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed/"
+        "title": "Pretraining-free End-to-End Blind Guitar Effect Cloning via Hyper-Networks",
+        "url": "https://arxiv.org/abs/2612.34637",
+        "source": "arXiv cs.LG",
+        "feed": "https://rss.arxiv.org/rss/cs.LG"
+      },
+      {
+        "title": "Transformers Are Hard for Machines, Not Only for Circuits",
+        "url": "https://arxiv.org/abs/2612.33089",
+        "source": "arXiv cs.LG",
+        "feed": "https://rss.arxiv.org/rss/cs.LG"
+      },
+      {
+        "title": "Neural Deformable Optimizer",
+        "url": "https://arxiv.org/abs/2612.31513",
+        "source": "arXiv cs.LG",
+        "feed": "https://rss.arxiv.org/rss/cs.LG"
+      },
+      {
+        "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+        "url": "https://arxiv.org/abs/2612.30107",
+        "source": "arXiv cs.LG",
+        "feed": "https://rss.arxiv.org/rss/cs.LG"
+      },
+      {
+        "title": "Gannet: Energy Efficient Full-Batch GCN Training on Multi-SLR FPGAs",
+        "url": "https://arxiv.org/abs/2612.12701",
+        "source": "arXiv cs.LG",
+        "feed": "https://rss.arxiv.org/rss/cs.LG"
+      },
+      {
+        "title": "What a recurrent neural population must preserve to remember",
+        "url": "https://arxiv.org/abs/2612.10343",
+        "source": "arXiv cs.LG",
+        "feed": "https://rss.arxiv.org/rss/cs.LG"
+      },
+      {
+        "title": "Similarity-covariant Gaussian derivative residual networks for joint generalisation over scales and image orientations",
+        "url": "https://arxiv.org/abs/2612.05922",
+        "source": "arXiv cs.LG",
+        "feed": "https://rss.arxiv.org/rss/cs.LG"
       }
     ],
     "generated": "auto"
