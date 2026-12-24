@@ -11,7 +11,7 @@
 // items only. Without a key, the post uses the release notes and feed text.
 //
 // Usage: node scripts/blog.mjs [--date YYYY-MM-DD] [--force]
-import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -22,12 +22,12 @@ const postsDir = join(root, 'content', 'posts')
 const OWNER = 'dirtymangotini-byte'
 
 const APP_REPOS = [
-  { repo: 'willow-period-tracker', app: 'Willow Period Tracker' },
-  { repo: 'story-forge-android', app: 'Story Forge' },
-  { repo: 'second-brain-android', app: 'Second Brain' },
-  { repo: 'mango-city', app: 'Mango City' },
-  { repo: 'nhs-provider-atlas', app: 'NHS Provider Atlas' },
-  { repo: 'tesco-reduced-to-clear', app: 'Tesco Reduced to Clear tracker' },
+  { repo: 'willow-period-tracker', app: 'Willow Period Tracker', live: 'https://github.com/dirtymangotini-byte/willow-period-tracker/releases' },
+  { repo: 'story-forge-android', app: 'Story Forge', live: 'https://github.com/dirtymangotini-byte/story-forge-android/releases' },
+  { repo: 'second-brain-android', app: 'Second Brain', live: 'https://github.com/dirtymangotini-byte/second-brain-android/releases' },
+  { repo: 'mango-city', app: 'Mango City', live: 'https://dirtymangotini-byte.github.io/mango-city/' },
+  { repo: 'nhs-provider-atlas', app: 'NHS Provider Atlas', live: 'https://dirtymangotini-byte.github.io/nhs-provider-atlas/' },
+  { repo: 'tesco-reduced-to-clear', app: 'Tesco Reduced to Clear tracker', live: 'https://dirtymangotini-byte.github.io/tesco-reduced-to-clear/' },
 ]
 
 const AI_FEEDS = [
@@ -49,6 +49,7 @@ function flag(name) {
 const force = Boolean(flag('--force'))
 
 function ukDate(date = new Date()) {
+  // en-CA gives YYYY-MM-DD.
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit' }).format(date)
 }
 function ukTime(iso) {
@@ -71,11 +72,11 @@ if (existsSync(outFile) && !force) {
   process.exit(0)
 }
 
-// Look back to the previous post date (or 1 day) so a missed run still catches up.
+// Look back to the day after the previous post (or 1 day) so a missed run still catches up.
 const previousDates = existsSync(postsDir)
   ? readdirSync(postsDir).filter((n) => /^\d{4}-\d{2}-\d{2}\.json$/.test(n) && n < `${target}.json`).map((n) => n.slice(0, 10)).sort()
   : []
-const since = previousDates.length ? previousDates[previousDates.length - 1] : addDays(target, -1)
+const since = previousDates.length ? addDays(previousDates[previousDates.length - 1], 1) : addDays(target, -1)
 const fromMs = Date.parse(`${since}T00:00:00Z`)
 const toMs = Date.parse(`${addDays(target, 1)}T00:00:00Z`)
 
@@ -204,7 +205,7 @@ async function getReleases() {
 // Take readable bullets from the "what is new" part of a release body, or fall back to its paragraphs.
 function releaseNotes(body, title) {
   const lines = String(body || '').split(/\r?\n/)
-  const start = lines.findIndex((l) => /^#{2,3}\s+what('s| is) new/i.test(l.trim()))
+  let start = lines.findIndex((l) => /^#{2,3}\s+what('s| is) new/i.test(l.trim()))
   const scope = start >= 0 ? lines.slice(start + 1) : lines
   const bullets = scope.filter((l) => /^[-*]\s+/.test(l.trim())).map((l) => clean(l.replace(/^\s*[-*]\s+/, ''), 220))
   const good = bullets.filter((b) => !/^(download|requirements|install|built from)/i.test(b))
@@ -343,14 +344,17 @@ async function main() {
   if (!releases.length && ai.length) title = `${longDate(target)}: AI watch`
   if (!releases.length && !ai.length) title = `${longDate(target)}: a quiet day`
 
-  const quiet = 'Today had nothing new in the tracked GitHub releases and nothing new in the public AI feeds. This post stays short and honest instead of filling the space.'
   let post = {
     slug: target,
     date: target,
     title,
-    dek: releases.length || ai.length ? fallbackIntro(releases, ai) : 'No new releases and no new AI items were found in the public sources for this date.',
+    dek: releases.length || ai.length
+      ? fallbackIntro(releases, ai)
+      : 'No new releases and no new AI items were found in the public sources for this date.',
     kind: releases.length && ai.length ? 'mixed' : releases.length ? 'updates' : ai.length ? 'ai' : 'notes',
-    intro: releases.length || ai.length ? fallbackIntro(releases, ai) : quiet,
+    intro: releases.length || ai.length
+      ? fallbackIntro(releases, ai)
+      : 'Today had nothing new in the tracked GitHub releases and nothing new in the public AI feeds. This post stays short and honest instead of filling the space.',
     sections,
     sources: [
       ...releases.map((r) => ({ title: `${r.app} ${r.tag}`, url: r.url, source: 'GitHub Releases' })),
