@@ -2,7 +2,8 @@
 //
 // It gathers real items for one UK date:
 //   - App updates: GitHub Releases of Mango's repos.
-//   - AI: recent items from public AI lab and publication RSS feeds.
+//   - AI watch: recent items from public AI lab and publication RSS feeds.
+//   - Research: recent Hacker News stories and arXiv papers on AI/ML.
 // Then it writes content/posts/<date>.json. If nothing real is found, it writes
 // a short, honest post that says so.
 //
@@ -34,10 +35,25 @@ const AI_FEEDS = [
   { source: 'OpenAI', url: 'https://openai.com/news/rss.xml' },
   { source: 'Google DeepMind', url: 'https://deepmind.google/blog/rss.xml' },
   { source: 'Google AI', url: 'https://blog.google/technology/ai/rss/' },
+  { source: 'Mistral', url: 'https://mistral.ai/news/rss' },
+  { source: 'Hugging Face', url: 'https://huggingface.co/blog/feed.xml' },
   { source: 'MIT Technology Review', url: 'https://www.technologyreview.com/topic/artificial-intelligence/feed/' },
   { source: 'Ars Technica', url: 'https://arstechnica.com/ai/feed/' },
-  { source: 'Hugging Face', url: 'https://huggingface.co/blog/feed.xml' },
   { source: 'The Verge', url: 'https://www.theverge.com/rss/ai-artificial-intelligence/index.xml' },
+  { source: 'TechCrunch AI', url: 'https://techcrunch.com/category/artificial-intelligence/feed/' },
+  { source: 'Wired AI', url: 'https://www.wired.com/feed/tag/ai/latest/rss' },
+  { source: 'The Decoder', url: 'https://the-decoder.com/feed/' },
+]
+
+const RESEARCH_FEEDS = [
+  { source: 'arXiv cs.AI', url: 'https://rss.arxiv.org/rss/cs.AI' },
+  { source: 'arXiv cs.LG', url: 'https://rss.arxiv.org/rss/cs.LG' },
+]
+
+const HN_KEYWORDS = [
+  'ai', 'llm', 'gpt', 'openai', 'anthropic', 'gemini', 'claude', 'model', 'machine learning',
+  'neural', 'transformer', 'diffusion', 'hugging face', 'copilot', 'chatgpt', 'deepmind',
+  'mistral', 'llama', 'agent', 'reasoning', 'benchmark', 'training',
 ]
 
 const UA = 'MangoPortfolioBot/1.0 (+https://github.com/dirtymangotini-byte)'
@@ -49,7 +65,6 @@ function flag(name) {
 const force = Boolean(flag('--force'))
 
 function ukDate(date = new Date()) {
-  // en-CA gives YYYY-MM-DD.
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit' }).format(date)
 }
 function ukTime(iso) {
@@ -72,7 +87,6 @@ if (existsSync(outFile) && !force) {
   process.exit(0)
 }
 
-// Look back to the day after the previous post (or 1 day) so a missed run still catches up.
 const previousDates = existsSync(postsDir)
   ? readdirSync(postsDir).filter((n) => /^\d{4}-\d{2}-\d{2}\.json$/.test(n) && n < `${target}.json`).map((n) => n.slice(0, 10)).sort()
   : []
@@ -134,7 +148,6 @@ async function getChangelog(repo) {
 }
 
 async function getReleasesAtom(app, changelog) {
-  // Fallback when the GitHub API rate limit is hit: the public releases Atom feed.
   const xml = await fetchText(`https://github.com/${OWNER}/${app.repo}/releases.atom`)
   const entries = xml.match(/<entry>[\s\S]*?<\/entry>/gi) || []
   const items = []
@@ -202,7 +215,6 @@ async function getReleases() {
   return items.slice(0, 12)
 }
 
-// Take readable bullets from the "what is new" part of a release body, or fall back to its paragraphs.
 function releaseNotes(body, title) {
   const lines = String(body || '').split(/\r?\n/)
   let start = lines.findIndex((l) => /^#{2,3}\s+what('s| is) new/i.test(l.trim()))
@@ -252,21 +264,79 @@ async function getAiItems() {
     }
   }
   items.sort((a, b) => (a.published < b.published ? 1 : -1))
-  return items.slice(0, 6)
+  return items.slice(0, 8)
+}
+
+async function getResearchItems() {
+  const seen = new Set()
+  const items = []
+
+  // Research RSS feeds (arXiv etc.)
+  for (const feed of RESEARCH_FEEDS) {
+    try {
+      const xml = await fetchText(feed.url, { accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml' })
+      for (const item of parseFeed(xml, feed.source, feed.url)) {
+        const key = item.url.replace(/[?#].*$/, '')
+        if (seen.has(key)) continue
+        seen.add(key)
+        items.push(item)
+      }
+    } catch (error) {
+      console.warn(`research feed ${feed.source}: ${error.message}`)
+    }
+  }
+
+  // Hacker News: top stories whose titles touch AI/ML research.
+  try {
+    const topRaw = await fetchText('https://hacker-news.firebaseio.com/v0/topstories.json')
+    const ids = JSON.parse(topRaw).slice(0, 50)
+    for (const id of ids) {
+      try {
+        const itemRaw = await fetchText(`https://hacker-news.firebaseio.com/v0/item/${id}.json`)
+        const h = JSON.parse(itemRaw)
+        if (!h || h.type !== 'story' || !h.title) continue
+        const ms = (h.time || 0) * 1000
+        if (Number.isNaN(ms) || ms < fromMs || ms >= toMs) continue
+        const titleLower = String(h.title).toLowerCase()
+        if (!HN_KEYWORDS.some((k) => titleLower.includes(k))) continue
+        const url = h.url || `https://news.ycombinator.com/item?id=${h.id}`
+        const key = url.replace(/[?#].*$/, '')
+        if (seen.has(key)) continue
+        seen.add(key)
+        items.push({
+          title: h.title,
+          url,
+          source: 'Hacker News',
+          feedUrl: 'https://news.ycombinator.com/',
+          published: new Date(ms).toISOString(),
+          date: ukDate(new Date(ms)),
+          excerpt: h.text ? clean(h.text, 200) : `HN discussion with ${h.descendants || 0} comments.`,
+        })
+        if (items.length >= 12) break
+      } catch (error) {
+        // skip individual item
+      }
+    }
+  } catch (error) {
+    console.warn(`Hacker News: ${error.message}`)
+  }
+
+  items.sort((a, b) => (a.published < b.published ? 1 : -1))
+  return items.slice(0, 8)
 }
 
 // Optional model pass: rewrite the intro and add one plain summary line per item,
 // using only the gathered text. The source lists stay unchanged either way.
-async function modelPolish(post, updates, ai) {
+async function modelPolish(post, updates, ai, research) {
   const key = process.env.OPENAI_API_KEY
   if (!key) return post
   const base = (process.env.OPENAI_BASE_URL || 'https://api.openai.com/v1').replace(/\/$/, '')
   const model = process.env.OPENAI_MODEL || 'gpt-4o-mini'
-  const facts = { date: target, releases: updates, ai: ai.map(({ title, url, source, date, excerpt }) => ({ title, url, source, date, excerpt })) }
+  const facts = { date: target, releases: updates, ai: ai.map(({ title, url, source, date, excerpt }) => ({ title, url, source, date, excerpt })), research: research.map(({ title, url, source, date, excerpt }) => ({ title, url, source, date, excerpt })) }
   const prompt = [
     'You write a short daily blog post for a developer portfolio. Use ONLY the JSON facts below.',
     'Do not invent facts, numbers, quotes or opinions about the items. No markdown links.',
-    'Return strict JSON: {"title": string, "dek": string, "intro": string, "updates": [{"url": string, "note": string}], "ai": [{"url": string, "note": string}]}.',
+    'Return strict JSON: {"title": string, "dek": string, "intro": string, "updates": [{"url": string, "note": string}], "ai": [{"url": string, "note": string}], "research": [{"url": string, "note": string}]}.',
     'Title max 70 chars. Dek max 140 chars. Intro max 320 chars. Each note max 180 chars, plain and factual.',
     JSON.stringify(facts),
   ].join('\n')
@@ -284,7 +354,7 @@ async function modelPolish(post, updates, ai) {
     if (typeof out.dek === 'string' && out.dek.trim()) post.dek = out.dek.trim().slice(0, 180)
     if (typeof out.intro === 'string' && out.intro.trim()) post.intro = out.intro.trim().slice(0, 500)
     const notes = new Map()
-    for (const n of [...(out.updates || []), ...(out.ai || [])]) if (n?.url && n?.note) notes.set(n.url, String(n.note).slice(0, 240))
+    for (const n of [...(out.updates || []), ...(out.ai || []), ...(out.research || [])]) if (n?.url && n?.note) notes.set(n.url, String(n.note).slice(0, 240))
     for (const s of post.sections) for (const it of s.items) if (notes.has(it.url)) it.note = notes.get(it.url)
     post.model = model
   } catch (error) {
@@ -304,18 +374,19 @@ function buildReleaseItem(r) {
   }
 }
 
-function fallbackIntro(updates, ai) {
+function fallbackIntro(updates, ai, research) {
   const parts = []
   if (updates.length) parts.push(`${updates.length} new app ${updates.length === 1 ? 'release' : 'releases'} from Mango's GitHub repositories`)
   if (ai.length) parts.push(`${ai.length} AI ${ai.length === 1 ? 'item' : 'items'} from public feeds`)
+  if (research.length) parts.push(`${research.length} research ${research.length === 1 ? 'pick' : 'picks'} from Hacker News and arXiv`)
   if (!parts.length) return ''
   return `Today's brief covers ${parts.join(' and ')}. Every item links to its source.`
 }
 
 async function main() {
   console.log(`Writing post for ${target} (window from ${new Date(fromMs).toISOString()} to ${new Date(toMs).toISOString()})`)
-  const [releases, ai] = await Promise.all([getReleases(), getAiItems()])
-  console.log(`Found ${releases.length} release(s), ${ai.length} AI item(s)`)
+  const [releases, ai, research] = await Promise.all([getReleases(), getAiItems(), getResearchItems()])
+  console.log(`Found ${releases.length} release(s), ${ai.length} AI item(s), ${research.length} research item(s)`)
 
   const sections = []
   if (releases.length) {
@@ -338,34 +409,49 @@ async function main() {
       })),
     })
   }
+  if (research.length) {
+    sections.push({
+      heading: 'Research picks',
+      intro: 'Recent AI and machine learning items from Hacker News and arXiv, newest first. Each entry links to its source or discussion.',
+      items: research.map((r) => ({
+        title: r.title,
+        meta: `${r.source} · ${r.date}`,
+        url: r.url,
+        source: r.source,
+        text: r.excerpt,
+      })),
+    })
+  }
 
+  const aiCount = ai.length + research.length
   let title = `${longDate(target)}: daily brief`
-  if (releases.length && !ai.length) title = `${longDate(target)}: app updates`
-  if (!releases.length && ai.length) title = `${longDate(target)}: AI watch`
-  if (!releases.length && !ai.length) title = `${longDate(target)}: a quiet day`
+  if (releases.length && !aiCount) title = `${longDate(target)}: app updates`
+  if (!releases.length && aiCount) title = `${longDate(target)}: AI watch`
+  if (!releases.length && !aiCount) title = `${longDate(target)}: a quiet day`
 
   let post = {
     slug: target,
     date: target,
     title,
-    dek: releases.length || ai.length
-      ? fallbackIntro(releases, ai)
+    dek: releases.length || aiCount
+      ? fallbackIntro(releases, ai, research)
       : 'No new releases and no new AI items were found in the public sources for this date.',
-    kind: releases.length && ai.length ? 'mixed' : releases.length ? 'updates' : ai.length ? 'ai' : 'notes',
-    intro: releases.length || ai.length
-      ? fallbackIntro(releases, ai)
+    kind: releases.length && aiCount ? 'mixed' : releases.length ? 'updates' : aiCount ? 'ai' : 'notes',
+    intro: releases.length || aiCount
+      ? fallbackIntro(releases, ai, research)
       : 'Today had nothing new in the tracked GitHub releases and nothing new in the public AI feeds. This post stays short and honest instead of filling the space.',
     sections,
     sources: [
       ...releases.map((r) => ({ title: `${r.app} ${r.tag}`, url: r.url, source: 'GitHub Releases' })),
       ...ai.map((a) => ({ title: a.title, url: a.url, source: a.source, feed: a.feedUrl })),
+      ...research.map((r) => ({ title: r.title, url: r.url, source: r.source, feed: r.feedUrl })),
     ],
     generated: 'auto',
     model: 'none',
     window: { from: new Date(fromMs).toISOString(), to: new Date(toMs).toISOString() },
   }
 
-  post = await modelPolish(post, releases, ai)
+  post = await modelPolish(post, releases, ai, research)
   mkdirSync(postsDir, { recursive: true })
   writeFileSync(outFile, JSON.stringify(post, null, 2) + '\n')
   buildBlog()
