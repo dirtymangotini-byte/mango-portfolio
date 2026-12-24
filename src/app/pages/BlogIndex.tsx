@@ -10,6 +10,7 @@ import { cx } from '../lib/cx'
 const TABS = [
   { id: 'all', label: 'All' },
   { id: 'updates', label: 'App updates' },
+  { id: 'product', label: 'Product' },
   { id: 'ai', label: 'AI' },
   { id: 'notes', label: 'Notes' },
 ] as const
@@ -17,6 +18,7 @@ const TABS = [
 function matches(post: Post, tab: string) {
   if (tab === 'all') return true
   if (tab === 'updates') return post.kind === 'updates' || post.kind === 'mixed'
+  if (tab === 'product') return post.kind === 'product'
   if (tab === 'ai') return post.kind === 'ai' || post.kind === 'mixed'
   return post.kind === 'notes'
 }

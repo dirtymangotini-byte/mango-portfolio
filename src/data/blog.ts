@@ -32,7 +32,7 @@ export interface Post {
   date: string
   title: string
   dek: string
-  kind: 'mixed' | 'updates' | 'ai' | 'notes'
+  kind: 'mixed' | 'updates' | 'ai' | 'notes' | 'product'
   intro: string
   sections: PostSection[]
   sources: PostSource[]
@@ -42,10 +42,10 @@ export interface Post {
 export const bundled = bundledPosts
 
 export const kindLabel = (kind: Post['kind']) =>
-  kind === 'updates' ? 'App updates' : kind === 'ai' ? 'AI' : kind === 'mixed' ? 'App updates + AI' : 'Note'
+  kind === 'updates' ? 'App updates' : kind === 'ai' ? 'AI' : kind === 'mixed' ? 'App updates + AI' : kind === 'product' ? 'Product update' : 'Note'
 
 export const kindTone = (kind: Post['kind']) =>
-  kind === 'ai' ? 'bg-accent-soft text-accent' : kind === 'updates' ? 'bg-pine text-bg' : kind === 'mixed' ? 'bg-fg text-bg' : 'bg-surface-2 text-muted'
+  kind === 'ai' ? 'bg-accent-soft text-accent' : kind === 'updates' ? 'bg-pine text-bg' : kind === 'mixed' ? 'bg-fg text-bg' : kind === 'product' ? 'bg-accent text-bg' : 'bg-surface-2 text-muted'
 
 export function longDate(ymd: string) {
   return new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${ymd}T12:00:00Z`))
