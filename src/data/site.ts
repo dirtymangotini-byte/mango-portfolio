@@ -1,0 +1,232 @@
+// Everything about Mango lives here. The pages read from this file.
+// Project facts come from each public GitHub repository and its README.
+
+export const GITHUB = 'https://github.com/dirtymangotini-byte'
+export const SITE_URL = 'https://dirty-mangotini-portfolio-daily-blog-hm0zp0.freebuff.site'
+
+export const site = {
+  name: 'Dirty Mangotini',
+  shortName: 'Mango',
+  role: 'Data engineer and developer',
+  location: 'United Kingdom',
+  timezone: 'Europe/London',
+  email: 'dirtymangotini@gmail.com',
+  github: GITHUB,
+  intro: 'I build data pipelines, dashboards and apps. Python and React for data work, Kotlin for Android, and small web games when the idea needs one.',
+  marquee: ['Data engineering', 'Python pipelines', 'React dashboards', 'FastAPI', 'SQLite and Supabase', 'Android apps'],
+  socials: [
+    { label: 'GitHub', href: GITHUB },
+    { label: 'Email', href: 'mailto:dirtymangotini@gmail.com' },
+    { label: 'GitHub Pages home', href: 'https://dirtymangotini-byte.github.io/' },
+  ],
+}
+
+export interface Project {
+  slug: string
+  title: string
+  category: string
+  year: string
+  cover: string
+  tint: string
+  summary: string
+  stack: string[]
+  live: string
+  repo: string
+  body: string[]
+  size: 'large' | 'small'
+}
+
+export const projects: Project[] = [
+  {
+    slug: 'nhs-provider-atlas',
+    title: 'NHS Provider Atlas',
+    category: 'Data engineering and dashboard',
+    year: '2026',
+    cover: '/images/covers/nhs-provider-atlas.svg',
+    tint: '#dce6f2',
+    summary: 'One database for every NHS provider in England, plus national statistics, in a React dashboard and a read-only FastAPI service.',
+    stack: ['Python', 'SQLite', 'FastAPI', 'React', 'TypeScript', 'Leaflet', 'Recharts'],
+    live: 'https://dirtymangotini-byte.github.io/nhs-provider-atlas/',
+    repo: 'https://github.com/dirtymangotini-byte/nhs-provider-atlas',
+    body: [
+      'The atlas joins 325,225 NHS England providers with 35,086 Care Quality Commission ratings and adds 2.3 million facts from 14 NHS England statistics work areas into one tidy schema.',
+      'A Python pipeline downloads, parses and joins ODS reports, CQC data and published statistics. Loads are idempotent, each batch records the source file checksum, and every fact keeps its source. FastAPI serves the same data as a read-only API with OpenAPI docs.',
+      'The React and TypeScript dashboard runs on GitHub Pages with no API and no network at run time. It has a map, a searchable directory, trust pages, standards, an NHS at a glance view, pressure and flow screens, downloads and freshness tracking.',
+      'The collection layer is a separate repo, nhs-public-data, which runs every UK morning and commits updated outputs only when they change.',
+    ],
+    size: 'large',
+  },
+  {
+    slug: 'property-data-platform',
+    title: 'Property Data Platform',
+    category: 'Data platform and dashboard',
+    year: '2026',
+    cover: '/images/covers/property-data-platform.svg',
+    tint: '#e7e1d3',
+    summary: 'A UK property data pipeline: collector, SQLite price history, analysis, FastAPI service and a five-screen React dashboard.',
+    stack: ['Python', 'SQLite', 'FastAPI', 'React', 'Vite', 'TanStack Query', 'Leaflet', 'Recharts'],
+    live: 'https://dirtymangotini-byte.github.io/property-data-platform/',
+    repo: 'https://github.com/dirtymangotini-byte/property-data-platform',
+    body: [
+      'The Python collector parses the JSON Rightmove embeds in its pages and writes listings, media and every price or status change into SQLite. The analysis layer calculates gross yields, area summaries, price history, stamp duty and deal returns, then renders a Markdown report.',
+      'FastAPI exposes the results as typed, read-only endpoints. The React dashboard uses TanStack Query, Leaflet and Recharts across overview, search, listing detail, deal calculator and report screens.',
+      'A static build exports the same API responses to JSON, so all five screens run on GitHub Pages. The deal calculator mirrors the API rules in the browser.',
+      'Every listing in the live demo is fictional. The repo states plainly that the demo must not be used for real property decisions.',
+    ],
+    size: 'small',
+  },
+  {
+    slug: 'tesco-reduced-to-clear',
+    title: 'Tesco Reduced to Clear',
+    category: 'Data collection and static app',
+    year: '2026',
+    cover: '/images/covers/tesco-reduced-to-clear.svg',
+    tint: '#e3ead9',
+    summary: 'A read-only price history and clearance tracker for one Tesco store, with a daily scan and a static browser page.',
+    stack: ['Python', 'JavaScript', 'GitHub Actions', 'Static site'],
+    live: 'https://dirtymangotini-byte.github.io/tesco-reduced-to-clear/',
+    repo: 'https://github.com/dirtymangotini-byte/tesco-reduced-to-clear',
+    body: [
+      'The tool uses the public JSON gateway that tesco.com pages call. It builds a saved price history for online products at New Malden Extra and a Reduced to Clear list, without scraping HTML or needing a login.',
+      'The latest full-store scan in the README (18 December 2026) reached 36,413 products, and 2,402 products had a live Reduced to Clear promotion. The browser page shows the latest snapshot, price drops, saved price charts, a watchlist and a store trip list.',
+      'A GitHub Actions workflow runs once a day at 06:17 UTC, scans the store, rebuilds the page data and commits new snapshots. The page says next to the data what its limits are: price history starts when a scan was saved, and in-store shelf reductions that never reach tesco.com cannot be seen.',
+    ],
+    size: 'small',
+  },
+  {
+    slug: 'mango-city',
+    title: 'Mango City',
+    category: 'Web game with Supabase backend',
+    year: '2026',
+    cover: '/images/covers/mango-city.svg',
+    tint: '#dbe6da',
+    summary: 'A multiplayer landlord tycoon in the browser: real London venues, share slices, rent from daily footfall and a daily world tick.',
+    stack: ['React', 'TypeScript', 'Supabase', 'Postgres', 'GitHub Pages'],
+    live: 'https://dirtymangotini-byte.github.io/mango-city/',
+    repo: 'https://github.com/dirtymangotini-byte/mango-city',
+    body: [
+      'Mango City is a browser take on the landlord tycoon formula with its own code, look, name and data. London is drawn as a schematic map of 90 real venues from OpenStreetMap.',
+      'Players buy and sell share slices, collect daily rent from footfall, pay running costs, upgrade venues, make offers and climb area, city and world leaderboards. A daily tick moves prices, pays rent and runs the computer rivals.',
+      'The architecture is a static React build on GitHub Pages with a Supabase Postgres backend, row-level security for signed-in players and a daily world tick. The live demo runs in demo mode in the browser until a Supabase project is connected.',
+    ],
+    size: 'large',
+  },
+  {
+    slug: 'freight-baron',
+    title: 'Freight Baron',
+    category: 'Browser game and Android app',
+    year: '2026',
+    cover: '/images/covers/freight-baron.svg',
+    tint: '#e9e2d6',
+    summary: 'An idle transport tycoon in the browser. Link towns, buy vehicles, research upgrades and go public.',
+    stack: ['HTML', 'CSS', 'JavaScript', 'Android'],
+    live: 'https://dirtymangotini-byte.github.io/freight-baron/',
+    repo: 'https://github.com/dirtymangotini-byte/freight-baron',
+    body: [
+      'Freight Baron is a browser transport tycoon with no build step: plain HTML, CSS and JavaScript. Link towns, run lorries and trains, carry freight and passengers, and grow the towns you serve.',
+      'Vehicles load at the dock, travel real distances and pay when they arrive. Demand moves prices, rivals take the lanes you ignore, research unlocks new vehicles, and towns offer short-term subsidies on open lanes.',
+      'The repo also ships an Android build, published as a GitHub Release with its own release notes.',
+    ],
+    size: 'small',
+  },
+  {
+    slug: 'github-home',
+    title: 'GitHub home page',
+    category: 'Personal home page',
+    year: '2026',
+    cover: '/images/covers/github-home.svg',
+    tint: '#f0e4d6',
+    summary: 'Mango’s GitHub Pages home page: plain HTML and CSS with no build step, linking the live demos and repositories.',
+    stack: ['HTML', 'CSS', 'GitHub Pages'],
+    live: 'https://dirtymangotini-byte.github.io/',
+    repo: 'https://github.com/dirtymangotini-byte/dirtymangotini-byte.github.io',
+    body: [
+      'The home page at dirtymangotini-byte.github.io is plain HTML and CSS with no build step. index.html and styles.css are the whole site.',
+      'It lists the live demos and repositories across data engineering, data analysis, dashboards, and Python and React development.',
+    ],
+    size: 'small',
+  },
+]
+
+export const bySlug = (slug: string) => projects.find((p) => p.slug === slug)
+
+// Public repos that are not GitHub Pages sites. Listed in "Also on GitHub".
+export const moreRepos = [
+  {
+    name: 'willow-period-tracker',
+    title: 'Willow Period Tracker',
+    description: 'A private, offline period and cycle tracker for Android. Kotlin, Jetpack Compose, Material 3, Room and DataStore. No account, no ads, no tracking.',
+    stack: 'Kotlin · Android',
+    href: 'https://github.com/dirtymangotini-byte/willow-period-tracker',
+  },
+  {
+    name: 'story-forge-android',
+    title: 'Story Forge',
+    description: 'An offline-first Android novel-writing app. Stories live in Room; AI features use your own key with OpenAI-compatible, Anthropic or Gemini providers.',
+    stack: 'Kotlin · Android',
+    href: 'https://github.com/dirtymangotini-byte/story-forge-android',
+  },
+  {
+    name: 'second-brain-android',
+    title: 'Second Brain',
+    description: 'A private, phone-first Android notebook with local notes, tasks, search, exports and in-app updates. Version 0.3.0 adds an optional AI layer that uses your own key.',
+    stack: 'Kotlin · Android',
+    href: 'https://github.com/dirtymangotini-byte/second-brain-android',
+  },
+  {
+    name: 'nhs-public-data',
+    title: 'NHS public data',
+    description: 'The Python collection layer behind the NHS Provider Atlas. It gathers NHS England, CQC, NHSBSA, ONS, UKHSA and other public health data into a raw layer and one tidy Parquet dataset with source links and checksums.',
+    stack: 'Python · Parquet · GitHub Actions',
+    href: 'https://github.com/dirtymangotini-byte/nhs-public-data',
+  },
+  {
+    name: 'org-gtd',
+    title: 'Org GTD',
+    description: 'An Org mode GTD todo tracker as a Chrome extension, with GTD views, keys and toolbar capture.',
+    stack: 'JavaScript · Chrome extension',
+    href: 'https://github.com/dirtymangotini-byte/org-gtd',
+  },
+  {
+    name: 'regexp-download-organizer-firefox',
+    title: 'RegExp Download Organizer',
+    description: 'A Firefox add-on that files downloads into folders using ordered regex rules, with a test panel for any download.',
+    stack: 'JavaScript · Firefox add-on',
+    href: 'https://github.com/dirtymangotini-byte/regexp-download-organizer-firefox',
+  },
+]
+
+export const services = [
+  {
+    title: 'Data engineering',
+    body: 'Python pipelines that collect, parse, join and load public data. Idempotent upserts, checksums, audit tables and a tidy schema. See NHS public data and the NHS Provider Atlas.',
+  },
+  {
+    title: 'Data analysis and dashboards',
+    body: 'Analysis written from the data, then dashboards that show it clearly. React and TypeScript, with Leaflet maps, Recharts charts and static builds that run with no server.',
+  },
+  {
+    title: 'Backend development',
+    body: 'Read-only FastAPI services over SQLite, typed endpoints and OpenAPI docs, plus Supabase Postgres with row-level security for live apps like Mango City.',
+  },
+  {
+    title: 'Frontend and Android apps',
+    body: 'Static React sites on GitHub Pages, plain HTML and CSS when that is enough, and private Android apps in Kotlin and Jetpack Compose.',
+  },
+]
+
+export const about = {
+  headline: ['Data pipelines,', 'dashboards and', 'apps that ship'],
+  lead: 'I am Mango, a developer who works across the whole path from a public data source to a page someone can use.',
+  paragraphs: [
+    'My work starts with data. I collect public datasets, normalise them into one schema and keep the source and checksum beside every row. The NHS Provider Atlas shows the result: a Python pipeline, SQLite, a FastAPI service and a React dashboard that runs on GitHub Pages with no server.',
+    'I also build the apps around the data. That includes a Tesco price tracker that scans once a day, Mango City with a Supabase backend, browser games, and private Android apps in Kotlin and Jetpack Compose: Willow, Story Forge and Second Brain.',
+    'Everything on this site links to a public repository or a live demo. The blog posts once a day about AI and app updates, and every item in it links to its source.',
+  ],
+  facts: [
+    ['Based in', 'United Kingdom'],
+    ['Focus', 'Python, React, TypeScript, Kotlin, SQL'],
+    ['Hosts', 'GitHub Pages and Freebuff Sites'],
+    ['Currently', 'Building NHS public data tools, Android apps and browser games'],
+  ],
+}
