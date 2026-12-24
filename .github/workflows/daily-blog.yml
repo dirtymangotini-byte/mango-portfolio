@@ -1,0 +1,61 @@
+name: Daily blog post
+
+# 06:00 UTC is 06:00 in winter and 07:00 in summer (UK time).
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-blog
+  cancel-in-progress: false
+
+jobs:
+  daily-post:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Gather real items and write the post
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional. With no key the post is written from release notes and feed text.
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
+        run: node scripts/blog.mjs
+
+      - name: Rebuild the blog index and bundled data
+        run: node scripts/build-blog.mjs
+
+      - name: Commit and push the new post
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/posts public/blog/posts.json src/data/posts.generated.ts
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No new post to publish."
+          else
+            git commit -m "blog: daily post $(date -u +%Y-%m-%d)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # The Freebuff Site reads public/blog/posts.json from this public repo,
+      # so the post is live after the push above without a new deploy.
+      - name: Optional deploy hook
+        if: steps.commit.outputs.changed == 'true' && env.HOOK != ''
+        env:
+          HOOK: ${{ secrets.FREEBUFF_DEPLOY_HOOK }}
+        run: curl -fsS -X POST "$HOOK"
