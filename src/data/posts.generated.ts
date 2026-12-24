@@ -461,5 +461,43 @@ export const bundledPosts: Post[] = [
       }
     ],
     "generated": "auto"
+  },
+  {
+    "slug": "2026-12-24--willow-period-tracker--1.8.0",
+    "date": "2026-12-24",
+    "title": "Willow Period Tracker 1.8.0: what's new",
+    "dek": "Pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak.",
+    "kind": "product",
+    "intro": "A short note on the new features in Willow Period Tracker version 1.8.0, found on Thursday, 24 December 2026. Every detail links to the release or the changelog.",
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "Plain-English summary from the release notes or changelog. Nothing is invented; every bullet is the project’s own text.",
+        "items": [
+          {
+            "title": "Willow Period Tracker 1.8.0",
+            "meta": "Willow Period Tracker · v1.8.0 · found 2026-12-24",
+            "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.8.0",
+            "source": "GitHub Releases",
+            "bullets": [
+              "Pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak.",
+              "Contraception renewals: add an implant, IUD or coil, injection, patch or ring with the date it needs renewing, and get a reminder 7 days before. Willow never guesses how long a method lasts.",
+              "Hygiene reminders for a cup, pad, tampon or disc with your own interval. Tampon reminders always show the toxic shock safety line and a source link.",
+              "A sex note you can add to the detailed log beside Protected, Unprotected and Solo.",
+              "A home screen calendar widget with recorded days and estimated period and fertile days. It shows no estimates when a forecast is refused, and no period or fertile words in discreet mode.",
+              "Discreet notifications: switches for neutral wording and hiding content on the lock screen now apply to every notification."
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Willow Period Tracker 1.8.0",
+        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.8.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto"
   }
 ]
