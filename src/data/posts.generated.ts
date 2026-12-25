@@ -3,6 +3,187 @@ import type { Post } from './blog'
 
 export const bundledPosts: Post[] = [
   {
+    "slug": "2026-12-25",
+    "date": "2026-12-25",
+    "title": "Friday, 25 December 2026: AI watch",
+    "dek": "Today's brief covers 4 AI items from public feeds and 8 research picks from Hacker News and arXiv. Every item links to its source.",
+    "kind": "ai",
+    "intro": "Today's brief covers 4 AI items from public feeds and 8 research picks from Hacker News and arXiv. Every item links to its source.",
+    "sections": [
+      {
+        "heading": "AI watch",
+        "intro": "Recent items from public AI lab and publication feeds, newest first. The text after each headline is the feed's own summary.",
+        "items": [
+          {
+            "title": "Jensen Huang and the dark side of the founder myth",
+            "meta": "The Verge · 2026-12-25",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+            "source": "The Verge",
+            "text": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself…"
+          },
+          {
+            "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+            "meta": "The Decoder · 2026-12-25",
+            "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+            "source": "The Decoder",
+            "text": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every…"
+          },
+          {
+            "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+            "meta": "The Decoder · 2026-12-25",
+            "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+            "source": "The Decoder",
+            "text": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing…"
+          },
+          {
+            "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+            "meta": "The Decoder · 2026-12-25",
+            "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+            "source": "The Decoder",
+            "text": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But…"
+          }
+        ]
+      },
+      {
+        "heading": "Research picks",
+        "intro": "Recent AI and machine learning items from Hacker News and arXiv, newest first. Each entry links to its source or discussion.",
+        "items": [
+          {
+            "title": "Whether a Language Model Follows a Repeated Error Depends on Its Form and Order",
+            "meta": "arXiv cs.LG · 2026-12-25",
+            "url": "https://arxiv.org/abs/2612.35787",
+            "source": "arXiv cs.LG",
+            "text": "arXiv:2612.35787v2 Announce Type: replace-cross Abstract: Language models on long tasks condition on their earlier answers, mistakes included. When does a model repeat one? We insert errors into chat…"
+          },
+          {
+            "title": "Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery",
+            "meta": "arXiv cs.LG · 2026-12-25",
+            "url": "https://arxiv.org/abs/2612.33361",
+            "source": "arXiv cs.LG",
+            "text": "arXiv:2612.33361v2 Announce Type: replace-cross Abstract: Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical…"
+          },
+          {
+            "title": "Transformers Are Hard for Machines, Not Only for Circuits",
+            "meta": "arXiv cs.LG · 2026-12-25",
+            "url": "https://arxiv.org/abs/2612.33089",
+            "source": "arXiv cs.LG",
+            "text": "arXiv:2612.33089v3 Announce Type: replace-cross Abstract: Saha, Xu, Ye, and Yu construct a transformer that no extended arithmetic circuit computes in fewer than $LH \\cdot N^{\\omega - o(1)} - O(LH…"
+          },
+          {
+            "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
+            "meta": "arXiv cs.LG · 2026-12-25",
+            "url": "https://arxiv.org/abs/2612.28608",
+            "source": "arXiv cs.LG",
+            "text": "arXiv:2612.28608v2 Announce Type: replace-cross Abstract: Hybrid language models combine a few softmax-attention layers, which store the context token by token in a KV cache, with many…"
+          },
+          {
+            "title": "Judging Without Gold: Gold-Free Estimation of LLM-Judge Accuracy and Its Failure Modes",
+            "meta": "arXiv cs.LG · 2026-12-25",
+            "url": "https://arxiv.org/abs/2612.28080",
+            "source": "arXiv cs.LG",
+            "text": "arXiv:2612.28080v2 Announce Type: replace-cross Abstract: LLM judges are how evaluation scales, but the judges' own accuracy is usually asserted rather than measured, because gold labels are exactly…"
+          },
+          {
+            "title": "Mitigating Rank Collapse in Self-Attention Dynamics with Recurrent Memory",
+            "meta": "arXiv cs.LG · 2026-12-25",
+            "url": "https://arxiv.org/abs/2612.21111",
+            "source": "arXiv cs.LG",
+            "text": "arXiv:2612.21111v2 Announce Type: replace-cross Abstract: In this paper, we study how recurrent memory affects rank collapse in hybrid self-attention dynamics for transformers. It is known that when…"
+          },
+          {
+            "title": "Topology-Guided Soft Assignment to Perturbed ETF Reference Vectors for Multi-View Clustering",
+            "meta": "arXiv cs.LG · 2026-12-25",
+            "url": "https://arxiv.org/abs/2612.20872",
+            "source": "arXiv cs.LG",
+            "text": "arXiv:2612.20872v2 Announce Type: replace-cross Abstract: Recent studies have introduced equiangular tight frame (ETF) geometry into multi-view representation learning to enhance the separability…"
+          },
+          {
+            "title": "Hypergraph-phase quantum kernels with 3-body terms: a measured concentration window, a closed-form surrogate and a pre-specified benchmark on simulated mammograms",
+            "meta": "arXiv cs.LG · 2026-12-25",
+            "url": "https://arxiv.org/abs/2612.20056",
+            "source": "arXiv cs.LG",
+            "text": "arXiv:2612.20056v2 Announce Type: replace-cross Abstract: Hypergraph phase maps extend the pairwise ZZ feature map with higher-order interaction terms and give quantum kernels access to phase…"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "source": "The Verge",
+        "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      {
+        "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+        "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+        "source": "The Decoder",
+        "feed": "https://the-decoder.com/feed/"
+      },
+      {
+        "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+        "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+        "source": "The Decoder",
+        "feed": "https://the-decoder.com/feed/"
+      },
+      {
+        "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+        "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+        "source": "The Decoder",
+        "feed": "https://the-decoder.com/feed/"
+      },
+      {
+        "title": "Whether a Language Model Follows a Repeated Error Depends on Its Form and Order",
+        "url": "https://arxiv.org/abs/2612.35787",
+        "source": "arXiv cs.LG",
+        "feed": "https://rss.arxiv.org/rss/cs.LG"
+      },
+      {
+        "title": "Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery",
+        "url": "https://arxiv.org/abs/2612.33361",
+        "source": "arXiv cs.LG",
+        "feed": "https://rss.arxiv.org/rss/cs.LG"
+      },
+      {
+        "title": "Transformers Are Hard for Machines, Not Only for Circuits",
+        "url": "https://arxiv.org/abs/2612.33089",
+        "source": "arXiv cs.LG",
+        "feed": "https://rss.arxiv.org/rss/cs.LG"
+      },
+      {
+        "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
+        "url": "https://arxiv.org/abs/2612.28608",
+        "source": "arXiv cs.LG",
+        "feed": "https://rss.arxiv.org/rss/cs.LG"
+      },
+      {
+        "title": "Judging Without Gold: Gold-Free Estimation of LLM-Judge Accuracy and Its Failure Modes",
+        "url": "https://arxiv.org/abs/2612.28080",
+        "source": "arXiv cs.LG",
+        "feed": "https://rss.arxiv.org/rss/cs.LG"
+      },
+      {
+        "title": "Mitigating Rank Collapse in Self-Attention Dynamics with Recurrent Memory",
+        "url": "https://arxiv.org/abs/2612.21111",
+        "source": "arXiv cs.LG",
+        "feed": "https://rss.arxiv.org/rss/cs.LG"
+      },
+      {
+        "title": "Topology-Guided Soft Assignment to Perturbed ETF Reference Vectors for Multi-View Clustering",
+        "url": "https://arxiv.org/abs/2612.20872",
+        "source": "arXiv cs.LG",
+        "feed": "https://rss.arxiv.org/rss/cs.LG"
+      },
+      {
+        "title": "Hypergraph-phase quantum kernels with 3-body terms: a measured concentration window, a closed-form surrogate and a pre-specified benchmark on simulated mammograms",
+        "url": "https://arxiv.org/abs/2612.20056",
+        "source": "arXiv cs.LG",
+        "feed": "https://rss.arxiv.org/rss/cs.LG"
+      }
+    ],
+    "generated": "auto"
+  },
+  {
     "slug": "2026-12-24",
     "date": "2026-12-24",
     "title": "Thursday, 24 December 2026: daily brief",
