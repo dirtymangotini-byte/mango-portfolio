@@ -3,6 +3,187 @@ import type { Post } from './blog'
 
 export const bundledPosts: Post[] = [
   {
+    "slug": "2026-12-26",
+    "date": "2026-12-26",
+    "title": "Saturday, 26 December 2026: AI watch",
+    "dek": "Today's brief covers 8 AI items from public feeds and 4 research picks from Hacker News and arXiv. Every item links to its source.",
+    "kind": "ai",
+    "intro": "Today's brief covers 8 AI items from public feeds and 4 research picks from Hacker News and arXiv. Every item links to its source.",
+    "sections": [
+      {
+        "heading": "AI watch",
+        "intro": "Recent items from public AI lab and publication feeds, newest first. The text after each headline is the feed's own summary.",
+        "items": [
+          {
+            "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+            "meta": "The Decoder · 2026-12-26",
+            "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+            "source": "The Decoder",
+            "text": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The…"
+          },
+          {
+            "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+            "meta": "Wired AI · 2026-12-26",
+            "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+            "source": "Wired AI",
+            "text": "Level up your AI interactions, even if you’re not on a paid Gemini plan."
+          },
+          {
+            "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singers voice, accent and all",
+            "meta": "The Decoder · 2026-12-26",
+            "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+            "source": "The Decoder",
+            "text": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music…"
+          },
+          {
+            "title": "You’ll Need to Update Your Phone More Often Now",
+            "meta": "Wired AI · 2026-12-26",
+            "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+            "source": "Wired AI",
+            "text": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying."
+          },
+          {
+            "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+            "meta": "The Decoder · 2026-12-26",
+            "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+            "source": "The Decoder",
+            "text": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared…"
+          },
+          {
+            "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+            "meta": "The Decoder · 2026-12-26",
+            "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+            "source": "The Decoder",
+            "text": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid…"
+          },
+          {
+            "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+            "meta": "The Decoder · 2026-12-26",
+            "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+            "source": "The Decoder",
+            "text": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test…"
+          },
+          {
+            "title": "Researchers test AI agents on cloning popular open-source software without source code",
+            "meta": "The Decoder · 2026-12-26",
+            "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+            "source": "The Decoder",
+            "text": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average…"
+          }
+        ]
+      },
+      {
+        "heading": "Research picks",
+        "intro": "Recent AI and machine learning items from Hacker News and arXiv, newest first. Each entry links to its source or discussion.",
+        "items": [
+          {
+            "title": "Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml",
+            "meta": "Hacker News · 2026-12-26",
+            "url": "https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061",
+            "source": "Hacker News",
+            "text": "HN discussion with 0 comments."
+          },
+          {
+            "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+            "meta": "Hacker News · 2026-12-26",
+            "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+            "source": "Hacker News",
+            "text": "HN discussion with 89 comments."
+          },
+          {
+            "title": "OpenPOL: An open project to build an AI that belongs to everyone",
+            "meta": "Hacker News · 2026-12-26",
+            "url": "https://github.com/openpol-world/openpol",
+            "source": "Hacker News",
+            "text": "HN discussion with 1 comments."
+          },
+          {
+            "title": "Hardening Neural Networks for Space",
+            "meta": "Hacker News · 2026-12-26",
+            "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+            "source": "Hacker News",
+            "text": "HN discussion with 7 comments."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+        "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+        "source": "The Decoder",
+        "feed": "https://the-decoder.com/feed/"
+      },
+      {
+        "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+        "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+        "source": "Wired AI",
+        "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
+      },
+      {
+        "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singers voice, accent and all",
+        "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+        "source": "The Decoder",
+        "feed": "https://the-decoder.com/feed/"
+      },
+      {
+        "title": "You’ll Need to Update Your Phone More Often Now",
+        "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+        "source": "Wired AI",
+        "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
+      },
+      {
+        "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+        "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+        "source": "The Decoder",
+        "feed": "https://the-decoder.com/feed/"
+      },
+      {
+        "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+        "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+        "source": "The Decoder",
+        "feed": "https://the-decoder.com/feed/"
+      },
+      {
+        "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+        "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+        "source": "The Decoder",
+        "feed": "https://the-decoder.com/feed/"
+      },
+      {
+        "title": "Researchers test AI agents on cloning popular open-source software without source code",
+        "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+        "source": "The Decoder",
+        "feed": "https://the-decoder.com/feed/"
+      },
+      {
+        "title": "Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml",
+        "url": "https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061",
+        "source": "Hacker News",
+        "feed": "https://news.ycombinator.com/"
+      },
+      {
+        "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+        "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+        "source": "Hacker News",
+        "feed": "https://news.ycombinator.com/"
+      },
+      {
+        "title": "OpenPOL: An open project to build an AI that belongs to everyone",
+        "url": "https://github.com/openpol-world/openpol",
+        "source": "Hacker News",
+        "feed": "https://news.ycombinator.com/"
+      },
+      {
+        "title": "Hardening Neural Networks for Space",
+        "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+        "source": "Hacker News",
+        "feed": "https://news.ycombinator.com/"
+      }
+    ],
+    "generated": "auto"
+  },
+  {
     "slug": "2026-12-25",
     "date": "2026-12-25",
     "title": "Friday, 25 December 2026: AI watch",
