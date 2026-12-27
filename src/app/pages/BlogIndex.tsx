@@ -24,7 +24,7 @@ function matches(post: Post, tab: string) {
 }
 
 export function BlogIndex() {
-  useMeta('Dev log', 'Dev logs from building Mango\'s projects and each release. Every item links to its source.')
+  useMeta('Dev log', 'Dev logs from building Mango\'s projects and each release.')
   const { posts } = useBlog()
   const [params, setParams] = useSearchParams()
   const tab = TABS.some((t) => t.id === params.get('kind')) ? (params.get('kind') as string) : 'all'
@@ -43,7 +43,7 @@ export function BlogIndex() {
       <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
         <Lines as="h1" className="font-display text-[clamp(52px,10vw,150px)]" lines={['Dev log']} />
         <Reveal delay={0.2} className="max-w-md text-pretty text-[17px] leading-relaxed text-muted lg:pb-3">
-          One post a day about AI and new versions of Mango’s apps. Every item links to the release or the original article.
+          Dev logs from Mango’s projects and recent releases.
         </Reveal>
       </div>
 
