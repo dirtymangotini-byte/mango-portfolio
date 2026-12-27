@@ -1,12 +1,3 @@
-// Dev log writer. For each of Mango's project repos it looks at GitHub
-// Releases and CHANGELOG.md and writes one post for every version that has not
-// been posted yet (tracked in src/data/devlog_seen.json). Posts are dev logs:
-// what changed, what is new, what it means for someone using it.
-//
-// Runs on a schedule, on workflow_dispatch, and on repository_dispatch
-// (event type 'release-published') from a project repo's release workflow.
-//
-// Usage: node scripts/devlog.mjs [--date YYYY-MM-DD] [--repo <name>] [--version <v>]
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -150,6 +141,7 @@ async function scanRepo(cfg) {
 
   if (onlyRepo && onlyRepo !== repo) return
   if (onlyVersion) {
+    // restrict to that version
     for (const v of [...candidates]) if (v !== onlyVersion) candidates.delete(v)
   }
 
