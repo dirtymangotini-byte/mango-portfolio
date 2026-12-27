@@ -3,6 +3,84 @@ import type { Post } from './blog'
 
 export const bundledPosts: Post[] = [
   {
+    "slug": "2026-12-27--willow-period-tracker--1.9.0",
+    "date": "2026-12-27",
+    "title": "Willow Period Tracker 1.9.0: what's new",
+    "dek": "Willow Period Tracker 1.9.0 is out.",
+    "kind": "updates",
+    "intro": "Willow Period Tracker 1.9.0 is out.",
+    "article": [
+      "Willow Period Tracker 1.9.0 is out.",
+      "One clinician summary: it stays in Data and backup under Share and export as Clinic PDF. The Patterns link and the simple-mode More button that led to a second summary are gone, and Help points to the one place.",
+      "Release notes: https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.9.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Willow Period Tracker 1.9.0",
+            "meta": "Willow Period Tracker · v1.9.0 · released 2026-12-27",
+            "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.9.0",
+            "source": "CHANGELOG.md",
+            "text": "Willow Period Tracker 1.9.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Willow Period Tracker 1.9.0",
+        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.9.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-27--story-forge-android--0.3.0",
+    "date": "2026-12-27",
+    "title": "Story Forge 0.3.0: what's new",
+    "dek": "Story Forge 0.3.0 is out.",
+    "kind": "updates",
+    "intro": "Story Forge 0.3.0 is out.",
+    "article": [
+      "Story Forge 0.3.0 is out.",
+      "Scene and sequel planner: plan a chapter or scene with scene goal, conflict, and setback, then sequel reaction, dilemma, and decision.",
+      "Release notes: https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.3.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Story Forge 0.3.0",
+            "meta": "Story Forge · v0.3.0 · released 2026-12-27",
+            "url": "https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.3.0",
+            "source": "CHANGELOG.md",
+            "text": "Story Forge 0.3.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Story Forge 0.3.0",
+        "url": "https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.3.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
     "slug": "2026-12-27--stargate-mod--0.12.0",
     "date": "2026-12-27",
     "title": "Chevron 0.12.0: what's new",
@@ -47,6 +125,45 @@ export const bundledPosts: Post[] = [
     "generated": "auto",
     "model": "none",
     "synthesis": "hand-written"
+  },
+  {
+    "slug": "2026-12-27--second-brain-android--0.4.0",
+    "date": "2026-12-27",
+    "title": "Second Brain 0.4.0: what's new",
+    "dek": "Second Brain 0.4.0 is out.",
+    "kind": "updates",
+    "intro": "Second Brain 0.4.0 is out.",
+    "article": [
+      "Second Brain 0.4.0 is out.",
+      "Meaning search on the phone: find notes by meaning, not only by their words. The bundled embedding model runs on this phone with no key and no download. Search now shows whether it is in Keyword mode or Meaning mode. Keyword search works the same as before.",
+      "Release notes: https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.4.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Second Brain 0.4.0",
+            "meta": "Second Brain · v0.4.0 · released 2026-12-27",
+            "url": "https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.4.0",
+            "source": "CHANGELOG.md",
+            "text": "Second Brain 0.4.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Second Brain 0.4.0",
+        "url": "https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.4.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
   },
   {
     "slug": "2026-12-24--willow-period-tracker--1.8.0",
