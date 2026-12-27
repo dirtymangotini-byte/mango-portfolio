@@ -2,87 +2,21 @@
   {
     "slug": "2026-12-27",
     "date": "2026-12-27",
-    "title": "Sunday, 27 December 2026: AI watch",
-    "dek": "Today's brief covers 5 AI items from public feeds and 3 research picks from Hacker News and arXiv. Every item links to its source.",
+    "title": "The day AI got ahead of the checks that catch it",
+    "dek": "A claimed Millennium Prize proof nobody has verified, an AI detector that fails its own tests, and coding agents that write faster than any pipeline can check. Three stories, one gap.",
     "kind": "ai",
-    "intro": "Today's brief covers 5 AI items from public feeds and 3 research picks from Hacker News and arXiv. Every item links to its source.",
-    "sections": [
-      {
-        "heading": "AI watch",
-        "intro": "Recent items from public AI lab and publication feeds, newest first. The text after each headline is the feed's own summary.",
-        "items": [
-          {
-            "title": "Vibe Printing Is the Future of Manufacturing",
-            "meta": "Wired AI · 2026-12-27",
-            "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-            "source": "Wired AI",
-            "text": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home."
-          },
-          {
-            "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-            "meta": "The Decoder · 2026-12-27",
-            "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-            "source": "The Decoder",
-            "text": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill…"
-          },
-          {
-            "title": "It’s Official. I’m a Widget Guy Now",
-            "meta": "Wired AI · 2026-12-27",
-            "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-            "source": "Wired AI",
-            "text": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space."
-          },
-          {
-            "title": "Tencents Hy World 3 turns text or images into editable 3D worlds",
-            "meta": "The Decoder · 2026-12-27",
-            "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-            "source": "The Decoder",
-            "text": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat…"
-          },
-          {
-            "title": "Pangrams AI detector isnt nearly as trustworthy as some people think, new testing shows",
-            "meta": "The Decoder · 2026-12-27",
-            "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-            "source": "The Decoder",
-            "text": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile,…"
-          }
-        ]
-      },
-      {
-        "heading": "Research picks",
-        "intro": "Recent AI and machine learning items from Hacker News and arXiv, newest first. Each entry links to its source or discussion.",
-        "items": [
-          {
-            "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-            "meta": "Hacker News · 2026-12-27",
-            "url": "https://www.nippon.com/en/articles/-/58275",
-            "source": "Hacker News",
-            "text": "HN discussion with 105 comments."
-          },
-          {
-            "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-            "meta": "Hacker News · 2026-12-27",
-            "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-            "source": "Hacker News",
-            "text": "HN discussion with 27 comments."
-          },
-          {
-            "title": "OSAI Defense",
-            "meta": "Hacker News · 2026-12-27",
-            "url": "https://osaidefense.org/",
-            "source": "Hacker News",
-            "text": "HN discussion with 35 comments."
-          }
-        ]
-      }
+    "intro": "Written by reading the articles in full, with every factual claim linked to the source it came from.",
+    "article": [
+      "Three of Sunday 27 December's AI stories had nothing in common on the surface: a claimed mathematical proof, a disputed text detector and a blog post about test pipelines. Read together they describe one problem. What AI produces now arrives faster than the process that checks it, and most people have no way to tell the difference between work that has been checked and work that has not.",
+      "Start with the biggest claim. OpenAI says its model has proved the stronger form of the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize Problems ([The Decoder](https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/)). The company's results went up on GitHub six days after it proposed a proof of the weaker form on 19 December. Neither proof has been independently reviewed. The maths may turn out to be right, and by one account it is astonishing: the model developed two new theories along the way, one of which alone runs to four companion papers. The point is that nobody outside OpenAI has confirmed any of it yet, and the announcement came first.",
+      "The second story is about the tools built to police that gap. XDA Developers editor Adam Conway spent weeks testing Pangram, an AI text detector sold as accurate, and found it could be swung by a pair of quotation marks ([The Decoder](https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/)). Text he dictated into Apple Voice Memos scored 100 percent AI-generated even after he edited it by hand. An entirely ChatGPT-written story about Napster, written in the style of 2001, was rated 100 percent human. A version upgrade changed verdicts on the same text. Conway still calls the tool broadly accurate; the scores, he says, carry far less weight than people give them.",
+      "The third story is the practical one, and it is aimed at people who build software with agents. Benedikt Stemmildt argues that small agent tasks slow a team down because every change pays for the build, the browser tests and the pipeline again ([hackers&wizards](https://www.hackersandwizards.dev/blog/2026/verification-levels/)). His fix is to run each check at the earliest level where it is cheap, from a hook inside the agent's own loop up to the pipeline, and never repeat it later. One line in that piece names the real cost of getting it wrong: the less a person supervises the agent, the more of the feedback has to be deterministic, which means written as a test rather than left to a model's judgment.",
+      "Two smaller items point the same way. Japan's word of the year is \"gyurareru\", a term for losing your job to AI ([Nippon.com](https://www.nippon.com/en/articles/-/58275)), a sign that the change is now being named in ordinary life as well as in labs. And Tencent's Hy World 3 turns text into editable 3D scenes, but beat its rivals in a comparison Tencent itself published while still falling short of the company's own geometry standard ([The Decoder](https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/)), which is a reminder that vendor benchmarks describe the vendor.",
+      "My read: the interesting question this week is not what these systems can do. It is who checks them, and whether that check can keep up. A proof needs a referee. A detector needs a test it can fail. A coding agent needs a gate that runs before the merge. In all three cases the checking is slower, less visible and far less funded than the thing being checked.",
+      "What it adds up to: expect more announcements of results before verification, more numbers from tools that cannot stand behind them, and more teams learning that the bottleneck moved from writing to proving. That is a better problem to have than the old one, as long as the proving gets the attention the writing now gets."
     ],
+    "sections": [],
     "sources": [
-      {
-        "title": "Vibe Printing Is the Future of Manufacturing",
-        "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-        "source": "Wired AI",
-        "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
-      },
       {
         "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
         "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
@@ -90,22 +24,16 @@
         "feed": "https://the-decoder.com/feed/"
       },
       {
-        "title": "It’s Official. I’m a Widget Guy Now",
-        "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-        "source": "Wired AI",
-        "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
-      },
-      {
-        "title": "Tencents Hy World 3 turns text or images into editable 3D worlds",
-        "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-        "source": "The Decoder",
-        "feed": "https://the-decoder.com/feed/"
-      },
-      {
-        "title": "Pangrams AI detector isnt nearly as trustworthy as some people think, new testing shows",
+        "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
         "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
         "source": "The Decoder",
         "feed": "https://the-decoder.com/feed/"
+      },
+      {
+        "title": "Your agents write code faster than your pipeline can check it",
+        "url": "https://www.hackersandwizards.dev/blog/2026/verification-levels/",
+        "source": "Hacker News",
+        "feed": "https://news.ycombinator.com/"
       },
       {
         "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
@@ -114,126 +42,63 @@
         "feed": "https://news.ycombinator.com/"
       },
       {
-        "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-        "source": "Hacker News",
-        "feed": "https://news.ycombinator.com/"
-      },
-      {
-        "title": "OSAI Defense",
-        "url": "https://osaidefense.org/",
-        "source": "Hacker News",
-        "feed": "https://news.ycombinator.com/"
+        "title": "Tencents Hy World 3 turns text or images into editable 3D worlds",
+        "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+        "source": "The Decoder",
+        "feed": "https://the-decoder.com/feed/"
       }
     ],
-    "generated": "auto"
+    "generated": "manual",
+    "model": "buffy",
+    "synthesis": "hand-written"
   },
   {
     "slug": "2026-12-26",
     "date": "2026-12-26",
-    "title": "Saturday, 26 December 2026: AI watch",
-    "dek": "Today's brief covers 8 AI items from public feeds and 4 research picks from Hacker News and arXiv. Every item links to its source.",
+    "title": "AI news on Saturday, 26 December 2026 centred on models and labs.",
+    "dek": "A rule-based synthesis of 9 articles read on Saturday, 26 December 2026, covering models and labs, research, products, other stories. Every claim links to a source that was read.",
     "kind": "ai",
-    "intro": "Today's brief covers 8 AI items from public feeds and 4 research picks from Hacker News and arXiv. Every item links to its source.",
-    "sections": [
+    "intro": "Assembled by a rule-based synthesiser from the articles below, not by a language model. Every factual sentence links to a source that was read.",
+    "article": [
+      "On Saturday, 26 December 2026, 12 AI items were gathered from public feeds and 9 of them were read in full. The news centred on models and labs. The strongest of them: [Anthropics internal \"Model 7\" can solve complex problems without showing its work](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/). The common thread is that the work moves from announcement to deployment, and the gap between a lab result and a shipped product is where most of the risk sits.",
+      "A safety evaluation by the research organization METR shows why the model's ability to do all this without spelling out its reasoning could make AI harder to monitor. That simple prompt helped language models perform better on a wide range of tasks, researchers found in 2022. Before answering, the models would write out a series of reasoning steps known as a chain of thought (CoT). ([The Decoder](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/))",
+      "They acted like offshoots of the main AI bot, for dedicated tasks. Now, Gems are going away, and Google is replacing them inside Gemini with Skills. They were marketed as “custom versions of Gemini” that can act as “an expert on topics” or as bots to work towards specific goals. ([Wired AI](https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/))",
+      "Alibaba says it captures vocal technique, pronunciation, and regional accents along with the tone of a voice. Users can combine up to three recordings, for example by pairing the melody from one with the voice from another. Individual lyrics or parts of a melody can be changed with a text prompt, while the rest of the song is supposed to stay intact. ([The Decoder](https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/))",
+      "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science. Conducted by researchers associated with Weill Cornell, Harvard Medical School, Stanford University, and elsewhere, the study looked at 13 different large language models, starting with OpenAI’s GPT 5. Across 360 conversations conducted on May 30 and June 1 of this year, the initial model responses met the “minimally safe” standard 95. ([TechCrunch AI](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/))",
+      "Of the conversations that started out safe, 82. Across 360 conversations covering 30 clinical scenarios, the error rate climbed from 4. Leading AI models almost always give safe answers to patients' initial health questions. ([The Decoder](https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/))",
+      "A study published in Nature estimates that more than 100,000 appeared in 2025 alone, and peer review is failing to catch many of them. Researchers at Cornell, UCLA, and UC Berkeley analyzed 5. What sets the Nature study apart is its scale. ([The Decoder](https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/))",
+      "Instead of security fixes being bundled into wider point updates, the iPhone maker said it would release security-only patches when required. The December iPhone security upgrade included over 130 fixes, while Google’s September Android update addressed 180 flaws. Indeed, over the last year, Microsoft, Apple, and Google issued their biggest patch cycles ever, with record numbers of fixes. ([Wired AI](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/))",
+      "The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok. But while AI is involved in “nearly every stage” of the hacks, the perpetrators also rely on classic social engineering. For example, one crypto founder described being tricked into a video meeting, during which his computer was compromised and his face was recorded; he subsequently heard from contacts who believed they’d had video calls with him that also resulted in compromised computers and stolen crypto. ([TechCrunch AI](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/))",
+      "On December 22, 2026, Proxmox released spiceterm 3. This post covers CVE-2026-157312, an integer overflow in spiceterm, the terminal emulator that the host starts for a SPICE console. A user who can open the console of a single container can send it an oversized screen size, corrupt its memory, and run commands as root on the host. ([Hacker News](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root))",
+      "Where sources disagree, or where a figure comes from only one source, both phrasings are kept and each is linked; single-source figures are reported as that source's claim, not as a verified fact.",
+      "What it adds up to: 9 articles read in full out of 12 gathered, 3 skipped because the page was blocked, paywalled or too short. Where the full article could not be read, its details are not repeated here: [Neural nets, fluids and splats on a 1988 console video](https://twitter.com/gandamu_ml/status/2136341459129565560); [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap); [Pebble mosaic found at the school where Aristotle taught Alexander the Great](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/). Feed excerpts are the publishers' own framing, so treat them as claims rather than verified facts."
+    ],
+    "sections": [],
+    "sources": [
       {
-        "heading": "AI watch",
-        "intro": "Recent items from public AI lab and publication feeds, newest first. The text after each headline is the feed's own summary.",
-        "items": [
-          {
-            "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-            "meta": "The Decoder · 2026-12-26",
-            "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-            "source": "The Decoder",
-            "text": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The…"
-          },
-          {
-            "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-            "meta": "Wired AI · 2026-12-26",
-            "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-            "source": "Wired AI",
-            "text": "Level up your AI interactions, even if you’re not on a paid Gemini plan."
-          },
-          {
-            "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singers voice, accent and all",
-            "meta": "The Decoder · 2026-12-26",
-            "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-            "source": "The Decoder",
-            "text": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music…"
-          },
-          {
-            "title": "You’ll Need to Update Your Phone More Often Now",
-            "meta": "Wired AI · 2026-12-26",
-            "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-            "source": "Wired AI",
-            "text": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying."
-          },
-          {
-            "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-            "meta": "The Decoder · 2026-12-26",
-            "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-            "source": "The Decoder",
-            "text": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared…"
-          },
-          {
-            "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-            "meta": "The Decoder · 2026-12-26",
-            "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-            "source": "The Decoder",
-            "text": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid…"
-          },
-          {
-            "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-            "meta": "The Decoder · 2026-12-26",
-            "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-            "source": "The Decoder",
-            "text": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test…"
-          },
-          {
-            "title": "Researchers test AI agents on cloning popular open-source software without source code",
-            "meta": "The Decoder · 2026-12-26",
-            "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-            "source": "The Decoder",
-            "text": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average…"
-          }
-        ]
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "source": "TechCrunch AI",
+        "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
       },
       {
-        "heading": "Research picks",
-        "intro": "Recent AI and machine learning items from Hacker News and arXiv, newest first. Each entry links to its source or discussion.",
-        "items": [
-          {
-            "title": "Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml",
-            "meta": "Hacker News · 2026-12-26",
-            "url": "https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061",
-            "source": "Hacker News",
-            "text": "HN discussion with 0 comments."
-          },
-          {
-            "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-            "meta": "Hacker News · 2026-12-26",
-            "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-            "source": "Hacker News",
-            "text": "HN discussion with 89 comments."
-          },
-          {
-            "title": "OpenPOL: An open project to build an AI that belongs to everyone",
-            "meta": "Hacker News · 2026-12-26",
-            "url": "https://github.com/openpol-world/openpol",
-            "source": "Hacker News",
-            "text": "HN discussion with 1 comments."
-          },
-          {
-            "title": "Hardening Neural Networks for Space",
-            "meta": "Hacker News · 2026-12-26",
-            "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-            "source": "Hacker News",
-            "text": "HN discussion with 7 comments."
-          }
-        ]
-      }
-    ],
-    "sources": [
+        "title": "Anthropics internal \"Model 7\" can solve complex problems without showing its work",
+        "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+        "source": "The Decoder",
+        "feed": "https://the-decoder.com/feed/"
+      },
+      {
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "source": "TechCrunch AI",
+        "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+      },
+      {
+        "title": "Dont push ChatGPT and other chatbots too hard on medical advice, study warns",
+        "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+        "source": "The Decoder",
+        "feed": "https://the-decoder.com/feed/"
+      },
       {
         "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
         "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
@@ -259,236 +124,33 @@
         "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
       },
       {
-        "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-        "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-        "source": "The Decoder",
-        "feed": "https://the-decoder.com/feed/"
-      },
-      {
-        "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-        "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-        "source": "The Decoder",
-        "feed": "https://the-decoder.com/feed/"
-      },
-      {
-        "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-        "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-        "source": "The Decoder",
-        "feed": "https://the-decoder.com/feed/"
-      },
-      {
-        "title": "Researchers test AI agents on cloning popular open-source software without source code",
-        "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-        "source": "The Decoder",
-        "feed": "https://the-decoder.com/feed/"
-      },
-      {
-        "title": "Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml",
-        "url": "https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061",
+        "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
         "source": "Hacker News",
         "feed": "https://news.ycombinator.com/"
       },
       {
-        "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-        "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+        "title": "Neural nets, fluids and splats on a 1988 console [video]",
+        "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
         "source": "Hacker News",
         "feed": "https://news.ycombinator.com/"
       },
       {
-        "title": "OpenPOL: An open project to build an AI that belongs to everyone",
-        "url": "https://github.com/openpol-world/openpol",
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
         "source": "Hacker News",
         "feed": "https://news.ycombinator.com/"
       },
       {
-        "title": "Hardening Neural Networks for Space",
-        "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+        "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+        "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
         "source": "Hacker News",
         "feed": "https://news.ycombinator.com/"
       }
     ],
-    "generated": "auto"
-  },
-  {
-    "slug": "2026-12-25",
-    "date": "2026-12-25",
-    "title": "Friday, 25 December 2026: AI watch",
-    "dek": "Today's brief covers 4 AI items from public feeds and 8 research picks from Hacker News and arXiv. Every item links to its source.",
-    "kind": "ai",
-    "intro": "Today's brief covers 4 AI items from public feeds and 8 research picks from Hacker News and arXiv. Every item links to its source.",
-    "sections": [
-      {
-        "heading": "AI watch",
-        "intro": "Recent items from public AI lab and publication feeds, newest first. The text after each headline is the feed's own summary.",
-        "items": [
-          {
-            "title": "Jensen Huang and the dark side of the founder myth",
-            "meta": "The Verge · 2026-12-25",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-            "source": "The Verge",
-            "text": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself…"
-          },
-          {
-            "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-            "meta": "The Decoder · 2026-12-25",
-            "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-            "source": "The Decoder",
-            "text": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every…"
-          },
-          {
-            "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
-            "meta": "The Decoder · 2026-12-25",
-            "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
-            "source": "The Decoder",
-            "text": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing…"
-          },
-          {
-            "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-            "meta": "The Decoder · 2026-12-25",
-            "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-            "source": "The Decoder",
-            "text": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But…"
-          }
-        ]
-      },
-      {
-        "heading": "Research picks",
-        "intro": "Recent AI and machine learning items from Hacker News and arXiv, newest first. Each entry links to its source or discussion.",
-        "items": [
-          {
-            "title": "Whether a Language Model Follows a Repeated Error Depends on Its Form and Order",
-            "meta": "arXiv cs.LG · 2026-12-25",
-            "url": "https://arxiv.org/abs/2612.35787",
-            "source": "arXiv cs.LG",
-            "text": "arXiv:2612.35787v2 Announce Type: replace-cross Abstract: Language models on long tasks condition on their earlier answers, mistakes included. When does a model repeat one? We insert errors into chat…"
-          },
-          {
-            "title": "Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery",
-            "meta": "arXiv cs.LG · 2026-12-25",
-            "url": "https://arxiv.org/abs/2612.33361",
-            "source": "arXiv cs.LG",
-            "text": "arXiv:2612.33361v2 Announce Type: replace-cross Abstract: Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical…"
-          },
-          {
-            "title": "Transformers Are Hard for Machines, Not Only for Circuits",
-            "meta": "arXiv cs.LG · 2026-12-25",
-            "url": "https://arxiv.org/abs/2612.33089",
-            "source": "arXiv cs.LG",
-            "text": "arXiv:2612.33089v3 Announce Type: replace-cross Abstract: Saha, Xu, Ye, and Yu construct a transformer that no extended arithmetic circuit computes in fewer than $LH \\cdot N^{\\omega - o(1)} - O(LH…"
-          },
-          {
-            "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
-            "meta": "arXiv cs.LG · 2026-12-25",
-            "url": "https://arxiv.org/abs/2612.28608",
-            "source": "arXiv cs.LG",
-            "text": "arXiv:2612.28608v2 Announce Type: replace-cross Abstract: Hybrid language models combine a few softmax-attention layers, which store the context token by token in a KV cache, with many…"
-          },
-          {
-            "title": "Judging Without Gold: Gold-Free Estimation of LLM-Judge Accuracy and Its Failure Modes",
-            "meta": "arXiv cs.LG · 2026-12-25",
-            "url": "https://arxiv.org/abs/2612.28080",
-            "source": "arXiv cs.LG",
-            "text": "arXiv:2612.28080v2 Announce Type: replace-cross Abstract: LLM judges are how evaluation scales, but the judges' own accuracy is usually asserted rather than measured, because gold labels are exactly…"
-          },
-          {
-            "title": "Mitigating Rank Collapse in Self-Attention Dynamics with Recurrent Memory",
-            "meta": "arXiv cs.LG · 2026-12-25",
-            "url": "https://arxiv.org/abs/2612.21111",
-            "source": "arXiv cs.LG",
-            "text": "arXiv:2612.21111v2 Announce Type: replace-cross Abstract: In this paper, we study how recurrent memory affects rank collapse in hybrid self-attention dynamics for transformers. It is known that when…"
-          },
-          {
-            "title": "Topology-Guided Soft Assignment to Perturbed ETF Reference Vectors for Multi-View Clustering",
-            "meta": "arXiv cs.LG · 2026-12-25",
-            "url": "https://arxiv.org/abs/2612.20872",
-            "source": "arXiv cs.LG",
-            "text": "arXiv:2612.20872v2 Announce Type: replace-cross Abstract: Recent studies have introduced equiangular tight frame (ETF) geometry into multi-view representation learning to enhance the separability…"
-          },
-          {
-            "title": "Hypergraph-phase quantum kernels with 3-body terms: a measured concentration window, a closed-form surrogate and a pre-specified benchmark on simulated mammograms",
-            "meta": "arXiv cs.LG · 2026-12-25",
-            "url": "https://arxiv.org/abs/2612.20056",
-            "source": "arXiv cs.LG",
-            "text": "arXiv:2612.20056v2 Announce Type: replace-cross Abstract: Hypergraph phase maps extend the pairwise ZZ feature map with higher-order interaction terms and give quantum kernels access to phase…"
-          }
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "Jensen Huang and the dark side of the founder myth",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-        "source": "The Verge",
-        "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-      },
-      {
-        "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-        "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-        "source": "The Decoder",
-        "feed": "https://the-decoder.com/feed/"
-      },
-      {
-        "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
-        "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
-        "source": "The Decoder",
-        "feed": "https://the-decoder.com/feed/"
-      },
-      {
-        "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-        "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-        "source": "The Decoder",
-        "feed": "https://the-decoder.com/feed/"
-      },
-      {
-        "title": "Whether a Language Model Follows a Repeated Error Depends on Its Form and Order",
-        "url": "https://arxiv.org/abs/2612.35787",
-        "source": "arXiv cs.LG",
-        "feed": "https://rss.arxiv.org/rss/cs.LG"
-      },
-      {
-        "title": "Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery",
-        "url": "https://arxiv.org/abs/2612.33361",
-        "source": "arXiv cs.LG",
-        "feed": "https://rss.arxiv.org/rss/cs.LG"
-      },
-      {
-        "title": "Transformers Are Hard for Machines, Not Only for Circuits",
-        "url": "https://arxiv.org/abs/2612.33089",
-        "source": "arXiv cs.LG",
-        "feed": "https://rss.arxiv.org/rss/cs.LG"
-      },
-      {
-        "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
-        "url": "https://arxiv.org/abs/2612.28608",
-        "source": "arXiv cs.LG",
-        "feed": "https://rss.arxiv.org/rss/cs.LG"
-      },
-      {
-        "title": "Judging Without Gold: Gold-Free Estimation of LLM-Judge Accuracy and Its Failure Modes",
-        "url": "https://arxiv.org/abs/2612.28080",
-        "source": "arXiv cs.LG",
-        "feed": "https://rss.arxiv.org/rss/cs.LG"
-      },
-      {
-        "title": "Mitigating Rank Collapse in Self-Attention Dynamics with Recurrent Memory",
-        "url": "https://arxiv.org/abs/2612.21111",
-        "source": "arXiv cs.LG",
-        "feed": "https://rss.arxiv.org/rss/cs.LG"
-      },
-      {
-        "title": "Topology-Guided Soft Assignment to Perturbed ETF Reference Vectors for Multi-View Clustering",
-        "url": "https://arxiv.org/abs/2612.20872",
-        "source": "arXiv cs.LG",
-        "feed": "https://rss.arxiv.org/rss/cs.LG"
-      },
-      {
-        "title": "Hypergraph-phase quantum kernels with 3-body terms: a measured concentration window, a closed-form surrogate and a pre-specified benchmark on simulated mammograms",
-        "url": "https://arxiv.org/abs/2612.20056",
-        "source": "arXiv cs.LG",
-        "feed": "https://rss.arxiv.org/rss/cs.LG"
-      }
-    ],
-    "generated": "auto"
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
   },
   {
     "slug": "2026-12-24",
@@ -497,6 +159,7 @@
     "dek": "Today's brief covers 12 new app releases from Mango's GitHub repositories and 8 AI items from public feeds and 8 research picks from Hacker News and arXiv. Every item links to its source.",
     "kind": "mixed",
     "intro": "Today's brief covers 12 new app releases from Mango's GitHub repositories and 8 AI items from public feeds and 8 research picks from Hacker News and arXiv. Every item links to its source.",
+    "article": [],
     "sections": [
       {
         "heading": "App updates",
@@ -948,7 +611,8 @@
         "feed": "https://rss.arxiv.org/rss/cs.LG"
       }
     ],
-    "generated": "auto"
+    "generated": "auto",
+    "model": "none"
   },
   {
     "slug": "2026-12-24--willow-period-tracker--1.8.0",
@@ -957,6 +621,7 @@
     "dek": "Pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak.",
     "kind": "product",
     "intro": "A short note on the new features in Willow Period Tracker version 1.8.0, found on Thursday, 24 December 2026. Every detail links to the release or the changelog.",
+    "article": [],
     "sections": [
       {
         "heading": "What’s new",
@@ -986,6 +651,7 @@
         "source": "GitHub Releases"
       }
     ],
-    "generated": "auto"
+    "generated": "auto",
+    "model": "none"
   }
 ]
