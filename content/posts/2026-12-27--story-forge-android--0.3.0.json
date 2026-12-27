@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-27--story-forge-android--0.3.0",
+  "date": "2026-12-27",
+  "title": "Story Forge 0.3.0: what's new",
+  "dek": "Story Forge 0.3.0 is out.",
+  "kind": "updates",
+  "intro": "Story Forge 0.3.0 is out.",
+  "article": [
+    "Story Forge 0.3.0 is out.",
+    "Scene and sequel planner: plan a chapter or scene with scene goal, conflict, and setback, then sequel reaction, dilemma, and decision.",
+    "Release notes: https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.3.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Story Forge 0.3.0",
+          "meta": "Story Forge · v0.3.0 · released 2026-12-27",
+          "url": "https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.3.0",
+          "source": "CHANGELOG.md",
+          "text": "Story Forge 0.3.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Story Forge 0.3.0",
+      "url": "https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.3.0",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2026-12-27T00:00:00.000Z",
+    "to": "2026-12-27T00:00:00.000Z"
+  }
+}

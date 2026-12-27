@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-27--willow-period-tracker--1.9.0",
+  "date": "2026-12-27",
+  "title": "Willow Period Tracker 1.9.0: what's new",
+  "dek": "Willow Period Tracker 1.9.0 is out.",
+  "kind": "updates",
+  "intro": "Willow Period Tracker 1.9.0 is out.",
+  "article": [
+    "Willow Period Tracker 1.9.0 is out.",
+    "One clinician summary: it stays in Data and backup under Share and export as Clinic PDF. The Patterns link and the simple-mode More button that led to a second summary are gone, and Help points to the one place.",
+    "Release notes: https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.9.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Willow Period Tracker 1.9.0",
+          "meta": "Willow Period Tracker · v1.9.0 · released 2026-12-27",
+          "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.9.0",
+          "source": "CHANGELOG.md",
+          "text": "Willow Period Tracker 1.9.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Willow Period Tracker 1.9.0",
+      "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.9.0",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2026-12-27T00:00:00.000Z",
+    "to": "2026-12-27T00:00:00.000Z"
+  }
+}
