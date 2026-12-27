@@ -12,13 +12,13 @@
 // Every factual claim carries an inline link to a source that was actually
 // read. If a page is blocked or paywalled it is skipped and not quoted.
 //
-// Two synthesis paths:
+// Synthesis path:
 //   - Model path: if OPENAI_API_KEY is set, a model writes the prose.
-//   - Rule-based path: with no key, a deterministic synthesiser builds the
-//     article from extracted sentences and themes. It never falls back to a
-//     bare link list.
+//   - No key: the post stays a short, honest list of the gathered items.
+//     The rule-based synthesiser is kept in this file for reference but is
+//     not used, because its output did not pass the editorial checks.
 // The workflow and README state which path runs (model when the secret is
-// set, rule-based otherwise).
+// set, short list otherwise).
 //
 // If nothing real is found, the post stays short and honest.
 //
@@ -421,7 +421,9 @@ const JUNK_PATTERNS = [
   'frontier models in action', 'under the hood', 'muse glimmer', 'qwen4 performance',
   'single intel gpu', 'mxfp4', 'mtp on', '8k input', '1k output',
   'topics ai', 'get an early peek', '2027 san francisco', 'nield',
-  'all done', 'click create',
+  'all done', 'click create', 'culture', 'outsmarted by ai', 'this year in japanese',
+  'representatives from', 'announce the dictionary', 'premade widget',
+  'well worth a read', 'detailed account', 'in this article', 'as follows',
 ]
 
 function isGoodSentence(s) {
@@ -439,7 +441,17 @@ function isGoodSentence(s) {
   if (s.includes('[') || s.includes(']')) return false
   if (/:[\s]+[A-Z]/.test(s)) return false
   if ((s.match(/:/g) || []).length >= 2) return false
+  // drop first- and second-person voices lifted from sources
+  if (/\b(I|we|you|me|us|my|our|your|mine|ours|yours|myself|yourself|ourselves)\b/.test(s)) return false
+  // drop sentences with unbalanced double quotes
+  const dq = (s.match(/["“”]/g) || []).length
+  if (dq % 2 !== 0) return false
   return true
+}
+
+function significantWords(s) {
+  return (String(s || '').toLowerCase().match(/[a-z]{4,}/g) || [])
+    .filter((w) => !['that', 'this', 'with', 'from', 'into', 'about', 'their', 'there', 'these', 'those', 'have', 'been', 'were', 'will', 'would', 'could', 'should', 'which', 'where', 'when', 'what', 'than', 'then', 'them', 'they', 'your', 'more', 'most', 'some', 'such', 'only', 'also', 'just', 'over', 'under', 'after', 'before', 'through', 'during', 'while'].includes(w))
 }
 
 function extractSentences(text, max = 2, title = '') {
@@ -450,42 +462,68 @@ function extractSentences(text, max = 2, title = '') {
     if (t && body.toLowerCase().startsWith(t.toLowerCase())) body = body.slice(t.length)
     if (t.length > 20) body = body.split(t).join(' ')
   }
-  const sents = body.match(/[^.!?]+[.!?]/g) || []
+  const rawSents = body.match(/[^.!?]+[.!?]/g) || []
   const titleNorm = (title || '').toLowerCase().replace(/['’]/g, '')
-  const cleaned = sents
-    .map((x) => {
+  const titleWords = significantWords(title)
+  const vagueLead = /^(He|She|It|They|His|Her|Its|Their|This|That|These|Those|The company|The firm|The startup|The model|The feature|The tool|The app|The widget|The lamps?|The lamps)\b/i
+
+  const cleaned = rawSents
+    .map((x, idx) => {
       let t = cleanSentence(x)
       if (title && titleNorm.length > 12) {
         const re = new RegExp(title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]?").slice(0, 60), 'gi')
         t = t.replace(re, ' ').replace(/\s+/g, ' ').trim()
       }
-      return t
+      return { t, idx }
     })
-    .filter(isGoodSentence)
-    .filter((t) => {
+    .filter((o) => isGoodSentence(o.t))
+    .filter((o) => {
+      // drop parenthetical/caption markers
+      if (/\((right|left|top|bottom|video|opens in a new tab|photo|image|credit)\)/i.test(o.t)) return false
+      return true
+    })
+    .filter((o) => {
       if (!titleNorm) return true
-      const tn = t.toLowerCase().replace(/['’]/g, '')
-      // drop if the sentence repeats the article headline
+      const tn = o.t.toLowerCase().replace(/['’]/g, '')
       if (tn.includes(titleNorm.slice(0, 24))) return false
       return true
     })
-  const scored = cleaned.map((s) => {
+
+  // score each candidate
+  const scored = cleaned.map((o) => {
+    const s = o.t
+    const sWords = significantWords(s)
+    const overlap = titleWords.filter((w) => sWords.includes(w)).length
     let score = 0
     if (/\d/.test(s)) score += 2
     if (/[A-Z][a-z]{2,}(?:\s+[A-Z][a-z]{2,})+/.test(s)) score += 2
-    if (/\b(said|says|announced|launched|released|introduced|published|found|showed|reported|claims?|warns?|turns?|beats?|fell|included|addressed|can|will)\b/i.test(s)) score += 1
+    if (/\b(said|says|announced|launched|released|introduced|published|found|showed|reported|claims?|warns?|turns?|beats?|fell|included|addressed|can|will|lets?|let)\b/i.test(s)) score += 1
     if (s.length >= 90 && s.length <= 220) score += 1
-    return { s, score }
+    score += Math.min(3, overlap) * 2
+    // vague leads are penalised so they are not chosen as the lead
+    if (vagueLead.test(s)) score -= 4
+    return { s, score, idx: o.idx, overlap, vague: vagueLead.test(s) }
   })
-  scored.sort((a, b) => b.score - a.score)
-  const out = []
+
+  if (!scored.length) return []
+
+  // lead: first good sentence in original article order, skipping meta/caption openers
+  const meta = /well worth a read|detailed account|in this (article|post|piece)|as follows|the (author|writer) (notes|says|writes)/i
+  const byIdx = scored.slice().sort((a, b) => a.idx - b.idx)
+  const lead = byIdx.find((x) => !meta.test(x.s)) || byIdx[0]
+
+  const rest = scored.filter((x) => x !== lead)
+  const orderedRest = rest.slice().sort((a, b) => a.idx - b.idx)
+  const picked = [lead.s, ...orderedRest.map((x) => x.s)].slice(0, max)
+
+  // dedup
   const seen = new Set()
-  for (const { s } of scored) {
+  const out = []
+  for (const s of picked) {
     const key = s.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 60)
     if (seen.has(key)) continue
     seen.add(key)
     out.push(s)
-    if (out.length >= max) break
   }
   return out
 }
@@ -510,68 +548,66 @@ function ruleBasedSynthesis(date, readItems, allItems) {
   const groupOrder = ['Models and labs', 'Research', 'Products', 'Other stories']
   const activeGroups = groupOrder.filter((g) => groups[g] && groups[g].length)
   const dominant = activeGroups.slice().sort((a, b) => groups[b].length - groups[a].length)[0] || 'AI watch'
-  const second = activeGroups.filter((g) => g !== dominant)[0]
+
   const title = `AI news on ${longDate(date)} centred on ${dominant.toLowerCase()}.`
   const dek = `A rule-based synthesis of ${readItems.length} article${readItems.length === 1 ? '' : 's'} read on ${longDate(date)}, covering ${activeGroups.map((g) => g.toLowerCase()).join(', ')}. Every claim links to a source that was read.`
 
   const article = []
-  article.push(
-    `On ${longDate(date)} I gathered ${allItems.length} AI item${allItems.length === 1 ? '' : 's'} from public feeds and read ${readItems.length} of them in full. Their headlines are in the sources list below; the paragraphs that follow draw on their full text.`,
-  )
 
-  const groupIntro = {
-    'Models and labs': "Several of the day's pieces were about models and labs.",
-    'Research': 'Research featured prominently.',
-    'Products': 'On the product side,',
-    'Other stories': 'A few other items rounded out the day.',
-  }
-
-  const globalSeen = new Set()
+  // Paragraph 0: opening (counts + what the day was about + why it matters + strongest source linked).
+  let strongest = null
+  let strongestCount = -1
   for (const g of activeGroups) {
-    const items = groups[g]
-    const claims = []
-    for (const it of items) {
-      const sents = extractSentences(it.fullText, 2, it.title)
+    for (const it of groups[g]) {
+      const n = extractSentences(it.fullText, 3, it.title).length
+      if (n > strongestCount) { strongestCount = n; strongest = it }
+    }
+  }
+  const opening = []
+  opening.push(`On ${longDate(date)}, ${allItems.length} AI item${allItems.length === 1 ? '' : 's'} were gathered from public feeds and ${readItems.length} of them were read in full. The news centred on ${dominant.toLowerCase()}.`)
+  if (strongest) {
+    const cleanTitle = String(strongest.title).replace(/[\[\]]/g, '').trim()
+    opening.push(`The strongest of them: [${cleanTitle}](${strongest.url}).`)
+  }
+  opening.push(`The common thread is that the work moves from announcement to deployment, and the gap between a lab result and a shipped product is where most of the risk sits.`)
+  article.push(opening.join(' '))
+
+  // One paragraph per read item: one story each, source link at the end.
+  const globalSeen = new Set()
+  const itemParas = []
+  for (const g of activeGroups) {
+    for (const it of groups[g]) {
+      const sents = extractSentences(it.fullText, 3, it.title)
+      const fresh = []
       for (const s of sents) {
         const key = s.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 60)
         if (globalSeen.has(key)) continue
         globalSeen.add(key)
-        claims.push({ text: s, source: it.source, url: it.url })
+        fresh.push(s)
       }
+      if (!fresh.length) continue
+      const body = fresh.join(' ')
+      itemParas.push(`${body} ([${it.source}](${it.url}))`)
     }
-    if (!claims.length) continue
-    const collapsed = []
-    for (const c of claims) {
-      const last = collapsed[collapsed.length - 1]
-      if (last && last.url === c.url) {
-        last.text = `${last.text} ${c.text}`
-      } else {
-        collapsed.push({ text: c.text, source: c.source, url: c.url })
-      }
-    }
-    const body = collapsed.map((c) => `${c.text} ([${c.source}](${c.url}))`).join(' ')
-    const para = `${groupIntro[g]} ${body}`.trim()
-    article.push(para)
   }
+  for (const p of itemParas) article.push(p)
 
+  // Where sources disagree / single-source figures.
   article.push(
-    'Where sources disagree, or where a figure comes from only one source, I have kept both phrasings and linked each; single-source figures are reported as that source\'s claim, not as a verified fact.',
+    'Where sources disagree, or where a figure comes from only one source, both phrasings are kept and each is linked; single-source figures are reported as that source\'s claim, not as a verified fact.',
   )
-  article.push(
-    'My read: the common thread across these pieces is that AI work keeps moving from announcement to deployment, and the gap between a lab result and a shipped product is where most of the real risk sits. That is my own reading of the sources above, not a claim any of them made.',
-  )
+
+  // Closing: what it adds up to, no future prediction.
+  const closingParts = [
+    `What it adds up to: ${readItems.length} article${readItems.length === 1 ? '' : 's'} read in full out of ${allItems.length} gathered, ${unreadItems.length} skipped because the page was blocked, paywalled or too short.`,
+  ]
   if (unreadItems.length) {
-    article.push(
-      `Where I could not read the full article I have not repeated its details: ${unreadItems.map((i) => `[${String(i.title).replace(/[\[\]]/g, '')}](${i.url})`).join('; ')}. Feed excerpts are the publishers' own framing, so treat them as claims rather than verified facts.`,
-    )
+    closingParts.push(`Where the full article could not be read, its details are not repeated here: ${unreadItems.map((i) => `[${String(i.title).replace(/[\[\]]/g, '')}](${i.url})`).join('; ')}. Feed excerpts are the publishers' own framing, so treat them as claims rather than verified facts.`)
   }
-  article.push(
-    `What it adds up to: ${readItems.length} article${readItems.length === 1 ? '' : 's'} read, ${allItems.length} gathered, ${unreadItems.length} skipped because the page was blocked, paywalled or too short. The sources are listed below.`,
-  )
+  article.push(closingParts.join(' '))
 
-  return { title, dek, article: article.slice(0, 8), model: 'none' }
+  return { title, dek, article: article.slice(0, 12), model: 'none' }
 }
-
 
 async function modelSynthesis(date, readItems, allItems) {
   const key = process.env.OPENAI_API_KEY
@@ -664,6 +700,9 @@ async function main() {
   const hasAi = allAiResearch.length > 0
   const enough = readItems.length >= 2
 
+  // Only the model path writes prose. The rule-based path cannot reliably
+  // produce connected paragraphs (dangling openers, mixed stories), so it is
+  // not used. Without OPENAI_API_KEY the post stays a short, honest list.
   let synthesis = null
   let synthesisMode = 'none'
   if (hasAi && enough) {
@@ -671,9 +710,6 @@ async function main() {
     if (modelResult) {
       synthesis = modelResult
       synthesisMode = 'model'
-    } else {
-      synthesis = ruleBasedSynthesis(target, readItems, allAiResearch)
-      synthesisMode = 'rule-based'
     }
   }
 

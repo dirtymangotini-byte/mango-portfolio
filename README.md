@@ -34,9 +34,9 @@ Posts live in `content/posts/YYYY-MM-DD.json`. `scripts/build-blog.mjs` writes:
 3. Does a research pass over Hacker News top stories and arXiv (cs.AI, cs.LG) for AI and machine learning items.
 4. Keeps only items dated inside the window (from the last post's date to the end of the target day), with their real links.
 5. For the AI watch, fetches the full text of the top gathered items and writes one synthesised article: a headline that says what the day was about, a short standfirst, and 4 to 8 paragraphs. Every factual claim carries an inline link to a source that was actually read. Blocked or paywalled pages are skipped and not quoted.
-6. If at least two sources were read: runs the model path when `OPENAI_API_KEY` is set, otherwise the rule-based path. The rule-based path builds the article from extracted sentences and themes and never falls back to a bare link list. If fewer than two sources were read, the post stays short and honest.
+6. If at least two sources were read: runs the model path when `OPENAI_API_KEY` is set, which writes the synthesised article (headline, standfirst, 4 to 8 paragraphs). Without the key the post stays a short, honest list of the gathered items; the rule-based synthesiser is kept in `scripts/blog.mjs` for reference but is not used, because its output did not pass the editorial checks. If fewer than two sources were read, the post also stays short and honest.
 7. App update posts stay as release notes but read as a short written update when there is enough to say.
-8. No paid key is needed. `OPENAI_API_KEY` (and optionally `OPENAI_MODEL`, `OPENAI_BASE_URL`) only switches the AI article from rule-based to model-written prose.
+8. A paid key is needed for the synthesised article. Without `OPENAI_API_KEY`, the daily post is a short, honest list of the gathered items. `OPENAI_API_KEY` (and optionally `OPENAI_MODEL`, `OPENAI_BASE_URL`) switches the AI article to model-written prose.
 
 `.github/workflows/daily-blog.yml` runs every day at 06:00 UTC (06:00 UK in winter, 07:00 UK in summer). It runs the two scripts, commits the new post and pushes.
 
