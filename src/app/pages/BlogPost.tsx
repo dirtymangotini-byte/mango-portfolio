@@ -113,7 +113,7 @@ function PostView({ post, posts }: { post: Post; posts: Post[] }) {
               </>
             )}
             <p className="mt-8 text-[13px] leading-relaxed text-faint">
-              {post.generated === 'auto' ? 'Written by the daily workflow from public releases and feeds.' : 'Written by Mango.'}
+              {post.generated === 'auto' ? 'Written from the project\'s release notes and changelog.' : 'Written by Mango.'}
             </p>
           </div>
         </aside>
