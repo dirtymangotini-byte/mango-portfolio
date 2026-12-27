@@ -53,7 +53,7 @@ app.get('/rss.xml', async (c) => {
 <channel>
 <title>${esc(site.name)} — Dev log</title>
 <link>${origin}/blog</link>
-<description>${esc('Dev logs from building ' + site.name + '\'s projects. Every item links to its source.')}</description>
+<description>${esc('Dev logs from building ' + site.name + '\'s projects.')}</description>
 <language>en-gb</language>
 <atom:link href="${origin}/rss.xml" rel="self" type="application/rss+xml"/>
 ${items
