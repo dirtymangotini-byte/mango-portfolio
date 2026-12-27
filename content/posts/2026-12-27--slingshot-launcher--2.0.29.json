@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-27--slingshot-launcher--2.0.29",
+  "date": "2026-12-27",
+  "title": "Slingshot 2.0.29: what's new",
+  "dek": "All nine problems from the last round of phone testing are fixed, in one release.",
+  "kind": "updates",
+  "intro": "Slingshot 2.0.29 is out.",
+  "article": [
+    "All nine problems from the last round of phone testing are fixed, in one release.",
+    "Labels show in full now. Folder and app names wrap onto a second line and shrink the text to fit, instead of cutting off with three dots, and the grid stays lined up.",
+    "The update check can run by itself. The update page has a new setting: off, every day, every week or every month. When a check finds a newer build it sends a notification that opens the update page, and it never downloads or installs on its own.",
+    "News is calmer. A swipe up or down on the News and Messages pages no longer opens the drawer or the notification shade, and double taps and long presses do nothing there. Home pages behave as before. Drag on the chip row and it scrolls sideways, while the story list still scrolls up and down. Search is gone from News. Cards without a picture are plain text now, with no grey placeholder, and image picking is better: it reads the article page when the feed has no picture, which is what caught the Guardian stories.",
+    "The message centre has one switch instead of two, and it does both jobs: read messages and show the Messages page. Messages that arrived before the switch was on are listed from the 48-hour archive. If the permission is missing, the page says so and offers the buttons to fix it. The duplicate Messages row in Which apps to include is gone.",
+    "Every settings row has a proper icon now, Integrations and App rules included.",
+    "490 unit tests pass and the CI run passes on an emulator. I have not run it on the phone yet. Check the drawer labels, the news swipes and chips, and the message centre."
+  ],
+  "sections": [
+    {
+      "heading": "What\u2019s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 2.0.29",
+          "meta": "Slingshot \u00b7 v2.0.29 \u00b7 released 2026-12-27",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.29",
+          "source": "GitHub Releases",
+          "text": "All nine problems from the last round of phone testing are fixed, in one release.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 2.0.29",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.29",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "hand-written",
+  "window": {
+    "from": "2026-12-27T00:00:00.000Z",
+    "to": "2026-12-27T00:00:00.000Z"
+  }
+}
