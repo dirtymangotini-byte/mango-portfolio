@@ -124,7 +124,7 @@ export function Home() {
             </Link>
           </Reveal>
         </div>
-        <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-muted">Dev logs from Mango\'s projects and recent releases. Every item links to its source.</p>
+        <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-muted">Dev logs from Mango\'s projects and recent releases.</p>
         <div className="mt-10 grid gap-5 md:grid-cols-3">
           {latest.map((post, i) => (
             <Reveal key={post.slug} delay={i * 0.06}>
