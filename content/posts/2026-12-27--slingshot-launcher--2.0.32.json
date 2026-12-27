@@ -1,0 +1,47 @@
+
+
+  "slug": "2026-12-27--slingshot-launcher--2.0.32",
+  "date": "2026-12-27",
+  "title": "Slingshot 2.0.32: what's new",
+  "dek": "Home screen folders did not behave like Nova, and three things were wrong.",
+  "kind": "updates",
+  "intro": "Slingshot 2.0.32 is out.",
+  "article": [
+    "Home screen folders did not behave like Nova, and three things were wrong.",
+    "A folder padded itself out with empty icon slots, hid some icons behind a second page, and a folder in the dock opened high above the dock instead of beside its icon. The folder window now sizes to the icons it holds: 5 icons make a 3 by 2 grid, 9 make a 3 by 3. There are no empty rows of padding and no extra empty columns. Every icon sits on one page and the window grows taller instead of paging, so folder page dots, arrows and scrolling are gone.",
+    "A folder now opens next to its icon. A dock folder opens just above the dock icon that opened it, its bottom edge 8dp from the icon top, and grows upward. A home screen folder opens just below its icon, its top edge 8dp from the icon bottom, and grows downward. Both stay inside the folder area and keep the edge nearest the icon close to it. A folder icon keeps the same visible size as an app icon.",
+    "The Message centre gains a Send test notification button. It posts a real test message notification from Slingshot, and the normal message listener reads it and shows it as a row. If Android notifications are not allowed for Slingshot, the button asks for that permission first. A test notification is not saved to the on-phone archive.",
+    "When notification access is off, the screen now says so plainly: Notification access is off, and Slingshot cannot read messages until it is turned on. Its button opens the notification access setting.",
+    "Tests cover the folder grid sizing, one-page layout, folder anchoring, the test notification and the access notice. I have not run it on the phone yet."
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 2.0.32",
+          "meta": "Slingshot · v2.0.32 · released 2026-12-27",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.32",
+          "source": "GitHub Releases",
+          "text": "Home screen folders did not behave like Nova, and three things were wrong.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 2.0.32",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.32",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "hand-written",
+  "window": {
+    "from": "2026-12-27T00:00:00.000Z",
+    "to": "2026-12-27T00:00:00.000Z"
+  }
+}

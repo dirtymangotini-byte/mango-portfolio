@@ -1,0 +1,47 @@
+
+
+  "slug": "2026-12-27--slingshot-launcher--2.0.31",
+  "date": "2026-12-27",
+  "title": "Slingshot 2.0.31: what's new",
+  "dek": "News cards on the launcher had no pictures.",
+  "kind": "updates",
+  "intro": "Slingshot 2.0.31 is out.",
+  "article": [
+    "News cards on the launcher had no pictures.",
+    "BBC, the Guardian and Sky News feeds always carried images, so their cards were fine. Google News top stories and topic pages carried none, so Slingshot had to fetch the article page to find one. The trouble was that Slingshot was sending a made-up consent cookie to Google hosts. Google kept those requests on its \"Before you continue to Google\" consent page, which has no article parameters, so every Google News story failed to resolve to the publisher page and the card stayed blank.",
+    "The fix stops sending that cookie to Google. A consent page is now detected and named in the log instead of being read as an article page. Some publishers, Sky News among them, answer the browser user agent with HTTP 403, so a blocked story page is retried once with the Slingshot user agent.",
+    "Image lookups moved out of the 15 minute background job and into the News page itself: the first 8 stories without a feed image, on 3 worker threads, in the same order. Feeds that carry images keep using them at once. The background job now refreshes feeds only, so Google News pages are not fetched for every source in the background.",
+    "The image cache version went up, so old text-only cards refetch with the new resolver instead of staying blank. Debug builds log the reason for each missing image under the SlingshotNews tag, such as google-consent-wall, blocked (HTTP 403), rate-limited (HTTP 429), timeout, offline, no-image-tag or decode-failed. Release builds do not write those lines.",
+    "Tests cover the cookie rule, consent page detection, the retry, the failure reasons, and the parallel lookup. I have not checked every feed on a real phone."
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 2.0.31",
+          "meta": "Slingshot · v2.0.31 · released 2026-12-27",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.31",
+          "source": "GitHub Releases",
+          "text": "News cards on the launcher had no pictures.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 2.0.31",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.31",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "hand-written",
+  "window": {
+    "from": "2026-12-27T00:00:00.000Z",
+    "to": "2026-12-27T00:00:00.000Z"
+  }
+}

@@ -1,4 +1,5 @@
-{
+
+
   "stargate-mod": [
     "0.11.0",
     "0.10.0",
@@ -20,6 +21,8 @@
   "property-data-platform": [],
   "tesco-reduced-to-clear": [],
   "slingshot-launcher": [
+    "2.0.32",
+    "2.0.31",
     "2.0.30",
     "2.0.29",
     "2.0.28",
