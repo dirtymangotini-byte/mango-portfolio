@@ -40,6 +40,20 @@ export function Work() {
         <Parallax src={project.cover} alt={`${project.title} cover`} className="aspect-[16/10] sm:aspect-[16/8]" strength={5} />
       </motion.div>
 
+      {project.screenshots && project.screenshots.length > 0 ? (
+        <div className="mt-12 grid gap-6 sm:grid-cols-2">
+          {project.screenshots.map((src, i) => (
+            <div key={src} className="overflow-hidden rounded-[24px]" style={{ background: project.tint }}>
+              <img src={src} alt={`${project.title} screenshot ${i + 1}`} className="size-full object-cover" />
+            </div>
+          ))}
+        </div>
+      ) : (
+        <Reveal delay={0.15} className="mt-10 rounded-card border border-line bg-surface-2 px-6 py-5 text-[15px] text-muted">
+          No screenshots are included for this project yet. It runs on a device or inside another app, so a screenshot needs that environment. The cover above is the project mark, not a screenshot.
+        </Reveal>
+      )}
+
       <div className="mt-16 grid gap-12 lg:grid-cols-[320px_1fr] lg:gap-24">
         <Reveal>
           <dl className="grid grid-cols-2 gap-x-6 gap-y-8 text-[14px] lg:grid-cols-1">
