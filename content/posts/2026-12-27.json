@@ -1,0 +1,134 @@
+{
+  "slug": "2026-12-27",
+  "date": "2026-12-27",
+  "title": "Sunday, 27 December 2026: AI watch",
+  "dek": "Today's brief covers 5 AI items from public feeds and 3 research picks from Hacker News and arXiv. Every item links to its source.",
+  "kind": "ai",
+  "intro": "Today's brief covers 5 AI items from public feeds and 3 research picks from Hacker News and arXiv. Every item links to its source.",
+  "sections": [
+    {
+      "heading": "AI watch",
+      "intro": "Recent items from public AI lab and publication feeds, newest first. The text after each headline is the feed's own summary.",
+      "items": [
+        {
+          "title": "Vibe Printing Is the Future of Manufacturing",
+          "meta": "Wired AI · 2026-12-27",
+          "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+          "source": "Wired AI",
+          "text": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home."
+        },
+        {
+          "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+          "meta": "The Decoder · 2026-12-27",
+          "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+          "source": "The Decoder",
+          "text": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill…"
+        },
+        {
+          "title": "It’s Official. I’m a Widget Guy Now",
+          "meta": "Wired AI · 2026-12-27",
+          "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+          "source": "Wired AI",
+          "text": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space."
+        },
+        {
+          "title": "Tencents Hy World 3 turns text or images into editable 3D worlds",
+          "meta": "The Decoder · 2026-12-27",
+          "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+          "source": "The Decoder",
+          "text": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat…"
+        },
+        {
+          "title": "Pangrams AI detector isnt nearly as trustworthy as some people think, new testing shows",
+          "meta": "The Decoder · 2026-12-27",
+          "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+          "source": "The Decoder",
+          "text": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile,…"
+        }
+      ]
+    },
+    {
+      "heading": "Research picks",
+      "intro": "Recent AI and machine learning items from Hacker News and arXiv, newest first. Each entry links to its source or discussion.",
+      "items": [
+        {
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "meta": "Hacker News · 2026-12-27",
+          "url": "https://www.nippon.com/en/articles/-/58275",
+          "source": "Hacker News",
+          "text": "HN discussion with 105 comments."
+        },
+        {
+          "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "meta": "Hacker News · 2026-12-27",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "Hacker News",
+          "text": "HN discussion with 27 comments."
+        },
+        {
+          "title": "OSAI Defense",
+          "meta": "Hacker News · 2026-12-27",
+          "url": "https://osaidefense.org/",
+          "source": "Hacker News",
+          "text": "HN discussion with 35 comments."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "source": "Wired AI",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
+    },
+    {
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "source": "The Decoder",
+      "feed": "https://the-decoder.com/feed/"
+    },
+    {
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "source": "Wired AI",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
+    },
+    {
+      "title": "Tencents Hy World 3 turns text or images into editable 3D worlds",
+      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "source": "The Decoder",
+      "feed": "https://the-decoder.com/feed/"
+    },
+    {
+      "title": "Pangrams AI detector isnt nearly as trustworthy as some people think, new testing shows",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "source": "The Decoder",
+      "feed": "https://the-decoder.com/feed/"
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "feed": "https://news.ycombinator.com/"
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "Hacker News",
+      "feed": "https://news.ycombinator.com/"
+    },
+    {
+      "title": "OSAI Defense",
+      "url": "https://osaidefense.org/",
+      "source": "Hacker News",
+      "feed": "https://news.ycombinator.com/"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "window": {
+    "from": "2026-12-27T00:00:00.000Z",
+    "to": "2026-12-28T00:00:00.000Z"
+  }
+}
