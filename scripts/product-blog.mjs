@@ -3,7 +3,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { cleanText, isSkippableLine, toProseIdeas, UNTESTED_LINE } from './prose.mjs'
+import { cleanText, toProseIdeas } from './prose.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const postsDir = join(root, 'content', 'posts')
@@ -104,9 +104,11 @@ async function scanRepo(cfg) {
     const outFile = join(postsDir, `${target}-${repo}-${v.replace(/[^a-zA-Z0-9.-]/g, '_')}.json`)
     const slug = `${target}--${repo}--${v}`
     const ideas = toProseIdeas(notes)
-    const paragraphs = ideas.length ? ideas : [`A short note on ${cfg.app} version ${v}.`]
-    const dek = cleanText(paragraphs[0], 160)
-    const article = [...paragraphs, UNTESTED_LINE]
+    const oneChange = ideas[0] || null
+    const shipped = `${cfg.app} ${v} is out.`
+    const linkLine = `Release notes: ${url}`
+    const article = [shipped, ...(oneChange ? [oneChange] : []), linkLine]
+    const dek = cleanText(shipped, 160)
     const post = {
       slug, date: target, title: `${cfg.app} ${v}: what's new`, dek, kind: 'product',
       intro: `${cfg.app} ${v} is out.`, article,
