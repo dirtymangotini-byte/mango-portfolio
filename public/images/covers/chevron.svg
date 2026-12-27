@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#1b1b1f"/>
+  <g fill="none" stroke="#f5c542" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="400,80 620,250 400,420 180,250" />
+    <polygon points="400,140 560,250 400,360 240,250" opacity="0.6"/>
+  </g>
+  <text x="400" y="470" text-anchor="middle" font-family="monospace" font-size="22" fill="#f5c542">Chevron · Stargate mod</text>
+</svg>

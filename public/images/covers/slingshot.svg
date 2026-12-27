@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#eef2f7"/>
+  <g fill="none" stroke="#2f5a48" stroke-width="12" stroke-linecap="round">
+    <circle cx="400" cy="250" r="120"/>
+    <path d="M400 130 L400 60 M400 370 L400 440 M280 250 L210 250 M520 250 L590 250"/>
+    <circle cx="400" cy="250" r="40" fill="#2f5a48"/>
+  </g>
+  <text x="400" y="470" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#2f5a48">Slingshot launcher</text>
+</svg>
