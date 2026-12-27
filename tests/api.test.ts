@@ -1,7 +1,8 @@
 import { expect, test } from 'bun:test'
 import app from '../src/worker/index'
 
-// The Worker calls the public GitHub file; if that fails the bundled posts are used.
+// The Worker calls the public GitHub file; in tests the request fails and the
+// bundled posts are used instead.
 const bundled = (await import('../src/data/blog')).bundled
 
 test('posts API returns the bundled daily posts newest first', async () => {
