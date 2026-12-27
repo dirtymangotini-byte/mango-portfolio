@@ -37,6 +37,7 @@ Posts live in `content/posts/YYYY-MM-DD.json`. `scripts/build-blog.mjs` writes:
 6. If at least two sources were read: runs the model path when `OPENAI_API_KEY` is set, which writes the synthesised article (headline, standfirst, 4 to 8 paragraphs). Without the key the post stays a short, honest list of the gathered items; the rule-based synthesiser is kept in `scripts/blog.mjs` for reference but is not used, because its output did not pass the editorial checks. If fewer than two sources were read, the post also stays short and honest.
 7. App update posts stay as release notes but read as a short written update when there is enough to say.
 8. A paid key is needed for the synthesised article. Without `OPENAI_API_KEY`, the daily post is a short, honest list of the gathered items. `OPENAI_API_KEY` (and optionally `OPENAI_MODEL`, `OPENAI_BASE_URL`) switches the AI article to model-written prose.
+9. If a post file for today already exists (for example a hand-written one), the workflow leaves it alone: it skips generation for that day, still rebuilds the index, RSS and sitemap, and commits and pushes only if something changed.
 
 `.github/workflows/daily-blog.yml` runs every day at 06:00 UTC (06:00 UK in winter, 07:00 UK in summer). It runs the two scripts, commits the new post and pushes.
 

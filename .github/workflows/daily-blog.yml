@@ -25,7 +25,19 @@ jobs:
         with:
           node-version: 20
 
+      - name: Check for a hand-written post for today
+        id: handwritten
+        run: |
+          TODAY=$(TZ=Europe/London date +%Y-%m-%d)
+          if [ -f "content/posts/${TODAY}.json" ]; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+            echo "Hand-written post for ${TODAY} exists; skipping generation."
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Gather real items and write the post
+        if: steps.handwritten.outputs.exists != 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # Optional. With no key the post stays a short, honest list of the
@@ -36,6 +48,7 @@ jobs:
         run: node scripts/blog.mjs
 
       - name: Scan product repos for new features
+        if: steps.handwritten.outputs.exists != 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/product-blog.mjs
@@ -76,4 +89,6 @@ jobs:
             -d '{"ref":"main"}'
       - name: Optional deploy hook
         if: steps.commit.outputs.changed == 'true' && env.HOOK != ''
+        env:
+          HOOK: ${{ secrets.FREEBUFF_DEPLOY_HOOK }}
         run: curl -fsS -X POST "$HOOK"

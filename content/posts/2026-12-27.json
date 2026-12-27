@@ -1,82 +1,29 @@
 {
   "slug": "2026-12-27",
   "date": "2026-12-27",
-  "title": "AI news on Sunday, 27 December 2026 centred on models and labs.",
-  "dek": "A rule-based synthesis of 8 articles read on Sunday, 27 December 2026, covering models and labs, products, other stories. Every claim links to a source that was read.",
+  "title": "The day AI got ahead of the checks that catch it",
+  "dek": "A claimed Millennium Prize proof nobody has verified, an AI detector that fails its own tests, and coding agents that write faster than any pipeline can check. Three stories, one gap.",
   "kind": "ai",
-  "intro": "Assembled by a rule-based synthesiser from the articles below, not by a language model. Every factual sentence links to a source that was read.",
+  "intro": "Written by reading the articles in full, with every factual claim linked to the source it came from.",
   "article": [
-    "On Sunday, 27 December 2026 I gathered 9 AI items from public feeds and read 8 of them in full. Their headlines are in the sources list below; the paragraphs that follow draw on their full text.",
-    "Several of the day's pieces were about models and labs. The company published its latest results on GitHub just days after proposing a proof of the weaker form on December 19. For Abhishek Saha, a math professor in London, OpenAI's progress is \"the clearest sign yet of something RSI-like going on internally. ([The Decoder](https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/)) The feature is in beta on iOS and Android and is accessible only to users of Claude’s paid plans, which start at $20 a month. In my tests, I requested a new widget using Claude’s mobile app and set my phone down for 30 minutes. ([Wired AI](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)) Hy World 3 beat its rivals in a comparison published by Tencent but fell short of the company's own standard for geometry. Its new Hy World 3 model turns text, images, or a panorama into a 3D scene you can explore, rearrange, add to, or connect to other scenes. ([The Decoder](https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/)) Intel is delivering on this vision across its GPU products, including the upcoming Intel® GPU D270. It requires a mature and adaptable software stack that can rapidly enable new model architectures and unlock their performance through the open-source tools developers already use. ([Hacker News](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html))",
-    "On the product side, Jamir Nazir reportedly used speech-to-text software for a novel Pangram flagged as AI-generated. But when he used the same prompt for stories about current events, Pangram rated them as 100 percent AI-generated. ([The Decoder](https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/))",
-    "A few other items rounded out the day. The lamps are 3D printed at Zhang’s New York City studio, though the custom electronics still come from China. Kelin Zhang, founder of design studio Tenderworld, and software designer Josh Puckett recently launched an AI tool that lets customers design their own modular lamp, called Autumn Moon. ([Wired AI](https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/)) Verification in a Software Factory explains what a gate can prove and where human review belongs. In September 2026, in Richard Seidl’s podcast, I described such a hook in the German episode Wie man Regeln und Skills baut, damit Agenten sich erinnern (opens in a new tab): when the agent changes a frontend component, it runs the accessibility test. ([Hacker News](https://www.hackersandwizards.dev/blog/2026/verification-levels/)) It entered wider public use in 2026 following the UNESCO World Heritage inscription of the Asuka-Fujiwara archaeological sites in Nara Prefecture, which represent Japan’s earliest centralized capitals. Editors at the Japanese dictionary publisher Sanseidō picked gyurareru (ギュられる) as their word of the year for 2026, a term describing the unwelcome fate of humans brushed aside by the “singularity” of advancing AI. ([Hacker News](https://www.nippon.com/en/articles/-/58275))",
-    "Where sources disagree, or where a figure comes from only one source, I have kept both phrasings and linked each; single-source figures are reported as that source's claim, not as a verified fact.",
-    "My read: the common thread across these pieces is that AI work keeps moving from announcement to deployment, and the gap between a lab result and a shipped product is where most of the real risk sits. That is my own reading of the sources above, not a claim any of them made.",
-    "Where I could not read the full article I have not repeated its details: [OSAI Defense](https://osaidefense.org/). Feed excerpts are the publishers' own framing, so treat them as claims rather than verified facts.",
-    "What it adds up to: 8 articles read, 9 gathered, 1 skipped because the page was blocked, paywalled or too short. The sources are listed below."
+    "Three of Sunday 27 December's AI stories had nothing in common on the surface: a claimed mathematical proof, a disputed text detector and a blog post about test pipelines. Read together they describe one problem. What AI produces now arrives faster than the process that checks it, and most people have no way to tell the difference between work that has been checked and work that has not.",
+    "Start with the biggest claim. OpenAI says its model has proved the stronger form of the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize Problems ([The Decoder](https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/)). The company's results went up on GitHub six days after it proposed a proof of the weaker form on 19 December. Neither proof has been independently reviewed. The maths may turn out to be right, and by one account it is astonishing: the model developed two new theories along the way, one of which alone runs to four companion papers. The point is that nobody outside OpenAI has confirmed any of it yet, and the announcement came first.",
+    "The second story is about the tools built to police that gap. XDA Developers editor Adam Conway spent weeks testing Pangram, an AI text detector sold as accurate, and found it could be swung by a pair of quotation marks ([The Decoder](https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/)). Text he dictated into Apple Voice Memos scored 100 percent AI-generated even after he edited it by hand. An entirely ChatGPT-written story about Napster, written in the style of 2001, was rated 100 percent human. A version upgrade changed verdicts on the same text. Conway still calls the tool broadly accurate; the scores, he says, carry far less weight than people give them.",
+    "The third story is the practical one, and it is aimed at people who build software with agents. Benedikt Stemmildt argues that small agent tasks slow a team down because every change pays for the build, the browser tests and the pipeline again ([hackers&wizards](https://www.hackersandwizards.dev/blog/2026/verification-levels/)). His fix is to run each check at the earliest level where it is cheap, from a hook inside the agent's own loop up to the pipeline, and never repeat it later. One line in that piece names the real cost of getting it wrong: the less a person supervises the agent, the more of the feedback has to be deterministic, which means written as a test rather than left to a model's judgment.",
+    "Two smaller items point the same way. Japan's word of the year is \"gyurareru\", a term for losing your job to AI ([Nippon.com](https://www.nippon.com/en/articles/-/58275)), a sign that the change is now being named in ordinary life as well as in labs. And Tencent's Hy World 3 turns text into editable 3D scenes, but beat its rivals in a comparison Tencent itself published while still falling short of the company's own geometry standard ([The Decoder](https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/)), which is a reminder that vendor benchmarks describe the vendor.",
+    "My read: the interesting question this week is not what these systems can do. It is who checks them, and whether that check can keep up. A proof needs a referee. A detector needs a test it can fail. A coding agent needs a gate that runs before the merge. In all three cases the checking is slower, less visible and far less funded than the thing being checked.",
+    "What it adds up to: expect more announcements of results before verification, more numbers from tools that cannot stand behind them, and more teams learning that the bottleneck moved from writing to proving. That is a better problem to have than the old one, as long as the proving gets the attention the writing now gets."
   ],
   "sections": [],
   "sources": [
-    {
-      "title": "Vibe Printing Is the Future of Manufacturing",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-      "source": "Wired AI",
-      "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
-    },
-    {
-      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-      "source": "The Decoder",
-      "feed": "https://the-decoder.com/feed/"
-    },
-    {
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "source": "Wired AI",
-      "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
-    },
-    {
-      "title": "Tencents Hy World 3 turns text or images into editable 3D worlds",
-      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-      "source": "The Decoder",
-      "feed": "https://the-decoder.com/feed/"
-    },
-    {
-      "title": "Pangrams AI detector isnt nearly as trustworthy as some people think, new testing shows",
-      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-      "source": "The Decoder",
-      "feed": "https://the-decoder.com/feed/"
-    },
-    {
-      "title": "Agents write code faster than your pipeline can check it",
-      "url": "https://www.hackersandwizards.dev/blog/2026/verification-levels/",
-      "source": "Hacker News",
-      "feed": "https://news.ycombinator.com/"
-    },
-    {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "source": "Hacker News",
-      "feed": "https://news.ycombinator.com/"
-    },
-    {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "source": "Hacker News",
-      "feed": "https://news.ycombinator.com/"
-    },
-    {
-      "title": "OSAI Defense",
-      "url": "https://osaidefense.org/",
-      "source": "Hacker News",
-      "feed": "https://news.ycombinator.com/"
-    }
+    {"title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem", "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/", "source": "The Decoder", "feed": "https://the-decoder.com/feed/"},
+    {"title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows", "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/", "source": "The Decoder", "feed": "https://the-decoder.com/feed/"},
+    {"title": "Your agents write code faster than your pipeline can check it", "url": "https://www.hackersandwizards.dev/blog/2026/verification-levels/", "source": "Hacker News", "feed": "https://news.ycombinator.com/"},
+    {"title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI", "url": "https://www.nippon.com/en/articles/-/58275", "source": "Hacker News", "feed": "https://news.ycombinator.com/"},
+    {"title": "Tencents Hy World 3 turns text or images into editable 3D worlds", "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/", "source": "The Decoder", "feed": "https://the-decoder.com/feed/"}
   ],
-  "generated": "auto",
-  "model": "none",
-  "synthesis": "rule-based",
-  "window": {
-    "from": "2026-12-27T00:00:00.000Z",
-    "to": "2026-12-28T00:00:00.000Z"
-  }
+  "generated": "manual",
+  "model": "buffy",
+  "synthesis": "hand-written",
+  "window": {"from": "2026-12-27T00:00:00.000Z", "to": "2026-12-28T00:00:00.000Z"}
 }
