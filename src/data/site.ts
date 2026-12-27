@@ -51,10 +51,10 @@ export const projects: Project[] = [
     live: 'https://dirtymangotini-byte.github.io/nhs-provider-atlas/',
     repo: 'https://github.com/dirtymangotini-byte/nhs-provider-atlas',
     body: [
-      'The atlas joins 325,225 NHS England providers with 35,086 Care Quality Commission ratings and adds 2.3 million facts from 14 NHS England statistics work areas into one tidy schema.',
+      'I joined 325,225 NHS England providers with 35,086 Care Quality Commission ratings and added 2.3 million facts from 14 NHS England statistics work areas into one tidy schema.',
       'A Python pipeline downloads, parses and joins ODS reports, CQC data and published statistics. Loads are idempotent, each batch records the source file checksum, and every fact keeps its source. FastAPI serves the same data as a read-only API with OpenAPI docs.',
-      'The React and TypeScript dashboard runs on GitHub Pages with no API and no network at run time. It has a map, a searchable directory, trust pages, standards, an NHS at a glance view, pressure and flow screens, downloads and freshness tracking.',
-      'The collection layer is a separate repo, nhs-public-data, which runs every UK morning and commits updated outputs only when they change.',
+      'The React and TypeScript dashboard runs on GitHub Pages with no API and no network at run time: a map, a searchable directory, trust pages, standards, an NHS at a glance view, pressure and flow screens, downloads and freshness tracking.',
+      'The collection layer is a separate repo, nhs-public-data. It runs every UK morning and commits updated outputs only when they change.',
     ],
     size: 'large',
   },
@@ -89,7 +89,7 @@ export const projects: Project[] = [
     live: 'https://dirtymangotini-byte.github.io/tesco-reduced-to-clear/',
     repo: 'https://github.com/dirtymangotini-byte/tesco-reduced-to-clear',
     body: [
-      'The tool uses the public JSON gateway that tesco.com pages call. It builds a saved price history for online products at New Malden Extra and a Reduced to Clear list, without scraping HTML or needing a login.',
+      'I use the public JSON gateway that tesco.com pages call. It builds a saved price history for online products at New Malden Extra and a Reduced to Clear list, without scraping HTML or needing a login.',
       'The latest full-store scan in the README (18 December 2026) reached 36,413 products, and 2,402 products had a live Reduced to Clear promotion. The browser page shows the latest snapshot, price drops, saved price charts, a watchlist and a store trip list.',
       'A GitHub Actions workflow runs once a day at 06:17 UTC, scans the store, rebuilds the page data and commits new snapshots. The page says next to the data what its limits are: price history starts when a scan was saved, and in-store shelf reductions that never reach tesco.com cannot be seen.',
     ],
@@ -107,7 +107,7 @@ export const projects: Project[] = [
     live: 'https://dirtymangotini-byte.github.io/mango-city/',
     repo: 'https://github.com/dirtymangotini-byte/mango-city',
     body: [
-      'Mango City is a browser take on the landlord tycoon formula with its own code, look, name and data. London is drawn as a schematic map of 90 real venues from OpenStreetMap.',
+      'Mango City is my browser take on the landlord tycoon formula, with its own code, look, name and data. London is drawn as a schematic map of 90 real venues from OpenStreetMap.',
       'Players buy and sell share slices, collect daily rent from footfall, pay running costs, upgrade venues, make offers and climb area, city and world leaderboards. A daily tick moves prices, pays rent and runs the computer rivals.',
       'The architecture is a static React build on GitHub Pages with a Supabase Postgres backend, row-level security for signed-in players and a daily world tick. The live demo runs in demo mode in the browser until a Supabase project is connected.',
     ],
@@ -143,8 +143,11 @@ export const projects: Project[] = [
     live: 'https://github.com/dirtymangotini-byte/stargate-mod/releases',
     repo: 'https://github.com/dirtymangotini-byte/stargate-mod',
     body: [
-      'Chevron is a Stargate mod for Minecraft. It adds stargate blocks that dial and open wormholes to other worlds.',
-      'Built with Java and the Minecraft modding toolchain. Releases are published on GitHub.',
+      'Chevron is my Stargate mod for Minecraft: stargate blocks that dial and open wormholes to other worlds.',
+      'It runs the full Stargate set: Stargate, Pegasus Stargate, DHD, Address Book and Iris; 7-, 8- and 9-symbol dialling; a nine-slot dial screen. Nine-chevron dialling needs a ZPM at 10% charge and uses 10%; a wrong nine-chevron address gives a clear message.',
+      'Nine gate worlds to travel to: Abydos, Chulak, Dakara, Cimmeria, Langara, Lantea, Othala, Celestis and Destiny. Plus SGC base blocks, naquadah, trinium and naquadria ores and blocks, a reactor multiblock, generator, transport rings and a city shield.',
+      "Weapons, armour and devices: P90, MP5, Staff Weapon, Zat'nik'tel, Ribbon Device, Goa'uld Healing Device, Asgard Beaming Device, SGC armour, ZPM and crystals.",
+      'The v0.12.0 release was a completion pass: I wrote tools/audit_registry.py to audit every registered block, item, mob, recipe, loot table, blockstate, language key, model reference and JSON file, and ran a final registry and survival pass so every block has a loot table, blockstate and block item, every item has a recipe or a world mining source, and every mob has a spawn and drop check. I also rewrote the README, CHANGELOG and CREDITS. There is no new third-party code; reuse is unchanged from v0.5.0: Bren-Reforged Unofficial (MIT) for gun patterns and Simple Planes (LGPL-3.0) for seat and pilot patterns, with the adapted part staying LGPL-3.0.',
       'There is no live demo or screenshot here yet: the mod runs inside Minecraft, which needs a local game client. The cover above is the project mark, not a screenshot.',
     ],
     size: 'small',
@@ -201,6 +204,7 @@ export const projects: Project[] = [
     body: [
       'Second Brain is a private, phone-first Android notebook. Notes, tasks, tags, pin and archive, a daily note and full-text search, all stored locally.',
       'Exports as Markdown zip, plain text zip or a JSON backup. An in-app updater checks GitHub Releases.',
+      'Version 0.3.0 adds an optional AI layer that uses your own key.',
       'It is an Android app, so there is no browser demo. Screenshots need a phone; none are included here yet.',
     ],
     size: 'small',
@@ -279,7 +283,7 @@ export const about = {
   paragraphs: [
     'My work starts with data. I collect public datasets, normalise them into one schema and keep the source and checksum beside every row. The NHS Provider Atlas shows the result: a Python pipeline, SQLite, a FastAPI service and a React dashboard that runs on GitHub Pages with no server.',
     'I also build the apps around the data. That includes a Tesco price tracker that scans once a day, Mango City with a Supabase backend, browser games, a Stargate Minecraft mod called Chevron, and private Android apps in Kotlin and Jetpack Compose: Willow, Story Forge and Second Brain.',
-    'Everything on this site links to a public repository or a live demo. The dev log records work on the projects and each release, and every item in it links to its source.',
+    'Everything on this site links to a public repository or a live demo. The dev log records work on the projects and each release.',
   ],
   facts: [
     ['Based in', 'United Kingdom'],
