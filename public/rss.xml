@@ -13,7 +13,7 @@
 <title>Story Forge 0.3.0: what&apos;s new</title>
 <link>https://dirtymangotini-byte.github.io/blog/2026-12-27--story-forge-android--0.3.0</link>
 <pubDate>Sun, 27 Dec 2026 08:00:00 GMT</pubDate>
-<description>Story Forge 0.3.0 is out.</description>
+<description>This release is about planning a chapter before you write it.</description>
 </item>
 <item>
 <title>Chevron 0.12.0: what&apos;s new</title>
@@ -28,10 +28,10 @@
 <description>The big change is search by meaning. Second Brain now carries embeddings on the phone, so a search for gardening finds the note about your tomatoes even when that word is nowhere in it. Keyword search works as before, the search screen shows which mode you are in, and the index builds in the background and says when it is only part done.</description>
 </item>
 <item>
-<title>Willow Period Tracker 1.8.0: what&apos;s new</title>
+<title>Willow 1.8.0: what&apos;s new</title>
 <link>https://dirtymangotini-byte.github.io/blog/2026-12-24--willow-period-tracker--1.8.0</link>
 <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
-<description>Pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak.</description>
+<description>This one is mostly about the everyday things that are easy to forget.</description>
 </item>
 </channel>
 </rss>

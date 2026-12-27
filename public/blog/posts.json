@@ -44,13 +44,16 @@
     "slug": "2026-12-27--story-forge-android--0.3.0",
     "date": "2026-12-27",
     "title": "Story Forge 0.3.0: what's new",
-    "dek": "Story Forge 0.3.0 is out.",
+    "dek": "This release is about planning a chapter before you write it.",
     "kind": "updates",
     "intro": "Story Forge 0.3.0 is out.",
     "article": [
-      "Story Forge 0.3.0 is out.",
-      "Scene and sequel planner: plan a chapter or scene with scene goal, conflict, and setback, then sequel reaction, dilemma, and decision.",
-      "Release notes: https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.3.0"
+      "This release is about planning a chapter before you write it.",
+      "The scene and sequel planner is the main addition. Plan a scene with a goal, a conflict and a setback, then plan the sequel: the reaction, the dilemma and the decision. Those plans go into the chapter prompt, so the writing starts from your plan instead of a blank page.",
+      "Try-fail cycles let you track attempts toward a goal and how each one ended. The app counts the fails before the win, and it points out a goal that is won too easily, which usually means the chapter has no tension in it.",
+      "There is also a promise and payoff register. Note a promise set up in a chapter and tie it to the chapter that pays it off. The continuity check now warns about promises that were never paid off.",
+      "The database moved from 2 to 3 for the new tables, and existing stories keep every row. Settings has a What's new screen that works offline, newest first, and the repo has a CHANGELOG.md built from the same text.",
+      "The JVM unit tests and the API 36 emulator journey pass before a release is made. I have not opened it on a phone yet."
     ],
     "sections": [
       {
@@ -62,7 +65,7 @@
             "meta": "Story Forge \u00b7 v0.3.0 \u00b7 released 2026-12-27",
             "url": "https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.3.0",
             "source": "CHANGELOG.md",
-            "text": "Story Forge 0.3.0 is out.",
+            "text": "This release is about planning a chapter before you write it.",
             "bullets": []
           }
         ]
@@ -77,7 +80,7 @@
     ],
     "generated": "auto",
     "model": "none",
-    "synthesis": "rule-based"
+    "synthesis": "hand-written"
   },
   {
     "slug": "2026-12-27--stargate-mod--0.12.0",
@@ -169,19 +172,17 @@
   {
     "slug": "2026-12-24--willow-period-tracker--1.8.0",
     "date": "2026-12-24",
-    "title": "Willow Period Tracker 1.8.0: what's new",
-    "dek": "Pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak.",
+    "title": "Willow 1.8.0: what's new",
+    "dek": "This one is mostly about the everyday things that are easy to forget.",
     "kind": "product",
     "intro": "Willow Period Tracker 1.8.0 is out.",
     "article": [
-      "Pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak.",
-      "I added contraception renewals: add an implant, IUD or coil, injection, patch or ring with the date it needs renewing, and get a reminder 7 days before. Willow never guesses how long a method lasts.",
-      "Hygiene reminders for a cup, pad, tampon or disc with your own interval. Tampon reminders always show the toxic shock safety line and a source link.",
-      "I added a sex note you can add to the detailed log beside Protected, Unprotected and Solo.",
-      "I added a home screen calendar widget with recorded days and estimated period and fertile days. It shows no estimates when a forecast is refused, and no period or fertile words in discreet mode.",
-      "I added discreet notifications: switches for neutral wording and hiding content on the lock screen now apply to every notification.",
-      "I added a What's new screen in Settings and a CHANGELOG.md file, both built from the same bundled text. Works offline.",
-      "I have not tested this release against a clean install yet. If something breaks, open an issue on the repository."
+      "This one is mostly about the everyday things that are easy to forget.",
+      "There is a pill pack now. Set a start date and a pack size, mark Took it or Skipped once a day, and you get a pack summary and a streak that does not flatter you.",
+      "You can also add a contraception renewal: an implant, IUD or coil, injection, patch or ring, with the date it needs renewing, and a reminder 7 days before. Willow never guesses how long a method lasts.",
+      "Hygiene reminders cover a cup, pad, tampon or disc, at an interval you set. A tampon reminder always shows the toxic shock safety line and its source, because that one matters.",
+      "Smaller things. A sex note beside Protected, Unprotected and Solo. A home screen calendar widget with recorded days and estimated period and fertile days, which shows nothing when a forecast is refused and no period words in discreet mode. And the discreet notification switches now apply to every notification.",
+      "Settings has a What's new screen that works offline, and the repo has a CHANGELOG.md with the same text."
     ],
     "sections": [
       {
@@ -193,7 +194,7 @@
             "meta": "Willow Period Tracker \u00b7 v1.8.0 \u00b7 released 2026-12-24",
             "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.8.0",
             "source": "GitHub Releases",
-            "text": "Pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak.",
+            "text": "This one is mostly about the everyday things that are easy to forget.",
             "bullets": []
           }
         ]
@@ -208,6 +209,6 @@
     ],
     "generated": "auto",
     "model": "none",
-    "synthesis": "rule-based"
+    "synthesis": "hand-written"
   }
 ]
