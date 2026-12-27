@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-27--slingshot-launcher--2.0.30",
+  "date": "2026-12-27",
+  "title": "Slingshot 2.0.30: what's new",
+  "dek": "Three things that were quietly broken are fixed in this one: the message centre, home screen folders, and News.",
+  "kind": "updates",
+  "intro": "Slingshot 2.0.30 is out.",
+  "article": [
+    "Three things that were quietly broken are fixed in this one: the message centre, home screen folders, and News.",
+    "The notification listener in the message centre could stop silently, and nothing asked Android to reconnect it. After a restart, no messages loaded until it connected. There is now a 15-minute watchdog with no wake lock that rebinds the listener when it drops, then re-reads active notifications and the archive. It runs on app start, switch on, reboot, app update, and when the page opens. The recent list moved from 48 hours to 7 days.",
+    "Home screen folder icons were growing without limit. They are now capped to app icon size, and an open folder keeps one fixed grid with pages.",
+    "News feeds now refresh in the background on the chosen interval with a saved on-phone cache, so the page shows stories at once. A refresh also starts on app start, News switch on, feed or interval change, page open, and after reboot. Only feed addresses leave the phone.",
+    "Notification capture still needs a real phone check before I trust it."
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 2.0.30",
+          "meta": "Slingshot · v2.0.30 · released 2026-12-27",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.30",
+          "source": "GitHub Releases",
+          "text": "Three things that were quietly broken are fixed in this one: the message centre, home screen folders, and News.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 2.0.30",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.30",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "hand-written",
+  "window": {
+    "from": "2026-12-27T00:00:00.000Z",
+    "to": "2026-12-27T00:00:00.000Z"
+  }
+}
