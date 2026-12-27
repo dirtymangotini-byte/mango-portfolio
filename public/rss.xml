@@ -4,10 +4,10 @@
 <title>Dirty Mangotini — Dev log</title>
 <link>https://dirtymangotini-byte.github.io/blog</link>
 <item>
-<title>Willow Period Tracker 1.9.0: what&apos;s new</title>
+<title>Willow 1.9.0: what&apos;s new</title>
 <link>https://dirtymangotini-byte.github.io/blog/2026-12-27--willow-period-tracker--1.9.0</link>
 <pubDate>Sun, 27 Dec 2026 08:00:00 GMT</pubDate>
-<description>Willow Period Tracker 1.9.0 is out.</description>
+<description>Three changes this time, all about keeping your data in your own hands.</description>
 </item>
 <item>
 <title>Story Forge 0.3.0: what&apos;s new</title>
@@ -25,7 +25,7 @@
 <title>Second Brain 0.4.0: what&apos;s new</title>
 <link>https://dirtymangotini-byte.github.io/blog/2026-12-27--second-brain-android--0.4.0</link>
 <pubDate>Sun, 27 Dec 2026 08:00:00 GMT</pubDate>
-<description>Second Brain 0.4.0 is out.</description>
+<description>The big change is search by meaning. Second Brain now carries embeddings on the phone, so a search for gardening finds the note about your tomatoes even when that word is nowhere in it. Keyword search works as before, the search screen shows which mode you are in, and the index builds in the background and says when it is only part done.</description>
 </item>
 <item>
 <title>Willow Period Tracker 1.8.0: what&apos;s new</title>

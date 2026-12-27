@@ -1,26 +1,28 @@
 {
   "slug": "2026-12-27--willow-period-tracker--1.9.0",
   "date": "2026-12-27",
-  "title": "Willow Period Tracker 1.9.0: what's new",
-  "dek": "Willow Period Tracker 1.9.0 is out.",
+  "title": "Willow 1.9.0: what's new",
+  "dek": "Three changes this time, all about keeping your data in your own hands.",
   "kind": "updates",
   "intro": "Willow Period Tracker 1.9.0 is out.",
   "article": [
-    "Willow Period Tracker 1.9.0 is out.",
-    "One clinician summary: it stays in Data and backup under Share and export as Clinic PDF. The Patterns link and the simple-mode More button that led to a second summary are gone, and Help points to the one place.",
-    "Release notes: https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.9.0"
+    "Three changes this time, all about keeping your data in your own hands.",
+    "There is one clinician summary now, in Settings, then Data and backup, then Share and export, then Clinic PDF. I removed the second copy and both links that led to it, so there is one way to make it and no way to land on a different one by accident.",
+    "You can also save an encrypted backup off the phone. Pick Save encrypted backup, set a passphrase twice, then choose where the file goes: a cloud drive, a memory card or a folder. Everything in it is encrypted with AES-256-GCM, with a key built from your passphrase. The file name and the date are not hidden. If you lose the passphrase, that file cannot be opened, and that includes me.",
+    "The in-app updater is stricter as well. After it downloads an update, it checks the package name, the version code and the signing certificate against the app on your phone. If any of them do not match, it deletes the file and says so, instead of offering to install. A different key, an unsigned file or an older build all get refused.",
+    "378 unit tests pass, lint passes, and the emulator journey passes on API 36. I have not run this on a real phone yet. The download that should be refused was covered by unit tests, not by hand."
   ],
   "sections": [
     {
-      "heading": "What’s new",
+      "heading": "What\u2019s new",
       "intro": "What changed in this version.",
       "items": [
         {
           "title": "Willow Period Tracker 1.9.0",
-          "meta": "Willow Period Tracker · v1.9.0 · released 2026-12-27",
+          "meta": "Willow Period Tracker \u00b7 v1.9.0 \u00b7 released 2026-12-27",
           "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.9.0",
           "source": "CHANGELOG.md",
-          "text": "Willow Period Tracker 1.9.0 is out.",
+          "text": "Three changes this time, all about keeping your data in your own hands.",
           "bullets": []
         }
       ]
@@ -35,7 +37,7 @@
   ],
   "generated": "auto",
   "model": "none",
-  "synthesis": "rule-based",
+  "synthesis": "hand-written",
   "window": {
     "from": "2026-12-27T00:00:00.000Z",
     "to": "2026-12-27T00:00:00.000Z"

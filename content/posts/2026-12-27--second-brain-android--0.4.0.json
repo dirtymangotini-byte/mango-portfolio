@@ -2,25 +2,27 @@
   "slug": "2026-12-27--second-brain-android--0.4.0",
   "date": "2026-12-27",
   "title": "Second Brain 0.4.0: what's new",
-  "dek": "Second Brain 0.4.0 is out.",
+  "dek": "The big change is search by meaning. Second Brain now carries embeddings on the phone, so a search for gardening finds the note about your tomatoes even when that word is nowhere in it. Keyword search works as before, the search screen shows which mode you are in, and the index builds in the background and says when it is only part done.",
   "kind": "updates",
   "intro": "Second Brain 0.4.0 is out.",
   "article": [
-    "Second Brain 0.4.0 is out.",
-    "Meaning search on the phone: find notes by meaning, not only by their words. The bundled embedding model runs on this phone with no key and no download. Search now shows whether it is in Keyword mode or Meaning mode. Keyword search works the same as before.",
-    "Release notes: https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.4.0"
+    "The big change is search by meaning. Second Brain now carries embeddings on the phone, so a search for gardening finds the note about your tomatoes even when that word is nowhere in it. Keyword search works as before, the search screen shows which mode you are in, and the index builds in the background and says when it is only part done.",
+    "You can also write and ask without a key. Choose On this phone (no key) in Settings, then AI, and run Test. Brain dump and Ask your notes then run on the phone, in aeroplane mode too. On a phone without memory to spare it says so plainly and falls back instead of failing quietly. Own-key providers are still there.",
+    "There is a new Review screen: tasks that are due, open loops, notes gone stale, and notes still sitting in the Inbox. It is a small place to clear the backlog.",
+    "The database moved to version 3 with a migration that keeps your notes, and the app now carries its CHANGELOG.md, so What's new works offline, newest first, back to 0.1.0.",
+    "101 unit tests, lint and the debug build pass, and 12 instrumented tests pass on an API 36 emulator. I have not tried it on the phone, and real calls to the three own-key providers are untested."
   ],
   "sections": [
     {
-      "heading": "What’s new",
+      "heading": "What\u2019s new",
       "intro": "What changed in this version.",
       "items": [
         {
           "title": "Second Brain 0.4.0",
-          "meta": "Second Brain · v0.4.0 · released 2026-12-27",
+          "meta": "Second Brain \u00b7 v0.4.0 \u00b7 released 2026-12-27",
           "url": "https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.4.0",
           "source": "CHANGELOG.md",
-          "text": "Second Brain 0.4.0 is out.",
+          "text": "The big change is search by meaning. Second Brain now carries embeddings on the phone, so a search for gardening finds the note about your tomatoes even when that word is nowhere in it. Keyword search works as before, the search screen shows which mode you are in, and the index builds in the background and says when it is only part done.",
           "bullets": []
         }
       ]
@@ -35,7 +37,7 @@
   ],
   "generated": "auto",
   "model": "none",
-  "synthesis": "rule-based",
+  "synthesis": "hand-written",
   "window": {
     "from": "2026-12-27T00:00:00.000Z",
     "to": "2026-12-27T00:00:00.000Z"
