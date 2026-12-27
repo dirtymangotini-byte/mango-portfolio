@@ -125,6 +125,16 @@ function PostView({ post, posts }: { post: Post; posts: Post[] }) {
             </Reveal>
           )}
 
+          {post.article && post.article.length > 0 && (
+            <div className="mt-10 space-y-6">
+              {post.article.map((para, i) => (
+                <Reveal key={i}>
+                  <p className="text-pretty text-[17px] leading-relaxed text-fg/90 sm:text-[18px]">{renderInline(para)}</p>
+                </Reveal>
+              ))}
+            </div>
+          )}
+
           {post.sections.map((section) => (
             <section key={section.heading} className="mt-14">
               <h2 id={slugify(section.heading)} className="font-display scroll-mt-24 text-[36px] sm:text-[46px]">
@@ -216,6 +226,21 @@ function PostView({ post, posts }: { post: Post; posts: Post[] }) {
       </div>
     </article>
   )
+}
+
+function renderInline(text: string) {
+  const parts = String(text).split(/(\[[^\]]+\]\([^)]+\))/g)
+  return parts.map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
+    if (m) {
+      return (
+        <a key={i} href={m[2]} target="_blank" rel="noreferrer" className="link-draw decoration-accent/40">
+          {m[1]}
+        </a>
+      )
+    }
+    return part
+  })
 }
 
 function slugify(text: string) {

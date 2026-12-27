@@ -95,7 +95,7 @@ export function BlogIndex() {
               </div>
               <div className="rounded-card bg-bg p-6">
                 <p className="text-pretty text-[17px] leading-relaxed text-fg/85">{lead.dek}</p>
-                {lead.sections.length > 0 && (
+                {lead.sections.length > 0 && !(lead.article && lead.article.length) && (
                   <ul className="mt-5 space-y-2 border-t border-line pt-4 text-[14px] text-muted">
                     {lead.sections.map((s) => (
                       <li key={s.heading} className="flex items-center justify-between gap-3">
