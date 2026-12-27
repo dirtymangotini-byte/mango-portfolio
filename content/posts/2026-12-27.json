@@ -1,1 +1,82 @@
-{"slug":"2026-12-27","date":"2026-12-27","title":"Sunday, 27 December 2026: Models and labs, Products","dek":"A rule-based synthesis of 7 AI articles read on Sunday, 27 December 2026. Every claim links to a source that was read.","kind":"ai","intro":"Assembled by a rule-based synthesiser from the articles below, not by a language model. Every factual sentence links to a source that was read.","article":["On Sunday, 27 December 2026 I gathered 8 AI items from public feeds and read 7 of them in full. Their headlines are in the sources list below; the paragraphs that follow draw on their full text.","Models and labs. The company published its latest results on GitHub just days after proposing a proof of the weaker form on December 19 . ([The Decoder](https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/)) For Abhishek Saha, a math professor in London , OpenAI's progress is \"the clearest sign yet of something RSI-like going on internally. ([The Decoder](https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/)) Courtesy of Anthropic All I had to do was request the specific widget I wanted, and Claude found the data sources and designed the widget’s layout for multiple sizing formats. ([Wired AI](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)) The feature is in beta on iOS and Android and is accessible only to users of Claude’s paid plans , which start at $20 a month. ([Wired AI](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)) Tencent's Hy World 3 turns text or images into editable 3D worlds Tencent Tencent's Hy World 3 uses a coding agent to turn individual objects in AI-generated 3D worlds into models you can move around or swap out. ([The Decoder](https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/)) Hy World 3 beat its rivals in a comparison published by Tencent but fell short of the company's own standard for geometry. ([The Decoder](https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/))","Products. One particularly troubling finding: Pangram flagged text Conway dictated into Apple Voice Memos as AI-generated. ([The Decoder](https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/)) Even after he edited it by hand, the score stayed at 100 percent AI-generated. ([The Decoder](https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/))","Other stories. The lamps are 3D printed at Zhang’s New York City studio, though the custom electronics still come from China. ([Wired AI](https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/)) Kelin Zhang, founder of design studio Tenderworld, and software designer Josh Puckett recently launched an AI tool that lets customers design their own modular lamp, called Autumn Moon . ([Wired AI](https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/)) “Gyurareru” Selected as One of Japan’s Words of 2026 Society | Language Author: Nippon. ([Hacker News](https://www.nippon.com/en/articles/-/58275)) Becoming Obsolete Editors at the Japanese dictionary publisher Sanseidō picked gyurareru (ギュられる) as their word of the year for 2026, a term describing the unwelcome fate of humans brushed aside by the “singularity” of advancing AI. ([Hacker News](https://www.nippon.com/en/articles/-/58275))","Where sources disagree, or where a figure comes from only one source, I have kept both phrasings and linked each; single-source figures are reported as that source's claim, not as a verified fact.","My read: the common thread across these pieces is that AI work keeps moving from announcement to deployment, and the gap between a lab result and a shipped product is where most of the real risk sits. That is my own reading of the sources above, not a claim any of them made.","Where I could not read the full article I have not repeated its details: [OSAI Defense](https://osaidefense.org/). Feed excerpts are the publishers' own framing, so treat them as claims rather than verified facts.","What it adds up to: 7 articles read, 8 gathered, 1 skipped because the page was blocked, paywalled or too short. The sources are listed below."],"sections":[],"sources":[{"title":"Vibe Printing Is the Future of Manufacturing","url":"https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/","source":"Wired AI","feed":"https://www.wired.com/feed/tag/ai/latest/rss"},{"title":"OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem","url":"https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/","source":"The Decoder","feed":"https://the-decoder.com/feed/"},{"title":"It’s Official. I’m a Widget Guy Now","url":"https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/","source":"Wired AI","feed":"https://www.wired.com/feed/tag/ai/latest/rss"},{"title":"Tencents Hy World 3 turns text or images into editable 3D worlds","url":"https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/","source":"The Decoder","feed":"https://the-decoder.com/feed/"},{"title":"Pangrams AI detector isnt nearly as trustworthy as some people think, new testing shows","url":"https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/","source":"The Decoder","feed":"https://the-decoder.com/feed/"},{"title":"Japan's word of the year is 'gyurareru', a term for losing your job to AI","url":"https://www.nippon.com/en/articles/-/58275","source":"Hacker News","feed":"https://news.ycombinator.com/"},{"title":"Intel GPU D270: Software Ready for Evolving AI Models","url":"https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html","source":"Hacker News","feed":"https://news.ycombinator.com/"},{"title":"OSAI Defense","url":"https://osaidefense.org/","source":"Hacker News","feed":"https://news.ycombinator.com/"}],"generated":"auto","model":"none","synthesis":"rule-based","window":{"from":"2026-12-27T00:00:00.000Z","to":"2026-12-28T00:00:00.000Z"}}
+{
+  "slug": "2026-12-27",
+  "date": "2026-12-27",
+  "title": "AI news on Sunday, 27 December 2026 centred on models and labs.",
+  "dek": "A rule-based synthesis of 8 articles read on Sunday, 27 December 2026, covering models and labs, products, other stories. Every claim links to a source that was read.",
+  "kind": "ai",
+  "intro": "Assembled by a rule-based synthesiser from the articles below, not by a language model. Every factual sentence links to a source that was read.",
+  "article": [
+    "On Sunday, 27 December 2026 I gathered 9 AI items from public feeds and read 8 of them in full. Their headlines are in the sources list below; the paragraphs that follow draw on their full text.",
+    "Several of the day's pieces were about models and labs. The company published its latest results on GitHub just days after proposing a proof of the weaker form on December 19. For Abhishek Saha, a math professor in London, OpenAI's progress is \"the clearest sign yet of something RSI-like going on internally. ([The Decoder](https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/)) The feature is in beta on iOS and Android and is accessible only to users of Claude’s paid plans, which start at $20 a month. In my tests, I requested a new widget using Claude’s mobile app and set my phone down for 30 minutes. ([Wired AI](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)) Hy World 3 beat its rivals in a comparison published by Tencent but fell short of the company's own standard for geometry. Its new Hy World 3 model turns text, images, or a panorama into a 3D scene you can explore, rearrange, add to, or connect to other scenes. ([The Decoder](https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/)) Intel is delivering on this vision across its GPU products, including the upcoming Intel® GPU D270. It requires a mature and adaptable software stack that can rapidly enable new model architectures and unlock their performance through the open-source tools developers already use. ([Hacker News](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html))",
+    "On the product side, Jamir Nazir reportedly used speech-to-text software for a novel Pangram flagged as AI-generated. But when he used the same prompt for stories about current events, Pangram rated them as 100 percent AI-generated. ([The Decoder](https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/))",
+    "A few other items rounded out the day. The lamps are 3D printed at Zhang’s New York City studio, though the custom electronics still come from China. Kelin Zhang, founder of design studio Tenderworld, and software designer Josh Puckett recently launched an AI tool that lets customers design their own modular lamp, called Autumn Moon. ([Wired AI](https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/)) Verification in a Software Factory explains what a gate can prove and where human review belongs. In September 2026, in Richard Seidl’s podcast, I described such a hook in the German episode Wie man Regeln und Skills baut, damit Agenten sich erinnern (opens in a new tab): when the agent changes a frontend component, it runs the accessibility test. ([Hacker News](https://www.hackersandwizards.dev/blog/2026/verification-levels/)) It entered wider public use in 2026 following the UNESCO World Heritage inscription of the Asuka-Fujiwara archaeological sites in Nara Prefecture, which represent Japan’s earliest centralized capitals. Editors at the Japanese dictionary publisher Sanseidō picked gyurareru (ギュられる) as their word of the year for 2026, a term describing the unwelcome fate of humans brushed aside by the “singularity” of advancing AI. ([Hacker News](https://www.nippon.com/en/articles/-/58275))",
+    "Where sources disagree, or where a figure comes from only one source, I have kept both phrasings and linked each; single-source figures are reported as that source's claim, not as a verified fact.",
+    "My read: the common thread across these pieces is that AI work keeps moving from announcement to deployment, and the gap between a lab result and a shipped product is where most of the real risk sits. That is my own reading of the sources above, not a claim any of them made.",
+    "Where I could not read the full article I have not repeated its details: [OSAI Defense](https://osaidefense.org/). Feed excerpts are the publishers' own framing, so treat them as claims rather than verified facts.",
+    "What it adds up to: 8 articles read, 9 gathered, 1 skipped because the page was blocked, paywalled or too short. The sources are listed below."
+  ],
+  "sections": [],
+  "sources": [
+    {
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "source": "Wired AI",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
+    },
+    {
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "source": "The Decoder",
+      "feed": "https://the-decoder.com/feed/"
+    },
+    {
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "source": "Wired AI",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
+    },
+    {
+      "title": "Tencents Hy World 3 turns text or images into editable 3D worlds",
+      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "source": "The Decoder",
+      "feed": "https://the-decoder.com/feed/"
+    },
+    {
+      "title": "Pangrams AI detector isnt nearly as trustworthy as some people think, new testing shows",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "source": "The Decoder",
+      "feed": "https://the-decoder.com/feed/"
+    },
+    {
+      "title": "Agents write code faster than your pipeline can check it",
+      "url": "https://www.hackersandwizards.dev/blog/2026/verification-levels/",
+      "source": "Hacker News",
+      "feed": "https://news.ycombinator.com/"
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "feed": "https://news.ycombinator.com/"
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "Hacker News",
+      "feed": "https://news.ycombinator.com/"
+    },
+    {
+      "title": "OSAI Defense",
+      "url": "https://osaidefense.org/",
+      "source": "Hacker News",
+      "feed": "https://news.ycombinator.com/"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2026-12-27T00:00:00.000Z",
+    "to": "2026-12-28T00:00:00.000Z"
+  }
+}
