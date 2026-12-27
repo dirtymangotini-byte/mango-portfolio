@@ -1,1 +1,19 @@
-PASTE_RSS
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>Dirty Mangotini — Dev log</title>
+<link>https://dirtymangotini-byte.github.io/blog</link>
+<description>Dev logs from building Dirty Mangotini&apos;s projects. Every item links to its source.</description>
+<language>en-gb</language>
+<atom:link href="https://dirtymangotini-byte.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Willow Period Tracker 1.8.0: what&apos;s new</title>
+<link>https://dirtymangotini-byte.github.io/blog/2026-12-24--willow-period-tracker--1.8.0</link>
+<guid isPermaLink="true">https://dirtymangotini-byte.github.io/blog/2026-12-24--willow-period-tracker--1.8.0</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Dirty Mangotini</dc:creator>
+<category>product</category>
+<description>Pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak. Willow Period Tracker 1.8.0 (https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.8.0)</description>
+</item>
+</channel>
+</rss>
