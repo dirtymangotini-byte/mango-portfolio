@@ -1,1 +1,62 @@
-CONTENT_DAILY_BLOG_YML
+name: Blog index rebuild
+
+# Manual only. There is no daily AI blog any more: posts are added by hand
+# (see README "Add or edit a post by hand"). This workflow rebuilds the blog
+# index, RSS, sitemap and bundled data from content/posts/*.json and commits
+# them if anything changed. It does not generate prose.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blog-index
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Rebuild the blog index and bundled data
+        run: node scripts/build-blog.mjs
+
+      - name: Commit and push if changed
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/posts public/blog/posts.json public/rss.xml public/sitemap.xml public/robots.txt src/data/posts.generated.ts src/data/product_seen.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Nothing to commit."
+          else
+            git commit -m "blog: rebuild index $(date -u +%Y-%m-%d)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Trigger Pages deploy
+        if: steps.commit.outputs.changed == 'true' && env.TOKEN != ''
+        env:
+          TOKEN: ${{ secrets.PAGES_DEPLOY_TOKEN }}
+        run: |
+          curl -fsS -X POST \
+            -H "Authorization: Bearer $TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/dirtymangotini-byte/dirtymangotini-byte.github.io/actions/workflows/deploy.yml/dispatches \
+            -d '{"ref":"main"}'
+
+      - name: Optional deploy hook
+        if: steps.commit.outputs.changed == 'true' && env.HOOK != ''
+        env:
+          HOOK: ${{ secrets.FREEBUFF_DEPLOY_HOOK }}
+        run: curl -fsS -X POST "$HOOK"

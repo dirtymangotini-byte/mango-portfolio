@@ -1,1 +1,68 @@
-CONTENT_DEVLOG_YML
+name: Dev log
+
+on:
+  schedule:
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+  repository_dispatch:
+    types: [release-published]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: devlog
+  cancel-in-progress: false
+
+jobs:
+  devlog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Determine target date
+        id: date
+        run: echo "date=$(TZ=Europe/London date +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+
+      - name: Write dev log posts for new releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TARGET_REPO: ${{ github.event.client_payload.repository }}
+          TARGET_VERSION: ${{ github.event.client_payload.version }}
+        run: |
+          ARGS="--date ${{ steps.date.outputs.date }}"
+          if [ -n "$TARGET_REPO" ]; then ARGS="$ARGS --repo $TARGET_REPO"; fi
+          if [ -n "$TARGET_VERSION" ]; then ARGS="$ARGS --version $TARGET_VERSION"; fi
+          node scripts/devlog.mjs $ARGS
+
+      - name: Commit and push if changed
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/posts public/blog/posts.json public/rss.xml public/sitemap.xml public/robots.txt src/data/posts.generated.ts src/data/devlog_seen.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No new dev log to publish."
+          else
+            git commit -m "devlog: $(date -u +%Y-%m-%d)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Trigger Pages deploy
+        if: steps.commit.outputs.changed == 'true' && env.TOKEN != ''
+        env:
+          TOKEN: ${{ secrets.PAGES_DEPLOY_TOKEN }}
+        run: |
+          curl -fsS -X POST \
+            -H "Authorization: Bearer $TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/dirtymangotini-byte/dirtymangotini-byte.github.io/actions/workflows/deploy.yml/dispatches \
+            -d '{"ref":"main"}'
