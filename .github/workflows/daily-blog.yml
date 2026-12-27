@@ -45,10 +45,11 @@ jobs:
           fi
 
       - name: Trigger Pages deploy
-        if: steps.commit.outputs.changed == 'true' && secrets.PAGES_DEPLOY_TOKEN != ''
+        if: steps.commit.outputs.changed == 'true'
         env:
           TOKEN: ${{ secrets.PAGES_DEPLOY_TOKEN }}
         run: |
+          if [ -z "$TOKEN" ]; then echo "No PAGES_DEPLOY_TOKEN, skipping deploy trigger."; exit 0; fi
           curl -fsS -X POST \
             -H "Authorization: Bearer $TOKEN" \
             -H "Accept: application/vnd.github+json" \
@@ -56,7 +57,9 @@ jobs:
             -d '{"ref":"main"}'
 
       - name: Optional deploy hook
-        if: steps.commit.outputs.changed == 'true' && secrets.FREEBUFF_DEPLOY_HOOK != ''
+        if: steps.commit.outputs.changed == 'true'
         env:
           HOOK: ${{ secrets.FREEBUFF_DEPLOY_HOOK }}
-        run: curl -fsS -X POST "$HOOK"
+        run: |
+          if [ -z "$HOOK" ]; then echo "No FREEBUFF_DEPLOY_HOOK, skipping."; exit 0; fi
+          curl -fsS -X POST "$HOOK"

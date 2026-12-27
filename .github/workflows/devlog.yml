@@ -57,10 +57,11 @@ jobs:
           fi
 
       - name: Trigger Pages deploy
-        if: steps.commit.outputs.changed == 'true' && secrets.PAGES_DEPLOY_TOKEN != ''
+        if: steps.commit.outputs.changed == 'true'
         env:
           TOKEN: ${{ secrets.PAGES_DEPLOY_TOKEN }}
         run: |
+          if [ -z "$TOKEN" ]; then echo "No PAGES_DEPLOY_TOKEN, skipping deploy trigger."; exit 0; fi
           curl -fsS -X POST \
             -H "Authorization: Bearer $TOKEN" \
             -H "Accept: application/vnd.github+json" \
