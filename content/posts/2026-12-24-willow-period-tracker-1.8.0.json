@@ -2,34 +2,31 @@
   "slug": "2026-12-24--willow-period-tracker--1.8.0",
   "date": "2026-12-24",
   "title": "Willow Period Tracker 1.8.0: what's new",
-  "dek": "Pill pack tracking, contraception renewals, hygiene reminders, a sex note, a home screen calendar widget and discreet notifications.",
+  "dek": "I added pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak.",
   "kind": "product",
-  "intro": "Willow Period Tracker 1.8.0 is out. This release adds pill pack tracking, contraception renewals, hygiene reminders, a sex note on the detailed log, a home screen calendar widget and discreet notifications. Everything still stays on the phone.",
+  "intro": "Willow Period Tracker 1.8.0 is out.",
   "article": [
-    "The pill pack is the feature I wanted most. You set a start date and a pack size, then mark Took it or Skipped once a day. The pack summary and streak are honest about what you recorded, and nothing is guessed.",
-    "Contraception renewals let you add an implant, IUD or coil, injection, patch or ring with the date it needs renewing, and get a reminder 7 days before. Willow never guesses how long a method lasts; you enter the date yourself.",
-    "Hygiene reminders cover a cup, pad, tampon or disc with your own interval. Tampon reminders always show the toxic shock safety line and a source link.",
-    "The detailed log now has a sex note beside Protected, Unprotected and Solo. The home screen calendar widget shows recorded days and estimated period and fertile days. It shows no estimates when a forecast is refused, and no period or fertile words in discreet mode.",
-    "Discreet notifications got a pass too: the switches for neutral wording and hiding content on the lock screen now apply to every notification."
+    "I added pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak.",
+    "I added contraception renewals: add an implant, IUD or coil, injection, patch or ring with the date it needs renewing, and get a reminder 7 days before. Willow never guesses how long a method lasts.",
+    "I added hygiene reminders for a cup, pad, tampon or disc with your own interval. Tampon reminders always show the toxic shock safety line and a source link.",
+    "I added a sex note you can add to the detailed log beside Protected, Unprotected and Solo.",
+    "I added a home screen calendar widget with recorded days and estimated period and fertile days. It shows no estimates when a forecast is refused, and no period or fertile words in discreet mode.",
+    "I added discreet notifications: switches for neutral wording and hiding content on the lock screen now apply to every notification.",
+    "I added a What's new screen in Settings and a CHANGELOG.md file, both built from the same bundled text. Works offline.",
+    "I have not tested this release against a clean install yet. If something breaks, open an issue on the repository."
   ],
   "sections": [
     {
-      "heading": "What's new",
-      "intro": "The full list for 1.8.0.",
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
       "items": [
         {
           "title": "Willow Period Tracker 1.8.0",
           "meta": "Willow Period Tracker · v1.8.0 · released 2026-12-24",
           "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.8.0",
           "source": "GitHub Releases",
-          "bullets": [
-            "Pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak.",
-            "Contraception renewals: add an implant, IUD or coil, injection, patch or ring with the date it needs renewing, and get a reminder 7 days before. Willow never guesses how long a method lasts.",
-            "Hygiene reminders for a cup, pad, tampon or disc with your own interval. Tampon reminders always show the toxic shock safety line and a source link.",
-            "A sex note you can add to the detailed log beside Protected, Unprotected and Solo.",
-            "A home screen calendar widget with recorded days and estimated period and fertile days. It shows no estimates when a forecast is refused, and no period or fertile words in discreet mode.",
-            "Discreet notifications: switches for neutral wording and hiding content on the lock screen now apply to every notification."
-          ]
+          "text": "I added pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak.",
+          "bullets": []
         }
       ]
     }
@@ -43,7 +40,7 @@
   ],
   "generated": "auto",
   "model": "none",
-  "synthesis": "hand-written",
+  "synthesis": "rule-based",
   "window": {
     "from": "2026-12-24T00:00:00.000Z",
     "to": "2026-12-24T00:00:00.000Z"
