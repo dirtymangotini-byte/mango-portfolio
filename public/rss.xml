@@ -16,6 +16,15 @@
 <description>A claimed Millennium Prize proof nobody has verified, an AI detector that fails its own tests, and coding agents that write faster than any pipeline can check. Three stories, one gap.</description>
 </item>
 <item>
+<title>Chevron 0.12.0: what&apos;s new</title>
+<link>https://dirtymangotini-byte.github.io/blog/2026-12-27--stargate-mod--0.12.0</link>
+<guid isPermaLink="true">https://dirtymangotini-byte.github.io/blog/2026-12-27--stargate-mod--0.12.0</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Dirty Mangotini</dc:creator>
+<category>updates</category>
+<description>tools/audit_registry.py: repeatable full audit of every registered block, item, mob, recipe, loot table, blockstate, language key, model reference and JSON… Chevron 0.12.0 — tools/audit_registry.py: repeatable full audit of every registered block, item, mob, recipe, loot table, blockstate, language key, model reference and JSON file. Final registry and survival pass over all versions: every registered block has a loot table, blockstate and block item; every item has a recipe or a world mining source (ores and Abydos sand/sandstone); every mob has a… README, CHANGELOG and CREDITS rewritten to describe the complete mod. No new third-party code. Reuse is unchanged from v0.5.0: Bren-Reforged Unofficial (MIT) for gun patterns, Simple Planes (LGPL-3.0; adapted portion stays LGPL-3.0) for seat and pilot patterns. Rejected projects and… Stargate, Pegasus Stargate, DHD, Address Book, Iris; 7-, 8- and 9-symbol dialling; nine-slot dial screen; 9-chevron dialling needs a ZPM with 10% charge and uses 10%; clear messages for a wrong 9-chevron address and a… Gate worlds: Abydos, Chulak, Dakara, Cimmeria, Langara, Lantea, Othala, Celestis, Destiny. SGC base blocks, naquadah/trinium/naquadria ores and blocks, reactor multiblock, generator, transport rings, city shield. Weapons, armour and devices: P90, MP5, Staff Weapon, Zat&apos;nik&apos;tel, Ribbon Device, Goa&apos;uld Healing Device, Asgard Beaming Device, SGC armour, ZPM, crystals. (https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.12.0)</description>
+</item>
+<item>
 <title>Willow Period Tracker 1.8.0: what&apos;s new</title>
 <link>https://dirtymangotini-byte.github.io/blog/2026-12-24--willow-period-tracker--1.8.0</link>
 <guid isPermaLink="true">https://dirtymangotini-byte.github.io/blog/2026-12-24--willow-period-tracker--1.8.0</guid>

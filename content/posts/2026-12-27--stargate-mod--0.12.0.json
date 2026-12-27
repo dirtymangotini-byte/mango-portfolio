@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-27--stargate-mod--0.12.0",
+  "date": "2026-12-27",
+  "title": "Chevron 0.12.0: what's new",
+  "dek": "tools/audit_registry.py: repeatable full audit of every registered block, item, mob, recipe, loot table, blockstate, language key, model reference and JSON…",
+  "kind": "updates",
+  "intro": "Chevron 0.12.0 is out. 8 changes: tools/audit_registry.py: repeatable full audit of every registered block, item, mob, recipe, loot table, blockstate, language key, model reference and JSON file; Final registry and survival pass over all versions: every registered block has a loot table, blockstate and block item; every item has a recipe or a world mining source (ores and Abydos sand/sandstone); every mob has a…; README, CHANGELOG and CREDITS rewritten to describe the complete mod. Each one links to the release or changelog.",
+  "article": [
+    "Version 0.12.0 of Chevron. tools/audit_registry.py: repeatable full audit of every registered block, item, mob, recipe, loot table, blockstate, language key, model reference and JSON file. Final registry and survival pass over all versions: every registered block has a loot table, blockstate and block item; every item has a recipe or a world mining source (ores and Abydos sand/sandstone); every mob has a…. README, CHANGELOG and CREDITS rewritten to describe the complete mod. No new third-party code. Reuse is unchanged from v0.5.0: Bren-Reforged Unofficial (MIT) for gun patterns, Simple Planes (LGPL-3.0; adapted portion stays LGPL-3.0) for seat and pilot patterns. Rejected projects and…. Stargate, Pegasus Stargate, DHD, Address Book, Iris; 7-, 8- and 9-symbol dialling; nine-slot dial screen; 9-chevron dialling needs a ZPM with 10% charge and uses 10%; clear messages for a wrong 9-chevron address and a…. Gate worlds: Abydos, Chulak, Dakara, Cimmeria, Langara, Lantea, Othala, Celestis, Destiny. SGC base blocks, naquadah/trinium/naquadria ores and blocks, reactor multiblock, generator, transport rings, city shield. Weapons, armour and devices: P90, MP5, Staff Weapon, Zat'nik'tel, Ribbon Device, Goa'uld Healing Device, Asgard Beaming Device, SGC armour, ZPM, crystals. All of these come from the project's own release notes or changelog; nothing is invented."
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "Plain-English summary from the release notes or changelog. Nothing is invented; every bullet is the project’s own text.",
+      "items": [
+        {
+          "title": "Chevron 0.12.0",
+          "meta": "Chevron · v0.12.0 · found 2026-12-27",
+          "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.12.0",
+          "source": "GitHub Releases",
+          "text": "tools/audit_registry.py: repeatable full audit of every registered block, item, mob, recipe, loot table, blockstate, language key, model reference and JSON file. Final registry and survival pass over all versions: every registered block has a loot table, blockstate and block item; every item has a recipe or a world mining source (ores and Abydos sand/sandstone); every mob has a… README, CHANGELOG and CREDITS rewritten to describe the complete mod. No new third-party code. Reuse is unchanged from v0.5.0: Bren-Reforged Unofficial (MIT) for gun patterns, Simple Planes (LGPL-3.0; adapted portion stays LGPL-3.0) for seat and pilot patterns. Rejected projects and… Stargate, Pegasus Stargate, DHD, Address Book, Iris; 7-, 8- and 9-symbol dialling; nine-slot dial screen; 9-chevron dialling needs a ZPM with 10% charge and uses 10%; clear messages for a wrong 9-chevron address and a… Gate worlds: Abydos, Chulak, Dakara, Cimmeria, Langara, Lantea, Othala, Celestis, Destiny. SGC base blocks, naquadah/trinium/naquadria ores and blocks, reactor multiblock, generator, transport rings, city shield. Weapons, armour and devices: P90, MP5, Staff Weapon, Zat'nik'tel, Ribbon Device, Goa'uld Healing Device, Asgard Beaming Device, SGC armour, ZPM, crystals.",
+          "bullets": [
+            "tools/audit_registry.py: repeatable full audit of every registered block, item, mob, recipe, loot table, blockstate, language key, model reference and JSON file.",
+            "Final registry and survival pass over all versions: every registered block has a loot table, blockstate and block item; every item has a recipe or a world mining source (ores and Abydos sand/sandstone); every mob has a…",
+            "README, CHANGELOG and CREDITS rewritten to describe the complete mod.",
+            "No new third-party code. Reuse is unchanged from v0.5.0: Bren-Reforged Unofficial (MIT) for gun patterns, Simple Planes (LGPL-3.0; adapted portion stays LGPL-3.0) for seat and pilot patterns. Rejected projects and…",
+            "Stargate, Pegasus Stargate, DHD, Address Book, Iris; 7-, 8- and 9-symbol dialling; nine-slot dial screen; 9-chevron dialling needs a ZPM with 10% charge and uses 10%; clear messages for a wrong 9-chevron address and a…",
+            "Gate worlds: Abydos, Chulak, Dakara, Cimmeria, Langara, Lantea, Othala, Celestis, Destiny.",
+            "SGC base blocks, naquadah/trinium/naquadria ores and blocks, reactor multiblock, generator, transport rings, city shield.",
+            "Weapons, armour and devices: P90, MP5, Staff Weapon, Zat'nik'tel, Ribbon Device, Goa'uld Healing Device, Asgard Beaming Device, SGC armour, ZPM, crystals."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chevron 0.12.0",
+      "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.12.0",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "window": {
+    "from": "2026-12-27T00:00:00.000Z",
+    "to": "2026-12-27T00:00:00.000Z"
+  }
+}
