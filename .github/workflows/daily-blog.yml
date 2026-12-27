@@ -28,7 +28,8 @@ jobs:
       - name: Gather real items and write the post
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # Optional. With no key the post is written from release notes and feed text.
+          # Optional. With no key the AI article is written by the rule-based
+          # synthesiser; with a key it is written by the model. Never a bare link list.
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
