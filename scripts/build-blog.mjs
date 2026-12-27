@@ -74,10 +74,10 @@ ${rssItems.map((p) => {
   const latest = posts[0]?.date
   const urls = [
     ['/', latest],
-    ['/about'],
-    ['/blog', latest],
-    ...posts.map((p) => [`/blog/${p.slug}`, p.date]),
-    ...projectSlugs.map((s) => [`/work/${s}`]),
+    ['/about/'],
+    ['/blog/', latest],
+    ...posts.map((p) => [`/blog/${p.slug}/`, p.date]),
+    ...projectSlugs.map((s) => [`/work/${s}/`]),
   ]
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
