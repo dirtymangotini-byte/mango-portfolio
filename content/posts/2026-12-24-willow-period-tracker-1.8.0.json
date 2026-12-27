@@ -1,31 +1,29 @@
 {
   "slug": "2026-12-24--willow-period-tracker--1.8.0",
   "date": "2026-12-24",
-  "title": "Willow Period Tracker 1.8.0: what's new",
-  "dek": "Pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak.",
+  "title": "Willow 1.8.0: what's new",
+  "dek": "This one is mostly about the everyday things that are easy to forget.",
   "kind": "product",
   "intro": "Willow Period Tracker 1.8.0 is out.",
   "article": [
-    "Pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak.",
-    "I added contraception renewals: add an implant, IUD or coil, injection, patch or ring with the date it needs renewing, and get a reminder 7 days before. Willow never guesses how long a method lasts.",
-    "Hygiene reminders for a cup, pad, tampon or disc with your own interval. Tampon reminders always show the toxic shock safety line and a source link.",
-    "I added a sex note you can add to the detailed log beside Protected, Unprotected and Solo.",
-    "I added a home screen calendar widget with recorded days and estimated period and fertile days. It shows no estimates when a forecast is refused, and no period or fertile words in discreet mode.",
-    "I added discreet notifications: switches for neutral wording and hiding content on the lock screen now apply to every notification.",
-    "I added a What's new screen in Settings and a CHANGELOG.md file, both built from the same bundled text. Works offline.",
-    "I have not tested this release against a clean install yet. If something breaks, open an issue on the repository."
+    "This one is mostly about the everyday things that are easy to forget.",
+    "There is a pill pack now. Set a start date and a pack size, mark Took it or Skipped once a day, and you get a pack summary and a streak that does not flatter you.",
+    "You can also add a contraception renewal: an implant, IUD or coil, injection, patch or ring, with the date it needs renewing, and a reminder 7 days before. Willow never guesses how long a method lasts.",
+    "Hygiene reminders cover a cup, pad, tampon or disc, at an interval you set. A tampon reminder always shows the toxic shock safety line and its source, because that one matters.",
+    "Smaller things. A sex note beside Protected, Unprotected and Solo. A home screen calendar widget with recorded days and estimated period and fertile days, which shows nothing when a forecast is refused and no period words in discreet mode. And the discreet notification switches now apply to every notification.",
+    "Settings has a What's new screen that works offline, and the repo has a CHANGELOG.md with the same text."
   ],
   "sections": [
     {
-      "heading": "What’s new",
+      "heading": "What\u2019s new",
       "intro": "What changed in this version.",
       "items": [
         {
           "title": "Willow Period Tracker 1.8.0",
-          "meta": "Willow Period Tracker · v1.8.0 · released 2026-12-24",
+          "meta": "Willow Period Tracker \u00b7 v1.8.0 \u00b7 released 2026-12-24",
           "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.8.0",
           "source": "GitHub Releases",
-          "text": "Pill pack: set a start date and pack size, mark Took it or Skipped once a day, and see an honest pack summary and streak.",
+          "text": "This one is mostly about the everyday things that are easy to forget.",
           "bullets": []
         }
       ]
@@ -40,7 +38,7 @@
   ],
   "generated": "auto",
   "model": "none",
-  "synthesis": "rule-based",
+  "synthesis": "hand-written",
   "window": {
     "from": "2026-12-24T00:00:00.000Z",
     "to": "2026-12-24T00:00:00.000Z"
