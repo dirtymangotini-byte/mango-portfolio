@@ -50,26 +50,9 @@ export function buildBlog() {
 
   // RSS
   const rssItems = posts.slice(0, 30)
-  const rss = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">\n<channel>\n<title>${esc(siteName)} — Dev log</title>\n<link>${ORIGIN}/blog</link>\n<description>${esc('Dev logs from building ' + siteName + '\'s projects. Every item links to its source.')}</description>\n<language>en-gb</language>\n<atom:link href="${ORIGIN}/rss.xml" rel="self" type="application/rss+xml"/>\n${rssItems.map((p) => {\n  const details = p.sections.flatMap((s) => s.items.map((i) => `${i.title}${i.text ? ` — ${i.text}` : ''} (${i.url})`)).join(' ')\n  return `<item>\n<title>${esc(p.title)}</title>\n<link>${ORIGIN}/blog/${esc(p.slug)}</link>\n<guid isPermaLink="true">${ORIGIN}/blog/${esc(p.slug)}</guid>\n<pubDate>${rfc822(p.date)}</pubDate>\n<dc:creator>${esc(siteName)}</dc:creator>\n<category>${esc(p.kind)}</category>\n<description>${esc(`${p.dek}${details ? ` ${details}` : ''}`)}</description>\n</item>`\n}).join('\n')}\n</channel>\n</rss>`
-  writeFileSync(join(root, 'public', 'rss.xml'), rss)
-
-  // sitemap
-  const latest = posts[0]?.date
-  const urls = [
-    ['/', latest],
-    ['/about/'],
-    ['/blog/', latest],
-    ...posts.map((p) => [`/blog/${p.slug}/`, p.date]),
-    ...projectSlugs.map((s) => [`/work/${s}/`]),
-  ]
-  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([path, mod]) => `<url><loc>${ORIGIN}${path}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>`
-  writeFileSync(join(root, 'public', 'sitemap.xml'), sitemap)
-
-  // robots
-  writeFileSync(join(root, 'public', 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${ORIGIN}/sitemap.xml\n`)
-
-  console.log(`Built ${posts.length} post(s): ${posts.map((p) => p.date).join(', ')}`)
-  return posts
-}
-
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) buildBlog()
+  const rss = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>${esc(siteName)} — Dev log</title>
+<link>${ORIGIN}/blog</link>
+<description>${esc('Dev logs from building ' + siteName + '\'
