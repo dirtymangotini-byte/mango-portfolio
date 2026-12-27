@@ -1,1 +1,19 @@
-the content of public/rss.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>Dirty Mangotini — Dev log</title>
+<link>https://dirtymangotini-byte.github.io/blog</link>
+<item>
+<title>Chevron 0.12.0: what&apos;s new</title>
+<link>https://dirtymangotini-byte.github.io/blog/2026-12-27--stargate-mod--0.12.0</link>
+<pubDate>Sun, 27 Dec 2026 08:00:00 GMT</pubDate>
+<description>The completion pass: a full registry audit, a survival pass over every block, item and mob, and rewritten README, CHANGELOG and CREDITS.</description>
+</item>
+<item>
+<title>Willow Period Tracker 1.8.0: what&apos;s new</title>
+<link>https://dirtymangotini-byte.github.io/blog/2026-12-24--willow-period-tracker--1.8.0</link>
+<pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+<description>Pill pack tracking, contraception renewals, hygiene reminders, a sex note, a home screen calendar widget and discreet notifications.</description>
+</item>
+</channel>
+</rss>
