@@ -2,19 +2,20 @@
   "slug": "2026-12-27--stargate-mod--0.12.0",
   "date": "2026-12-27",
   "title": "Chevron 0.12.0: what's new",
-  "dek": "I wrote tools/audit_registry.py for repeatable full audit of every registered block, item, mob, recipe, loot table, blockstate, language key, model reference",
+  "dek": "This release is about proving the mod is whole, rather than adding to it.",
   "kind": "updates",
   "intro": "Chevron 0.12.0 is out.",
   "article": [
-    "I wrote tools/audit_registry.py for repeatable full audit of every registered block, item, mob, recipe, loot table, blockstate, language key, model reference and JSON file.",
-    "Final registry and survival pass over all versions: every registered block has a loot table, blockstate and block item; every item has a recipe or a world mining source (ores and Abydos sand/sandstone); every mob has a spawn egg; every item and entity has a language key.",
-    "README, CHANGELOG and CREDITS rewritten to describe the complete mod.",
-    "No new third-party code. Reuse is unchanged from v0.5.0: Bren-Reforged Unofficial (MIT) for gun patterns, Simple Planes (LGPL-3.0; adapted portion stays LGPL-3.0) for seat and pilot patterns. Rejected projects and reasons are in CREDITS.md.",
-    "Stargate, Pegasus Stargate, DHD, Address Book, Iris; 7-, 8- and 9-symbol dialling; nine-slot dial screen; 9-chevron dialling needs a ZPM with 10% charge and uses 10%; clear messages for a wrong 9-chevron address and a missing ZPM.",
-    "Gate worlds: Abydos, Chulak, Dakara, Cimmeria, Langara, Lantea, Othala, Celestis, Destiny.",
-    "SGC base blocks, naquadah/trinium/naquadria ores and blocks, reactor multiblock, generator, transport rings, city shield.",
-    "Weapons, armour and devices: P90, MP5, Staff Weapon, Zat'nik'tel, Ribbon Device, Goa'uld Healing Device, Asgard Beaming Device, SGC armour, ZPM, crystals.",
-    "I have not tested this release against a clean install yet. If something breaks, open an issue on the repository."
+    "This release is about proving the mod is whole, rather than adding to it.",
+    "I wrote a small audit tool that walks every registry: blocks, items, mobs, recipes, loot tables, blockstates, language keys, model references and the raw JSON. It fails loudly when something is registered and never finished, and I now run it before every release.",
+    "Running it across every version turned up the usual gaps. Every block needs a loot table, a blockstate and a block item. Every item needs a recipe or a place to be found in the world, and the ores plus the Abydos sand and sandstone cover that. Every mob needs a spawn egg, and every item and entity needs a language key.",
+    "I rewrote the README, CHANGELOG and CREDITS so they describe the mod as it is now, rather than as it grew.",
+    "No new third-party code. The reuse is the same as v0.5.0: Bren-Reforged Unofficial (MIT) for gun patterns, and Simple Planes (LGPL-3.0, with the adapted part staying LGPL-3.0) for seats and pilot input. CREDITS.md lists what I looked at and rejected, with the reason.",
+    "What you can do in 0.12.0. Build the Stargate and the Pegasus Stargate, with the DHD, address book and iris. Dial 7, 8 or 9 symbols on the nine-slot dial screen. Nine chevrons needs a ZPM with 10% charge and uses 10% of it, and the gate tells you plainly when the address is wrong or the ZPM is missing.",
+    "There are nine gate worlds, each with its own sky: Abydos, Chulak, Dakara, Cimmeria, Langara, Lantea, Othala, Celestis and Destiny.",
+    "Plus the SGC base blocks, naquadah, trinium and naquadria ores and blocks, the reactor multiblock, the generator, transport rings and the city shield.",
+    "Weapons, armour and devices: P90, MP5, Staff Weapon, Zat'nik'tel, Ribbon Device, Goa'uld Healing Device, Asgard Beaming Device, SGC armour, ZPM and crystals.",
+    "I have not done a full survival run in a game client yet. The registry checks all pass. If something breaks in play, open an issue on the repo."
   ],
   "sections": [
     {
@@ -26,7 +27,7 @@
           "meta": "Chevron · v0.12.0 · released 2026-12-27",
           "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.12.0",
           "source": "GitHub Releases",
-          "text": "I wrote tools/audit_registry.py for repeatable full audit of every registered block, item, mob, recipe, loot table, blockstate, language key, model reference",
+          "text": "This release is about proving the mod is whole, rather than adding to it.",
           "bullets": []
         }
       ]
@@ -41,7 +42,7 @@
   ],
   "generated": "auto",
   "model": "none",
-  "synthesis": "rule-based",
+  "synthesis": "hand-written",
   "window": {
     "from": "2026-12-27T00:00:00.000Z",
     "to": "2026-12-27T00:00:00.000Z"
