@@ -51,9 +51,9 @@ app.get('/rss.xml', async (c) => {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
-<title>${esc(site.name)} — Daily blog</title>
+<title>${esc(site.name)} — Dev log</title>
 <link>${origin}/blog</link>
-<description>${esc('Daily notes on AI and app updates from ' + site.name + '. Every item links to its source.')}</description>
+<description>${esc('Dev logs from building ' + site.name + '\'s projects. Every item links to its source.')}</description>
 <language>en-gb</language>
 <atom:link href="${origin}/rss.xml" rel="self" type="application/rss+xml"/>
 ${items
