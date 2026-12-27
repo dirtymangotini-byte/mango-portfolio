@@ -1,3 +1,1 @@
-User-agent: *
-Allow: /
-Sitemap: https://dirtymangotini-byte.github.io/sitemap.xml
+the content of public/robots.txt
