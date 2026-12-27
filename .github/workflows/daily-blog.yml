@@ -1,20 +1,21 @@
-name: Daily blog post
+name: Blog index rebuild
 
-# 06:00 UTC is 06:00 in winter and 07:00 in summer (UK time).
+# Manual only. There is no daily AI blog any more: posts are added by hand
+# (see README "Add or edit a post by hand"). This workflow rebuilds the blog
+# index, RSS, sitemap and bundled data from content/posts/*.json and commits
+# them if anything changed. It does not generate prose.
 on:
-  schedule:
-    - cron: '0 6 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: daily-blog
+  group: blog-index
   cancel-in-progress: false
 
 jobs:
-  daily-post:
+  rebuild:
     runs-on: ubuntu-latest
     steps:
       - name: Check out the repository
@@ -25,38 +26,10 @@ jobs:
         with:
           node-version: 20
 
-      - name: Check for a hand-written post for today
-        id: handwritten
-        run: |
-          TODAY=$(TZ=Europe/London date +%Y-%m-%d)
-          if [ -f "content/posts/${TODAY}.json" ]; then
-            echo "exists=true" >> "$GITHUB_OUTPUT"
-            echo "Hand-written post for ${TODAY} exists; skipping generation."
-          else
-            echo "exists=false" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Gather real items and write the post
-        if: steps.handwritten.outputs.exists != 'true'
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # Optional. With no key the post stays a short, honest list of the
-          # gathered items; with a key the AI article is written by the model.
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
-          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
-        run: node scripts/blog.mjs
-
-      - name: Scan product repos for new features
-        if: steps.handwritten.outputs.exists != 'true'
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/product-blog.mjs
-
       - name: Rebuild the blog index and bundled data
         run: node scripts/build-blog.mjs
 
-      - name: Commit and push the new post
+      - name: Commit and push if changed
         id: commit
         run: |
           git config user.name "github-actions[bot]"
@@ -64,19 +37,13 @@ jobs:
           git add content/posts public/blog/posts.json public/rss.xml public/sitemap.xml public/robots.txt src/data/posts.generated.ts src/data/product_seen.json
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "No new post to publish."
+            echo "Nothing to commit."
           else
-            git commit -m "blog: daily post $(date -u +%Y-%m-%d)"
+            git commit -m "blog: rebuild index $(date -u +%Y-%m-%d)"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      # The push above triggers the Deploy to GitHub Pages workflow, so the
-      # new post (and the regenerated rss.xml, sitemap.xml and robots.txt)
-      # goes live on dirtymangotini-byte.github.io without a manual deploy.
-      # Optional: trigger the Pages deploy immediately instead of waiting for
-      # its schedule. Needs a PAT secret PAGES_DEPLOY_TOKEN with workflow
-      # scope on dirtymangotini-byte.github.io.
       - name: Trigger Pages deploy
         if: steps.commit.outputs.changed == 'true' && env.TOKEN != ''
         env:
@@ -87,6 +54,7 @@ jobs:
             -H "Accept: application/vnd.github+json" \
             https://api.github.com/repos/dirtymangotini-byte/dirtymangotini-byte.github.io/actions/workflows/deploy.yml/dispatches \
             -d '{"ref":"main"}'
+
       - name: Optional deploy hook
         if: steps.commit.outputs.changed == 'true' && env.HOOK != ''
         env:
