@@ -39,7 +39,7 @@ export function Nav() {
     cx('link-draw text-[14px] transition-colors', isActive || (to !== '/' && location.pathname.startsWith(to)) ? 'text-fg' : 'text-muted hover:text-fg')
 
   return (
-    <header className={cx('fixed inset-x-0 top-0 z-40 border-b border-line/70 bg-bg/85 backdrop-blur-md transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]', hidden && '-translate-y-full')}>
+    <header className={cx('fixed inset-x-0 top-0 z-40 glass-strong transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]', hidden && '-translate-y-full')}>
       <div className="mx-auto flex h-16 max-w-[1400px] items-center justify-between px-5 sm:px-8">
         <Link to="/" className="font-display text-[19px] leading-none tracking-[-0.03em]">
           Dirty Mango<span className="text-accent">tini</span>

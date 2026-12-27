@@ -20,7 +20,8 @@ export function Home() {
 
   return (
     <>
-      <section className="relative flex min-h-[92svh] flex-col justify-end overflow-hidden">
+      {/* Hero */}
+      <section className="relative flex min-h-[100svh] flex-col justify-end overflow-hidden ambient">
         <HeroField />
         <div className="relative mx-auto w-full max-w-[1400px] px-5 pb-10 pt-28 sm:px-8 sm:pb-14">
           <Reveal className="mb-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] uppercase tracking-[0.12em] text-muted">
@@ -51,6 +52,7 @@ export function Home() {
         </div>
       </section>
 
+      {/* Marquee */}
       <div className="overflow-hidden border-y border-line py-5" aria-hidden>
         <ul className="font-display flex w-max animate-marquee items-center gap-10 whitespace-nowrap text-[26px] text-fg/70 sm:text-[36px]">
           {[...site.marquee, ...site.marquee].map((item, i) => (
@@ -62,10 +64,11 @@ export function Home() {
         </ul>
       </div>
 
+      {/* Work */}
       <section id="work" className="mx-auto max-w-[1400px] scroll-mt-20 px-5 pt-20 sm:px-8 sm:pt-28">
         <div className="flex items-end justify-between gap-6">
           <Lines as="h2" className="font-display text-[44px] sm:text-[64px]" lines={['Live sites']} />
-          <Reveal className="hidden max-w-[260px] pb-2 text-right text-[14px] text-muted sm:block">{projects.length} public GitHub Pages sites, each with a live link and its source.</Reveal>
+          <Reveal className="hidden max-w-[260px] pb-2 text-right text-[14px] text-muted sm:block">{projects.length} public GitHub Pages sites, with a live link and their source.</Reveal>
         </div>
         <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-muted sm:hidden">Every public GitHub Pages site, with a live link and its source.</p>
         <div className="mt-12 grid gap-x-6 gap-y-14 md:grid-cols-2 lg:gap-x-8 lg:gap-y-20">
@@ -75,6 +78,7 @@ export function Home() {
         </div>
       </section>
 
+      {/* About teaser */}
       <section className="mx-auto max-w-[1400px] px-5 pt-28 sm:px-8 sm:pt-40">
         <div className="grid gap-12 lg:grid-cols-[1fr_1.2fr] lg:gap-20">
           <Reveal>
@@ -96,6 +100,7 @@ export function Home() {
         </div>
       </section>
 
+      {/* Services */}
       <section className="mx-auto max-w-[1400px] px-5 pt-28 sm:px-8 sm:pt-40">
         <div className="grid gap-10 lg:grid-cols-[1fr_2fr] lg:gap-20">
           <div>
@@ -108,6 +113,7 @@ export function Home() {
         </div>
       </section>
 
+      {/* Latest from the blog */}
       <section className="mx-auto max-w-[1400px] px-5 pt-28 sm:px-8 sm:pt-40">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <Lines as="h2" className="font-display text-[40px] sm:text-[56px]" lines={['Daily blog']} />
@@ -122,7 +128,7 @@ export function Home() {
         <div className="mt-10 grid gap-5 md:grid-cols-3">
           {latest.map((post, i) => (
             <Reveal key={post.slug} delay={i * 0.06}>
-              <Link to={`/blog/${post.slug}`} className="group flex h-full flex-col rounded-card border border-line bg-surface p-6 transition-colors hover:border-line-strong">
+              <Link to={`/blog/${post.slug}`} className="group flex h-full flex-col rounded-card glass p-6 transition-colors hover:border-line-strong">
                 <div className="flex items-center justify-between gap-3 text-[13px] text-muted">
                   <span>{new Date(`${post.date}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })}</span>
                   <span className="rounded-full bg-surface-2 px-2.5 py-0.5 text-[12px]">{kindLabel(post.kind)}</span>
@@ -139,6 +145,7 @@ export function Home() {
         </div>
       </section>
 
+      {/* Also on GitHub */}
       <section className="mx-auto max-w-[1400px] px-5 pt-28 sm:px-8 sm:pt-40">
         <div className="grid gap-10 lg:grid-cols-[1fr_2fr] lg:gap-20">
           <div>
@@ -175,6 +182,8 @@ export function Home() {
   )
 }
 
+// Slow colour fields behind the hero: mango, coral and a cool violet, blurred
+// and drifting, fading into the paper. The grain keeps it from reading flat.
 function HeroField() {
   return (
     <div aria-hidden className="pointer-events-none absolute inset-0 [mask-image:linear-gradient(to_bottom,#000_60%,transparent_96%)]">
