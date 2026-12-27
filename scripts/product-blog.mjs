@@ -3,7 +3,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { cleanText, toProseIdeas } from './prose.mjs'
+import { cleanText, isSkippableLine } from './prose.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const postsDir = join(root, 'content', 'posts')
@@ -42,7 +42,7 @@ async function getChangelog(repo) {
       const md = await fetchText(`https://raw.githubusercontent.com/${OWNER}/${repo}/${branch}/CHANGELOG.md`)
       let version = ''
       for (const line of md.split(/\r?\n/)) {
-        const h = line.match(/^##\s+v?([0-9][\w.-]*)/)
+        const h = line.match(/^##\s*\[?v?([0-9][\w.-]*)/)
         if (h) { version = h[1]; out[version] = []; continue }
         const b = line.match(/^\s*[-*]\s+(.*)/)
         if (version && b) out[version].push(cleanText(b[1]))
@@ -99,12 +99,11 @@ async function scanRepo(cfg) {
   for (const v of candidates) {
     if (seen.has(v) && !force) continue
     const r = releaseMap.get(v)
-    const url = r?.html_url || `https://github.com/${OWNER}/${repo}/blob/main/CHANGELOG.md`
+    const url = r?.html_url || `https://github.com/${OWNER}/${repo}/releases/tag/v${v}`
     const notes = (changelog[v] && changelog[v].length) ? changelog[v] : (r ? releaseNotes(r.body || '') : [])
     const outFile = join(postsDir, `${target}-${repo}-${v.replace(/[^a-zA-Z0-9.-]/g, '_')}.json`)
     const slug = `${target}--${repo}--${v}`
-    const ideas = toProseIdeas(notes)
-    const oneChange = ideas[0] || null
+    const oneChange = (notes || []).map((b) => cleanText(b)).find((b) => !isSkippableLine(b)) || null
     const shipped = `${cfg.app} ${v} is out.`
     const linkLine = `Release notes: ${url}`
     const article = [shipped, ...(oneChange ? [oneChange] : []), linkLine]
