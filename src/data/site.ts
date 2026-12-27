@@ -2,7 +2,7 @@
 // Project facts come from each public GitHub repository and its README.
 
 export const GITHUB = 'https://github.com/dirtymangotini-byte'
-export const SITE_URL = 'https://dirty-mangotini-portfolio-daily-blog-hm0zp0.freebuff.site'
+export const SITE_URL = 'https://dirtymangotini-byte.github.io'
 
 export const site = {
   name: 'Dirty Mangotini',
@@ -12,7 +12,8 @@ export const site = {
   timezone: 'Europe/London',
   email: 'dirtymangotini@gmail.com',
   github: GITHUB,
-  intro: 'I build data pipelines, dashboards and apps. Python and React for data work, Kotlin for Android, and small web games when the idea needs one.',
+  intro:
+    'I build data pipelines, dashboards and apps. Python and React for data work, Kotlin for Android, and small web games when the idea needs one.',
   marquee: ['Data engineering', 'Python pipelines', 'React dashboards', 'FastAPI', 'SQLite and Supabase', 'Android apps'],
   socials: [
     { label: 'GitHub', href: GITHUB },
@@ -129,23 +130,6 @@ export const projects: Project[] = [
     ],
     size: 'small',
   },
-  {
-    slug: 'github-home',
-    title: 'GitHub home page',
-    category: 'Personal home page',
-    year: '2026',
-    cover: '/images/covers/github-home.svg',
-    tint: '#f0e4d6',
-    summary: 'Mango’s GitHub Pages home page: plain HTML and CSS with no build step, linking the live demos and repositories.',
-    stack: ['HTML', 'CSS', 'GitHub Pages'],
-    live: 'https://dirtymangotini-byte.github.io/',
-    repo: 'https://github.com/dirtymangotini-byte/dirtymangotini-byte.github.io',
-    body: [
-      'The home page at dirtymangotini-byte.github.io is plain HTML and CSS with no build step. index.html and styles.css are the whole site.',
-      'It lists the live demos and repositories across data engineering, data analysis, dashboards, and Python and React development.',
-    ],
-    size: 'small',
-  },
 ]
 
 export const bySlug = (slug: string) => projects.find((p) => p.slug === slug)
@@ -153,25 +137,32 @@ export const bySlug = (slug: string) => projects.find((p) => p.slug === slug)
 // Public repos that are not GitHub Pages sites. Listed in "Also on GitHub".
 export const moreRepos = [
   {
+    name: 'slingshot-launcher',
+    title: 'Slingshot',
+    description: 'A free, open source Android home app (launcher) that recreates the Nova Launcher way of working. A fork of Lawnchair 16-beta.',
+    stack: 'Java · Android',
+    href: 'https://github.com/dirtymangotini-byte/slingshot-launcher/releases',
+  },
+  {
     name: 'willow-period-tracker',
     title: 'Willow Period Tracker',
     description: 'A private, offline period and cycle tracker for Android. Kotlin, Jetpack Compose, Material 3, Room and DataStore. No account, no ads, no tracking.',
     stack: 'Kotlin · Android',
-    href: 'https://github.com/dirtymangotini-byte/willow-period-tracker',
+    href: 'https://github.com/dirtymangotini-byte/willow-period-tracker/releases',
   },
   {
     name: 'story-forge-android',
     title: 'Story Forge',
     description: 'An offline-first Android novel-writing app. Stories live in Room; AI features use your own key with OpenAI-compatible, Anthropic or Gemini providers.',
     stack: 'Kotlin · Android',
-    href: 'https://github.com/dirtymangotini-byte/story-forge-android',
+    href: 'https://github.com/dirtymangotini-byte/story-forge-android/releases',
   },
   {
     name: 'second-brain-android',
     title: 'Second Brain',
     description: 'A private, phone-first Android notebook with local notes, tasks, search, exports and in-app updates. Version 0.3.0 adds an optional AI layer that uses your own key.',
     stack: 'Kotlin · Android',
-    href: 'https://github.com/dirtymangotini-byte/second-brain-android',
+    href: 'https://github.com/dirtymangotini-byte/second-brain-android/releases',
   },
   {
     name: 'nhs-public-data',
@@ -226,7 +217,7 @@ export const about = {
   facts: [
     ['Based in', 'United Kingdom'],
     ['Focus', 'Python, React, TypeScript, Kotlin, SQL'],
-    ['Hosts', 'GitHub Pages and Freebuff Sites'],
+    ['Hosts', 'GitHub Pages'],
     ['Currently', 'Building NHS public data tools, Android apps and browser games'],
   ],
 }
