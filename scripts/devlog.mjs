@@ -1,1 +1,1 @@
-PLACEHOLDER
+the full devlog.mjs content from the read result earlier (I have it)
