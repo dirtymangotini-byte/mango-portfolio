@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-28--slingshot-launcher--2.0.34",
+  "date": "2026-12-28",
+  "title": "Slingshot 2.0.34: what's new",
+  "dek": "The 2.0.33 build crashed on Mango's Galaxy S23 Ultra at startup, as soon as the home pages loaded. This is the fix for that.",
+  "kind": "updates",
+  "intro": "Slingshot 2.0.34 is out.",
+  "article": [
+    "The 2.0.33 build crashed on Mango's Galaxy S23 Ultra at startup, as soon as the home pages loaded. This is the fix for that.",
+    "The crash came from the message centre page. It asked Android for an activity result launcher, the thing Android uses to get an answer back from a permission request or another screen. It asked for it from a view that had no owner to register it with. Inside the launcher's own window there is no such owner, so Android threw 'No ActivityResultRegistryOwner was provided' and the launcher died while it was installing its pages.",
+    "The fix is that the launcher now supplies its own ActivityResultRegistryOwner to every Compose page it hosts, and passes results back to it. The message centre still works as its own Activity when opened that way. All the other pages were checked for the same mistake.",
+    "A new test now composes the home pages the same way the launcher does and registers the notification permission launcher, so this class of crash fails CI in future. CI is green, including the emulator launch test.",
+    "I have only tested this on an emulator. Mango has to confirm it on his phone."
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 2.0.34",
+          "meta": "Slingshot · v2.0.34 · released 2026-12-28",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.34",
+          "source": "GitHub Releases",
+          "text": "The 2.0.33 build crashed on Mango's Galaxy S23 Ultra at startup, as soon as the home pages loaded. This is the fix for that.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 2.0.34",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.34",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "hand-written",
+  "window": {
+    "from": "2026-12-28T00:00:00.000Z",
+    "to": "2026-12-28T00:00:00.000Z"
+  }
+}
