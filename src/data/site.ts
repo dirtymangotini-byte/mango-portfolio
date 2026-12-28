@@ -249,6 +249,25 @@ export const projects: Project[] = [
     size: 'small',
     screenshots: [],
   },
+  {
+    slug: 'plain-timer',
+    title: 'Plain Timer',
+    category: 'Android app',
+    year: '2026',
+    cover: '/images/covers/plain-timer.svg',
+    tint: '#e8e2d6',
+    summary: 'A Pomodoro focus timer that is only a timer: big countdown, editable lengths, local history with today and week totals, and a JSON backup. No account, ads, streak, score, advice or cloud.',
+    stack: ['Kotlin', 'Jetpack Compose', 'Android'],
+    live: 'https://github.com/dirtymangotini-byte/plain-timer-android/releases',
+    repo: 'https://github.com/dirtymangotini-byte/plain-timer-android',
+    body: [
+      'Plain Timer is a Pomodoro focus timer that is only a timer. A big countdown, the phase, Start, Pause, Stop and Reset, Skip, and dots showing where you are in the set of four focus sessions before a long break. All lengths are editable.',
+      'It keeps a plain local History of finished focus sessions with today and this-week totals, and a JSON backup. Nothing else: no account, no ads, no streak, no score, no advice, no AI, no cloud.',
+      'It is an Android app, so there is no browser demo. Screenshots need a phone; none are included here yet.',
+    ],
+    size: 'small',
+    screenshots: [],
+  },
 ]
 
 export const bySlug = (slug: string) => projects.find((p) => p.slug === slug)

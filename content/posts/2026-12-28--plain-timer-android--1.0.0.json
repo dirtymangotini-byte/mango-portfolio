@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-28--plain-timer-android--1.0.0",
+  "date": "2026-12-28",
+  "title": "Plain Timer 1.0.0: what's new",
+  "dek": "Timer apps got greedy: ads in paid versions, pop-ups mid-session. Plain Timer is a Pomodoro timer that does one job and keeps quiet.",
+  "kind": "updates",
+  "intro": "Plain Timer 1.0.0 is out.",
+  "article": [
+    "Timer apps got greedy: ads in paid versions, pop-ups mid-session. Plain Timer is a Pomodoro timer that does one job and keeps quiet.",
+    "The idea came from app-idea research for the portfolio. A review of timer apps found ads had been added to paid versions in 11 of 13 of them, and pop-ups during a session were a top complaint. So this one is free, open source, and keeps quiet.",
+    "Plain Timer is a Pomodoro focus timer that is only a timer. A big countdown, the phase (Focus, Short break, Long break), Start, Pause, Stop and Reset, Skip, and dots that show where you are in the set of four focus sessions before a long break. All the lengths are editable. It keeps a plain local History of finished focus sessions with today and this-week totals, and a JSON backup. Nothing else: no account, no ads, no streak, no score, no advice, no AI, no cloud. GPL-3.0.",
+    "The hard part was ending on time when the phone is asleep. The timer uses a foreground service and a saved wall-clock end time, so it ends on time with the screen off and the phone locked, and it restores after the app is killed or the phone reboots.",
+    "27 unit tests and an emulator journey from the start. The first CI run failed because a test looked for a whole string instead of a substring; that was fixed and the second run passed, including the release job.",
+    "Released as v1.0.0 and android-latest. Tested on an emulator only, not on my phone. I still have to check that it ends on time with the screen off, and that Samsung does not put it to sleep."
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Plain Timer 1.0.0",
+          "meta": "Plain Timer · v1.0.0 · released 2026-12-28",
+          "url": "https://github.com/dirtymangotini-byte/plain-timer-android/releases/tag/v1.0.0",
+          "source": "GitHub Releases",
+          "text": "Timer apps got greedy: ads in paid versions, pop-ups mid-session. Plain Timer is a Pomodoro timer that does one job and keeps quiet.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Plain Timer 1.0.0",
+      "url": "https://github.com/dirtymangotini-byte/plain-timer-android/releases/tag/v1.0.0",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "hand-written",
+  "window": {
+    "from": "2026-12-28T00:00:00.000Z",
+    "to": "2026-12-28T00:00:00.000Z"
+  }
+}
