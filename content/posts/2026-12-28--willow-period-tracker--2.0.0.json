@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-28--willow-period-tracker--2.0.0",
+  "date": "2026-12-28",
+  "title": "Willow 2.0.0: what's new",
+  "dek": "Willow already did more than every rival I could find. The problem was that a tracker calling itself open source with no licence is not open source, and one that cannot read a Flo or Clue export loses the person who is switching. This release fixes those two things, plus the path to F-Droid.",
+  "kind": "updates",
+  "intro": "Willow Period Tracker 2.0.0 is out.",
+  "article": [
+    "Willow already did more than every rival I could find. The problem was that a tracker calling itself open source with no licence is not open source, and one that cannot read a Flo or Clue export loses the person who is switching. This release fixes those two things, plus the path to F-Droid.",
+    "I started with a review of the 15 open-source Flo alternatives. Willow already did more than every one of them: encrypted storage, pill packs, contraception renewals, hygiene reminders, a clinician PDF, encrypted backups. But three gaps showed up, and they mattered more than features.",
+    "The first was the licence. The repo had no licence file, so Willow was not legally open source at all. It is now GPL-3.0: a LICENSE file, a badge and a line in the README, and a licence line in Settings → About, translated in all 12 languages.",
+    "The second was import. A person leaving Flo or Clue has an export file in their hand, and Willow could not read it. Now it can. Flo JSON exports are read directly. Clue ZIP exports are unpacked on the phone; Willow asks for the Clue app password and opens the file with it. Apple Health, Google Health History and any CSV work too. Paste-and-map CSV stays as a fallback. When a file is not recognised, or the password is wrong, the message says so plainly instead of failing quietly.",
+    "The third was distribution. This is F-Droid preparation, not a submission yet: fastlane metadata with 9 phone screenshots, category Sports & Health, build notes, a dependency audit (AndroidX, SQLCipher and zip4j, all open source, no Play Services, no Firebase, no ads, no tracking), and a signed release APK beside the debug one. INTERNET is used only by the update check.",
+    "What has not changed: still local only. No account, no server, no cloud, no analytics. No dark theme. 386 unit tests pass."
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Willow Period Tracker 2.0.0",
+          "meta": "Willow Period Tracker · v2.0.0 · released 2026-12-28",
+          "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.0.0",
+          "source": "GitHub Releases",
+          "text": "Willow already did more than every rival I could find. The problem was that a tracker calling itself open source with no licence is not open source, and one that cannot read a Flo or Clue export loses the person who is switching. This release fixes those two things, plus the path to F-Droid.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Willow Period Tracker 2.0.0",
+      "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.0.0",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "hand-written",
+  "window": {
+    "from": "2026-12-28T00:00:00.000Z",
+    "to": "2026-12-28T00:00:00.000Z"
+  }
+}
