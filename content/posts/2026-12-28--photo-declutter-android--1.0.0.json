@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-28--photo-declutter-android--1.0.0",
+  "date": "2026-12-28",
+  "title": "Photo Declutter 1.0.0: what's new",
+  "dek": "Photo cleaners on the app stores charge subscriptions to delete your own photos, and people are wary of apps that upload the library. Photo Declutter does the work on the phone and asks Android to delete.",
+  "kind": "updates",
+  "intro": "Photo Declutter 1.0.0 is out.",
+  "article": [
+    "Photo cleaners on the app stores charge subscriptions to delete your own photos, and people are wary of apps that upload the library. Photo Declutter does the work on the phone and asks Android to delete.",
+    "The idea came from app-idea research for the portfolio. Photo cleaners on the app stores charge subscriptions to delete your own photos, and people are wary of apps that upload the library. This one does the work on the phone and asks Android to do the deleting.",
+    "Photo Declutter is a free, open-source Android app for clearing out a phone's photo library. It finds duplicates, near-duplicates and bursts with a best-guess keeper, blurry shots, screenshots and saved chat images. You then go through them in a swipe deck with Undo, or mark them and open Review, which shows the count and the space it will free. Deleting uses Android's own system confirmation dialog. An optional monthly review reminder is off by default. GPL-3.0. Nothing is uploaded: no account, no cloud, no analytics, no ads.",
+    "The interesting part was deciding what counts as a duplicate and which copy to keep. Exact matches, near-duplicates and bursts each get a best-guess keeper, and the swipe deck lets you change it before anything is deleted.",
+    "All the comparison work runs on the phone, on small preview images, in the background, with progress saved so a long scan can be cancelled and resumed. It asks for photo access and handles partial access plainly: if a person shares only some photos, the app says so and offers 'Select more photos'. Google Photos cloud-only items are never listed or deleted, only local phone photos.",
+    "CI runs unit tests and emulator journeys on API 33, 34 and 36, each with a generated library of 3,000 photos. The release publishes itself on a green push to main. Tested on emulators only. I still have to try the real system delete dialog and the reminder switch on my phone."
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Photo Declutter 1.0.0",
+          "meta": "Photo Declutter · v1.0.0 · released 2026-12-28",
+          "url": "https://github.com/dirtymangotini-byte/photo-declutter-android/releases/tag/v1.0.0",
+          "source": "GitHub Releases",
+          "text": "Photo cleaners on the app stores charge subscriptions to delete your own photos, and people are wary of apps that upload the library. Photo Declutter does the work on the phone and asks Android to delete.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Photo Declutter 1.0.0",
+      "url": "https://github.com/dirtymangotini-byte/photo-declutter-android/releases/tag/v1.0.0",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "hand-written",
+  "window": {
+    "from": "2026-12-28T00:00:00.000Z",
+    "to": "2026-12-28T00:00:00.000Z"
+  }
+}

@@ -268,6 +268,26 @@ export const projects: Project[] = [
     size: 'small',
     screenshots: [],
   },
+  {
+    slug: 'photo-declutter',
+    title: 'Photo Declutter',
+    category: 'Android app',
+    year: '2026',
+    cover: '/images/covers/photo-declutter.svg',
+    tint: '#e4e8f0',
+    summary: 'A free, open-source Android app for clearing out a phone photo library: duplicates, near-duplicates, bursts, blurry shots, screenshots and saved chat images, with a swipe deck, Review and Android\'s own delete dialog.',
+    stack: ['Kotlin', 'Jetpack Compose', 'Android'],
+    live: 'https://github.com/dirtymangotini-byte/photo-declutter-android/releases',
+    repo: 'https://github.com/dirtymangotini-byte/photo-declutter-android',
+    body: [
+      'Photo Declutter finds duplicates, near-duplicates and bursts with a best-guess keeper, blurry shots, screenshots and saved chat images.',
+      'You go through them in a swipe deck with Undo, or mark them and open Review, which shows the count and the space it will free. Deleting uses Android\'s own system confirmation dialog.',
+      'All the comparison work runs on the phone, on small preview images, in the background, with progress saved. Google Photos cloud-only items are never listed or deleted.',
+      'It is an Android app, so there is no browser demo. Screenshots need a phone; none are included here yet.',
+    ],
+    size: 'small',
+    screenshots: [],
+  },
 ]
 
 export const bySlug = (slug: string) => projects.find((p) => p.slug === slug)
