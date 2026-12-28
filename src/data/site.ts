@@ -288,6 +288,26 @@ export const projects: Project[] = [
     size: 'small',
     screenshots: [],
   },
+  {
+    slug: 'warranty-keeper',
+    title: 'Warranty Keeper',
+    category: 'Android app',
+    year: '2026',
+    cover: '/images/covers/warranty-keeper.svg',
+    tint: '#e8e4d6',
+    summary: 'A free, open-source Android app that keeps receipts and warranty end dates in one place, with two photo slots and a reminder before the cover runs out.',
+    stack: ['Kotlin', 'Jetpack Compose', 'Room', 'Android'],
+    live: 'https://github.com/dirtymangotini-byte/warranty-keeper-android/releases',
+    repo: 'https://github.com/dirtymangotini-byte/warranty-keeper-android',
+    body: [
+      'Warranty Keeper keeps receipts and warranty end dates in one place. Each item has a name, a shop, a price, an end date and two photo slots (the receipt and the item label), taken with the phone camera or picked from the gallery.',
+      'It shows In warranty and Expired tabs, soonest first, and can send one reminder per item at 7, 14, 30 or 60 days before it ends, so a person can claim before the cover runs out.',
+      'Everything is local: no account, no cloud, no analytics, no ads. A zip backup keeps the photos with the data.',
+      'It is an Android app, so there is no browser demo. Screenshots need a phone; none are included here yet.',
+    ],
+    size: 'small',
+    screenshots: [],
+  },
 ]
 
 export const bySlug = (slug: string) => projects.find((p) => p.slug === slug)

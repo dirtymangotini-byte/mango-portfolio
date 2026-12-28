@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-28--warranty-keeper-android--1.0.1",
+  "date": "2026-12-28",
+  "title": "Warranty Keeper 1.0.1: what's new",
+  "dek": "Warranties end quietly. Warranty Keeper keeps the receipt and the end date in the same place and tells you before the cover runs out.",
+  "kind": "updates",
+  "intro": "Warranty Keeper 1.0.1 is out.",
+  "article": [
+    "Warranties end quietly. Warranty Keeper keeps the receipt and the end date in the same place and tells you before the cover runs out.",
+    "The idea came from app-idea research for the portfolio. People keep warranty emails and paper receipts and then cannot find them at the moment the thing breaks. The useful part is not the list, it is the date arriving before the cover ends.",
+    "Warranty Keeper is a free, open-source Android app that keeps receipts and warranty end dates in one place. Each item has a name, a shop, a price, an end date and two photo slots (the receipt and the item label), taken with the phone camera or picked from the gallery. It shows In warranty and Expired tabs, soonest first, and can send one reminder per item at 7, 14, 30 or 60 days before it ends, so a person can claim before the cover runs out. Everything is local: no account, no cloud, no analytics, no ads. A zip backup keeps the photos with the data. GPL-3.0.",
+    "The useful part is the date and the receipt in the same place. Underneath it is Kotlin, Compose and Room for the data and the photos, with one alarm-based reminder per item and no exact-alarm permission.",
+    "The release pipeline took work. Version 1.0.0 was first published with a manual step, and the first release was sent back. Version 1.0.1 fixed two real things: the workflow now publishes itself on a green push to main, and it ships a signed release APK beside the debug one. A push with an unchanged version publishes nothing, which I tested.",
+    "I tested it on an Android 16 emulator with a fake photo handler. The real camera, the photo picker and a real reminder still need my phone."
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Warranty Keeper 1.0.1",
+          "meta": "Warranty Keeper · v1.0.1 · released 2026-12-28",
+          "url": "https://github.com/dirtymangotini-byte/warranty-keeper-android/releases/tag/v1.0.1",
+          "source": "GitHub Releases",
+          "text": "Warranties end quietly. Warranty Keeper keeps the receipt and the end date in the same place and tells you before the cover runs out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Warranty Keeper 1.0.1",
+      "url": "https://github.com/dirtymangotini-byte/warranty-keeper-android/releases/tag/v1.0.1",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "hand-written",
+  "window": {
+    "from": "2026-12-28T00:00:00.000Z",
+    "to": "2026-12-28T00:00:00.000Z"
+  }
+}
