@@ -284,7 +284,7 @@ export const services = [
     body: 'Python pipelines that collect, parse, join and load public data. Idempotent upserts, checksums, audit tables and a tidy schema. See NHS public data and the NHS Provider Atlas.',
   },
   {
-    title: 'Data analysis and dashboard',
+    title: 'Data analysis and dashboards',
     body: 'Analysis written from the data, then dashboards that show it clearly. React and TypeScript, with Leaflet maps, Recharts charts and static builds that run with no server.',
   },
   {
@@ -307,7 +307,6 @@ export const about = {
   ],
   facts: [
     ['Based in', 'United Kingdom'],
-    ['Focus', 'Python, React, TypeScript, Kotlin, SQL'],
     ['Focus', 'Python, React, TypeScript, Kotlin, SQL'],
     ['Hosts', 'GitHub Pages'],
     ['Currently', 'Building NHS public data tools, Android apps and browser games'],
