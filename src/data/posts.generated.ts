@@ -3,6 +3,732 @@ import type { Post } from './blog'
 
 export const bundledPosts: Post[] = [
   {
+    "slug": "2026-12-28--willow-period-tracker--2.0.0",
+    "date": "2026-12-28",
+    "title": "Willow 2.0.0: what's new",
+    "dek": "Willow already did more than every rival I could find. The problem was that a tracker calling itself open source with no licence is not open source, and one that cannot read a Flo or Clue export loses the person who is switching. This release fixes those two things, plus the path to F-Droid.",
+    "kind": "updates",
+    "intro": "Willow Period Tracker 2.0.0 is out.",
+    "article": [
+      "Willow already did more than every rival I could find. The problem was that a tracker calling itself open source with no licence is not open source, and one that cannot read a Flo or Clue export loses the person who is switching. This release fixes those two things, plus the path to F-Droid.",
+      "I started with a review of the 15 open-source Flo alternatives. Willow already did more than every one of them: encrypted storage, pill packs, contraception renewals, hygiene reminders, a clinician PDF, encrypted backups. But three gaps showed up, and they mattered more than features.",
+      "The first was the licence. The repo had no licence file, so Willow was not legally open source at all. It is now GPL-3.0: a LICENSE file, a badge and a line in the README, and a licence line in Settings → About, translated in all 12 languages.",
+      "The second was import. A person leaving Flo or Clue has an export file in their hand, and Willow could not read it. Now it can. Flo JSON exports are read directly. Clue ZIP exports are unpacked on the phone; Willow asks for the Clue app password and opens the file with it. Apple Health, Google Health History and any CSV work too. Paste-and-map CSV stays as a fallback. When a file is not recognised, or the password is wrong, the message says so plainly instead of failing quietly.",
+      "The third was distribution. This is F-Droid preparation, not a submission yet: fastlane metadata with 9 phone screenshots, category Sports & Health, build notes, a dependency audit (AndroidX, SQLCipher and zip4j, all open source, no Play Services, no Firebase, no ads, no tracking), and a signed release APK beside the debug one. INTERNET is used only by the update check.",
+      "What has not changed: still local only. No account, no server, no cloud, no analytics. No dark theme. 386 unit tests pass."
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Willow Period Tracker 2.0.0",
+            "meta": "Willow Period Tracker · v2.0.0 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.0.0",
+            "source": "GitHub Releases",
+            "text": "Willow already did more than every rival I could find. The problem was that a tracker calling itself open source with no licence is not open source, and one that cannot read a Flo or Clue export loses the person who is switching. This release fixes those two things, plus the path to F-Droid.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Willow Period Tracker 2.0.0",
+        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.0.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
+    "slug": "2026-12-28--warranty-keeper-android--1.0.1",
+    "date": "2026-12-28",
+    "title": "Warranty Keeper 1.0.1: what's new",
+    "dek": "Warranties end quietly. Warranty Keeper keeps the receipt and the end date in the same place and tells you before the cover runs out.",
+    "kind": "updates",
+    "intro": "Warranty Keeper 1.0.1 is out.",
+    "article": [
+      "Warranties end quietly. Warranty Keeper keeps the receipt and the end date in the same place and tells you before the cover runs out.",
+      "The idea came from app-idea research for the portfolio. People keep warranty emails and paper receipts and then cannot find them at the moment the thing breaks. The useful part is not the list, it is the date arriving before the cover ends.",
+      "Warranty Keeper is a free, open-source Android app that keeps receipts and warranty end dates in one place. Each item has a name, a shop, a price, an end date and two photo slots (the receipt and the item label), taken with the phone camera or picked from the gallery. It shows In warranty and Expired tabs, soonest first, and can send one reminder per item at 7, 14, 30 or 60 days before it ends, so a person can claim before the cover runs out. Everything is local: no account, no cloud, no analytics, no ads. A zip backup keeps the photos with the data. GPL-3.0.",
+      "The useful part is the date and the receipt in the same place. Underneath it is Kotlin, Compose and Room for the data and the photos, with one alarm-based reminder per item and no exact-alarm permission.",
+      "The release pipeline took work. Version 1.0.0 was first published with a manual step, and the first release was sent back. Version 1.0.1 fixed two real things: the workflow now publishes itself on a green push to main, and it ships a signed release APK beside the debug one. A push with an unchanged version publishes nothing, which I tested.",
+      "I tested it on an Android 16 emulator with a fake photo handler. The real camera, the photo picker and a real reminder still need my phone."
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Warranty Keeper 1.0.1",
+            "meta": "Warranty Keeper · v1.0.1 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/warranty-keeper-android/releases/tag/v1.0.1",
+            "source": "GitHub Releases",
+            "text": "Warranties end quietly. Warranty Keeper keeps the receipt and the end date in the same place and tells you before the cover runs out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Warranty Keeper 1.0.1",
+        "url": "https://github.com/dirtymangotini-byte/warranty-keeper-android/releases/tag/v1.0.1",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
+    "slug": "2026-12-28--slingshot-launcher--2.0.34",
+    "date": "2026-12-28",
+    "title": "Slingshot 2.0.34: what's new",
+    "dek": "The 2.0.33 build crashed on Mango's Galaxy S23 Ultra at startup, as soon as the home pages loaded. This is the fix for that.",
+    "kind": "updates",
+    "intro": "Slingshot 2.0.34 is out.",
+    "article": [
+      "The 2.0.33 build crashed on Mango's Galaxy S23 Ultra at startup, as soon as the home pages loaded. This is the fix for that.",
+      "The crash came from the message centre page. It asked Android for an activity result launcher, the thing Android uses to get an answer back from a permission request or another screen. It asked for it from a view that had no owner to register it with. Inside the launcher's own window there is no such owner, so Android threw 'No ActivityResultRegistryOwner was provided' and the launcher died while it was installing its pages.",
+      "The fix is that the launcher now supplies its own ActivityResultRegistryOwner to every Compose page it hosts, and passes results back to it. The message centre still works as its own Activity when opened that way. All the other pages were checked for the same mistake.",
+      "A new test now composes the home pages the same way the launcher does and registers the notification permission launcher, so this class of crash fails CI in future. CI is green, including the emulator launch test.",
+      "I have only tested this on an emulator. Mango has to confirm it on his phone."
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 2.0.34",
+            "meta": "Slingshot · v2.0.34 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.34",
+            "source": "GitHub Releases",
+            "text": "The 2.0.33 build crashed on Mango's Galaxy S23 Ultra at startup, as soon as the home pages loaded. This is the fix for that.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 2.0.34",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.34",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
+    "slug": "2026-12-28--slingshot-launcher--2.0.33",
+    "date": "2026-12-28",
+    "title": "Slingshot 2.0.33: what's new",
+    "dek": "13 features went in as one batch, so this post is about shipping a big batch without breaking the launcher.",
+    "kind": "updates",
+    "intro": "Slingshot 2.0.33 is out.",
+    "article": [
+      "13 features went in as one batch, so this post is about shipping a big batch without breaking the launcher.",
+      "Private Space already worked in the Lawnchair 16 base: the drawer section, lock and unlock state, and ACCESS_HIDDEN_PROFILES. This release adds a clear state line in Slingshot extras and hides locked Private Space apps from local search. No launcher PIN lock was added.",
+      "Combo and Live cards can now pick a rule from the existing local rule builder as a When condition. A card with no condition works as before, and a deleted or disabled rule still shows the card. Icon long-press now shows a Notifications block at the top of the sheet with active notification titles and short text. It uses the existing notification access, keeps the text only in memory, and has a switch in Slingshot extras.",
+      "Backup restore gains a Restore in place checkbox. Widgets that stayed in the same cell, span and provider keep their current widget host id; everything else uses the existing staged restore. Widget host and tap paths are unchanged, and a regression test checks that restore mapping never reuses an id.",
+      "Search got three things: app shortcuts now use ShortcutManager, home screen folder names appear as search results that open the folder, and an optional on-phone search history row is off by default. Optional search shortcut chips under the search bar show battery, the next calendar event and unread messages from Slingshot's own data. Also off by default.",
+      "Archived apps now show a cloud mark in the drawer and usage rows, paused apps are greyed, and tapping an archived app keeps the normal system restore flow. A Custom sort option stores a manual drawer order in a small table in launcher.db: long-press enters edit mode, then long-press and drag moves an app.",
+      "Theme packs use a .slingshottheme ZIP in the same manifest family as the backup: Export theme, Import theme with a preview, and Share exported theme. It holds look settings only, never apps. There is an optional local Now page showing predicted apps, Combo card data, saved stories and unread messages from data already on the phone. The centre page can now be Home, Now, Messages, News, the app drawer or search, and the app drawer and search choices open on launcher start. Image stickers are copied into private app storage, drawn over home pages without taking touches, and included in .slingshotbackup; Share home screen picture opens Android's share sheet.",
+      "A layout model and defaults now exist for cover, inner and landscape screens, with a switch in Slingshot extras. Real foldable window switching still needs a foldable device to verify.",
+      "Most of it is off by default, and all of it is on-device: no account, no cloud, no wake lock, no ads, no tracking. Launcher database schema is still 39 and the backup format is still 1. No new runtime permission was added.",
+      "The first CI run failed only because the test device went offline; the rerun passed. Tests added cover restore-in-place mapping, adaptive layout defaults, card condition lookup, private space state helpers, drawer ordering, now page helpers and widget host regression checks. I have not checked every feature on a phone yet."
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 2.0.33",
+            "meta": "Slingshot · v2.0.33 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.33",
+            "source": "GitHub Releases",
+            "text": "13 features went in as one batch, so this post is about shipping a big batch without breaking the launcher.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 2.0.33",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.33",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
+    "slug": "2026-12-28--slingshot-launcher--1.9.0",
+    "date": "2026-12-28",
+    "title": "Slingshot 1.9.0: what's new",
+    "dek": "Slingshot 1.9.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.9.0 is out.",
+    "article": [
+      "Slingshot 1.9.0 is out.",
+      "App categories: every app gets one of 12 built-in categories (Communication, Media, Games, Tools, Shopping, News, Travel, Health, Finance, Food, Work, Other) or a category you add. The suggestion uses the Android app category and a built-in list of common packages; a category you pick by hand always wins and is kept when the app updates. Settings: Slingshot settings → App drawer → App categories",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.9.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.9.0",
+            "meta": "Slingshot · v1.9.0 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.9.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.9.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.9.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.9.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-28--slingshot-launcher--1.8.0",
+    "date": "2026-12-28",
+    "title": "Slingshot 1.8.0: what's new",
+    "dek": "Slingshot 1.8.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.8.0 is out.",
+    "article": [
+      "Slingshot 1.8.0 is out.",
+      "News panel (off by default): a page to the right of the home screen. Swipe the last home page left to open it, swipe in from the left screen edge as a second way in, or set the new \"Open news panel\" action on a gesture (or make it a shortcut icon from Gestures and inputs). It shows Google News RSS, UK edition (hl=en-GB&gl=GB&ceid=GB:en), for top stories, eight topics (World, UK, Business,",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.8.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.8.0",
+            "meta": "Slingshot · v1.8.0 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.8.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.8.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.8.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.8.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-28--slingshot-launcher--1.7.0",
+    "date": "2026-12-28",
+    "title": "Slingshot 1.7.0: what's new",
+    "dek": "Slingshot 1.7.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.7.0 is out.",
+    "article": [
+      "Slingshot 1.7.0 is out.",
+      "Nova import log: every import writes a log that shows the file opened (name, size, first bytes), the archive read with each entry name, size and compression, the SQLite version, schema version, every table and column with row counts, each setting key with its raw value marked decoded, unmapped or skipped, and any exception with its message and stack. The log never contains app names, icons,",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.7.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.7.0",
+            "meta": "Slingshot · v1.7.0 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.7.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.7.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.7.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.7.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-28--slingshot-launcher--1.6.0",
+    "date": "2026-12-28",
+    "title": "Slingshot 1.6.0: what's new",
+    "dek": "Slingshot 1.6.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.6.0 is out.",
+    "article": [
+      "Slingshot 1.6.0 is out.",
+      "Most used row: sits at the top of the app drawer above the apps. It ranks apps by how often they are opened from the launcher on this phone, shows the top N apps in order, and uses the same icons and tap/long-press actions as the drawer. Hidden apps never appear.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.6.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.6.0",
+            "meta": "Slingshot · v1.6.0 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.6.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.6.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.6.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.6.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-28--slingshot-launcher--1.5.0",
+    "date": "2026-12-28",
+    "title": "Slingshot 1.5.0: what's new",
+    "dek": "Slingshot 1.5.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.5.0 is out.",
+    "article": [
+      "Slingshot 1.5.0 is out.",
+      "Immersive folder (full screen): Folders settings → Folder style, Window or Immersive. Immersive opens the folder full screen with no rounded card and no folder name. The open and close animation still starts from the folder icon and reveals to the full screen. Nova folder_window_config style IMMERSIVE now sets it on import.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.5.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.5.0",
+            "meta": "Slingshot · v1.5.0 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.5.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.5.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.5.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.5.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-28--slingshot-launcher--1.4.0",
+    "date": "2026-12-28",
+    "title": "Slingshot 1.4.0: what's new",
+    "dek": "Slingshot 1.4.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.4.0 is out.",
+    "article": [
+      "Slingshot 1.4.0 is out.",
+      "Per-folder colour: each folder can have its own background colour. It applies to the folder icon and the opened folder. New \"Folder colour\" row in the folder Edit sheet. The choice is saved in a new folderColor folder database field. The database moves to schema version 33 with a working migration that keeps old folders.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.4.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.4.0",
+            "meta": "Slingshot · v1.4.0 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.4.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.4.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.4.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.4.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-28--slingshot-launcher--1.3.0",
+    "date": "2026-12-28",
+    "title": "Slingshot 1.3.0: what's new",
+    "dek": "Slingshot 1.3.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.3.0 is out.",
+    "article": [
+      "Slingshot 1.3.0 is out.",
+      "Pinch gestures on the home screen: two-finger pinch in and pinch out each run a chosen action. New \"Pinch in with two fingers\" and \"Pinch out with two fingers\" rows in Gestures and inputs. Pinch in shows the page overview by default; pinch out does nothing by default. New action \"Show page overview\".",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.3.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.3.0",
+            "meta": "Slingshot · v1.3.0 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.3.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.3.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.3.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.3.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-28--slingshot-launcher--1.2.1",
+    "date": "2026-12-28",
+    "title": "Slingshot 1.2.1: what's new",
+    "dek": "Slingshot 1.2.1 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.2.1 is out.",
+    "article": [
+      "Slingshot 1.2.1 is out.",
+      "One Slingshot settings list: the settings screen opens on the Slingshot list (Home screen, App drawer, Folders, Dock, Icon style, Gestures and inputs, Page effects, Backup and restore, What's new, Check for updates, About). The separate \"Slingshot settings\" row and the old Lawnchair categories (General, Home screen, At a Glance, Dock, App drawer, Search bar) are gone.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.1"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.2.1",
+            "meta": "Slingshot · v1.2.1 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.1",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.2.1 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.2.1",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.1",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-28--slingshot-launcher--1.2.0",
+    "date": "2026-12-28",
+    "title": "Slingshot 1.2.0: what's new",
+    "dek": "Slingshot 1.2.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.2.0 is out.",
+    "article": [
+      "Slingshot 1.2.0 is out.",
+      "Nova-style settings list: Home screen, App drawer, Folders, Dock, Icon style, Gestures and inputs, Page effects, About, plus a Backup and restore group with Backup and Import from Nova.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.2.0",
+            "meta": "Slingshot · v1.2.0 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.2.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.2.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-28--slingshot-launcher--1.1.0",
+    "date": "2026-12-28",
+    "title": "Slingshot 1.1.0: what's new",
+    "dek": "Slingshot 1.1.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.1.0 is out.",
+    "article": [
+      "Slingshot 1.1.0 is out.",
+      "Home screen transition effects: Simple, Zoom, Stack, Cube and Card stack. Set them in Slingshot settings → Page effects. Pages scale, lift or turn as you swipe.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.1.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.1.0",
+            "meta": "Slingshot · v1.1.0 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.1.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.1.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.1.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.1.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-28--slingshot-launcher--1.0.0",
+    "date": "2026-12-28",
+    "title": "Slingshot 1.0.0: what's new",
+    "dek": "Slingshot 1.0.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.0.0 is out.",
+    "article": [
+      "Slingshot 1.0.0 is out.",
+      "New app name: Slingshot. The app label, settings screen title (\"Slingshot settings\"), What's new, updater text and docs use the new name.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.0.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.0.0",
+            "meta": "Slingshot · v1.0.0 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.0.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.0.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.0.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.0.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-28--plain-timer-android--1.0.0",
+    "date": "2026-12-28",
+    "title": "Plain Timer 1.0.0: what's new",
+    "dek": "Timer apps got greedy: ads in paid versions, pop-ups mid-session. Plain Timer is a Pomodoro timer that does one job and keeps quiet.",
+    "kind": "updates",
+    "intro": "Plain Timer 1.0.0 is out.",
+    "article": [
+      "Timer apps got greedy: ads in paid versions, pop-ups mid-session. Plain Timer is a Pomodoro timer that does one job and keeps quiet.",
+      "The idea came from app-idea research for the portfolio. A review of timer apps found ads had been added to paid versions in 11 of 13 of them, and pop-ups during a session were a top complaint. So this one is free, open source, and keeps quiet.",
+      "Plain Timer is a Pomodoro focus timer that is only a timer. A big countdown, the phase (Focus, Short break, Long break), Start, Pause, Stop and Reset, Skip, and dots that show where you are in the set of four focus sessions before a long break. All the lengths are editable. It keeps a plain local History of finished focus sessions with today and this-week totals, and a JSON backup. Nothing else: no account, no ads, no streak, no score, no advice, no AI, no cloud. GPL-3.0.",
+      "The hard part was ending on time when the phone is asleep. The timer uses a foreground service and a saved wall-clock end time, so it ends on time with the screen off and the phone locked, and it restores after the app is killed or the phone reboots.",
+      "27 unit tests and an emulator journey from the start. The first CI run failed because a test looked for a whole string instead of a substring; that was fixed and the second run passed, including the release job.",
+      "Released as v1.0.0 and android-latest. Tested on an emulator only, not on my phone. I still have to check that it ends on time with the screen off, and that Samsung does not put it to sleep."
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Plain Timer 1.0.0",
+            "meta": "Plain Timer · v1.0.0 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/plain-timer-android/releases/tag/v1.0.0",
+            "source": "GitHub Releases",
+            "text": "Timer apps got greedy: ads in paid versions, pop-ups mid-session. Plain Timer is a Pomodoro timer that does one job and keeps quiet.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Plain Timer 1.0.0",
+        "url": "https://github.com/dirtymangotini-byte/plain-timer-android/releases/tag/v1.0.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
+    "slug": "2026-12-28--photo-declutter-android--1.0.0",
+    "date": "2026-12-28",
+    "title": "Photo Declutter 1.0.0: what's new",
+    "dek": "Photo cleaners on the app stores charge subscriptions to delete your own photos, and people are wary of apps that upload the library. Photo Declutter does the work on the phone and asks Android to delete.",
+    "kind": "updates",
+    "intro": "Photo Declutter 1.0.0 is out.",
+    "article": [
+      "Photo cleaners on the app stores charge subscriptions to delete your own photos, and people are wary of apps that upload the library. Photo Declutter does the work on the phone and asks Android to delete.",
+      "The idea came from app-idea research for the portfolio. Photo cleaners on the app stores charge subscriptions to delete your own photos, and people are wary of apps that upload the library. This one does the work on the phone and asks Android to do the deleting.",
+      "Photo Declutter is a free, open-source Android app for clearing out a phone's photo library. It finds duplicates, near-duplicates and bursts with a best-guess keeper, blurry shots, screenshots and saved chat images. You then go through them in a swipe deck with Undo, or mark them and open Review, which shows the count and the space it will free. Deleting uses Android's own system confirmation dialog. An optional monthly review reminder is off by default. GPL-3.0. Nothing is uploaded: no account, no cloud, no analytics, no ads.",
+      "The interesting part was deciding what counts as a duplicate and which copy to keep. Exact matches, near-duplicates and bursts each get a best-guess keeper, and the swipe deck lets you change it before anything is deleted.",
+      "All the comparison work runs on the phone, on small preview images, in the background, with progress saved so a long scan can be cancelled and resumed. It asks for photo access and handles partial access plainly: if a person shares only some photos, the app says so and offers 'Select more photos'. Google Photos cloud-only items are never listed or deleted, only local phone photos.",
+      "CI runs unit tests and emulator journeys on API 33, 34 and 36, each with a generated library of 3,000 photos. The release publishes itself on a green push to main. Tested on emulators only. I still have to try the real system delete dialog and the reminder switch on my phone."
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Photo Declutter 1.0.0",
+            "meta": "Photo Declutter · v1.0.0 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/photo-declutter-android/releases/tag/v1.0.0",
+            "source": "GitHub Releases",
+            "text": "Photo cleaners on the app stores charge subscriptions to delete your own photos, and people are wary of apps that upload the library. Photo Declutter does the work on the phone and asks Android to delete.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Photo Declutter 1.0.0",
+        "url": "https://github.com/dirtymangotini-byte/photo-declutter-android/releases/tag/v1.0.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
+    "slug": "2026-12-28--last-time-android--1.0.0",
+    "date": "2026-12-28",
+    "title": "LastTime 1.0.0: what's new",
+    "dek": "Calendars and notes do not fit a 'when did I last do this' question, so I built a small app that answers it in one glance and one tap. LastTime 1.0.0 is the first release.",
+    "kind": "updates",
+    "intro": "LastTime 1.0.0 is out.",
+    "article": [
+      "Calendars and notes do not fit a 'when did I last do this' question, so I built a small app that answers it in one glance and one tap. LastTime 1.0.0 is the first release.",
+      "The idea came from app-idea research for Mango's portfolio. People on r/androidapps keep asking for a simple 'when did I last do this' tracker, because calendars and notes do not fit it. The point is one glance and one tap.",
+      "LastTime tracks how long ago you last did a thing: changing the water filter, descaling the kettle, backing up the phone, calling your nan. You give each item a name and a repeat interval. The app splits the list into Due today and Fine, colours them amber and red as the day gets close, and resets an item with one tap, with Undo. Each item keeps its own history. Items and history export and import as JSON. It is GPL-3.0, local only: no account, no ads, no analytics, no cloud.",
+      "The build was small but the CI was not. The emulator journey failed twice on the first attempts, and the chat fixed both failures before the release. CI is green on the final commit: unit tests, the full emulator journey and the release job.",
+      "Both v1.0.0 and android-latest carry lasttime-1.0.0.apk, signed with the project sideload key. It was tested on an Android 16 emulator only, not on my Android 17 phone.",
+      "There is no roadmap yet. This is the first version and it does one thing."
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "LastTime 1.0.0",
+            "meta": "LastTime · v1.0.0 · released 2026-12-28",
+            "url": "https://github.com/dirtymangotini-byte/last-time-android/releases/tag/v1.0.0",
+            "source": "GitHub Releases",
+            "text": "Calendars and notes do not fit a 'when did I last do this' question, so I built a small app that answers it in one glance and one tap. LastTime 1.0.0 is the first release.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "LastTime 1.0.0",
+        "url": "https://github.com/dirtymangotini-byte/last-time-android/releases/tag/v1.0.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
     "slug": "2026-12-27--willow-period-tracker--1.9.0",
     "date": "2026-12-27",
     "title": "Willow 1.9.0: what's new",
@@ -18,12 +744,12 @@ export const bundledPosts: Post[] = [
     ],
     "sections": [
       {
-        "heading": "What\u2019s new",
+        "heading": "What’s new",
         "intro": "What changed in this version.",
         "items": [
           {
             "title": "Willow Period Tracker 1.9.0",
-            "meta": "Willow Period Tracker \u00b7 v1.9.0 \u00b7 released 2026-12-27",
+            "meta": "Willow Period Tracker · v1.9.0 · released 2026-12-27",
             "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.9.0",
             "source": "CHANGELOG.md",
             "text": "Three changes this time, all about keeping your data in your own hands.",
@@ -60,12 +786,12 @@ export const bundledPosts: Post[] = [
     ],
     "sections": [
       {
-        "heading": "What\u2019s new",
+        "heading": "What’s new",
         "intro": "What changed in this version.",
         "items": [
           {
             "title": "Story Forge 0.3.0",
-            "meta": "Story Forge \u00b7 v0.3.0 \u00b7 released 2026-12-27",
+            "meta": "Story Forge · v0.3.0 · released 2026-12-27",
             "url": "https://github.com/dirtymangotini-byte/story-forge-android/releases/tag/v0.3.0",
             "source": "CHANGELOG.md",
             "text": "This release is about planning a chapter before you write it.",
@@ -106,12 +832,12 @@ export const bundledPosts: Post[] = [
     ],
     "sections": [
       {
-        "heading": "What\u2019s new",
+        "heading": "What’s new",
         "intro": "What changed in this version.",
         "items": [
           {
             "title": "Chevron 0.12.0",
-            "meta": "Chevron \u00b7 v0.12.0 \u00b7 released 2026-12-27",
+            "meta": "Chevron · v0.12.0 · released 2026-12-27",
             "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.12.0",
             "source": "GitHub Releases",
             "text": "This release is about proving the mod is whole, rather than adding to it.",
@@ -124,6 +850,131 @@ export const bundledPosts: Post[] = [
       {
         "title": "Chevron 0.12.0",
         "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.12.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
+    "slug": "2026-12-27--slingshot-launcher--2.0.32",
+    "date": "2026-12-27",
+    "title": "Slingshot 2.0.32: what's new",
+    "dek": "Home screen folders did not behave like Nova, and three things were wrong.",
+    "kind": "updates",
+    "intro": "Slingshot 2.0.32 is out.",
+    "article": [
+      "Home screen folders did not behave like Nova, and three things were wrong.",
+      "A folder padded itself out with empty icon slots, hid some icons behind a second page, and a folder in the dock opened high above the dock instead of beside its icon. The folder window now sizes to the icons it holds: 5 icons make a 3 by 2 grid, 9 make a 3 by 3. There are no empty rows of padding and no extra empty columns. Every icon sits on one page and the window grows taller instead of paging, so folder page dots, arrows and scrolling are gone.",
+      "A folder now opens next to its icon. A dock folder opens just above the dock icon that opened it, its bottom edge 8dp from the icon top, and grows upward. A home screen folder opens just below its icon, its top edge 8dp from the icon bottom, and grows downward. Both stay inside the folder area and keep the edge nearest the icon close to it. A folder icon keeps the same visible size as an app icon.",
+      "The Message centre gains a Send test notification button. It posts a real test message notification from Slingshot, and the normal message listener reads it and shows it as a row. If Android notifications are not allowed for Slingshot, the button asks for that permission first. A test notification is not saved to the on-phone archive.",
+      "When notification access is off, the screen now says so plainly: Notification access is off, and Slingshot cannot read messages until it is turned on. Its button opens the notification access setting.",
+      "Tests cover the folder grid sizing, one-page layout, folder anchoring, the test notification and the access notice. I have not run it on the phone yet."
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 2.0.32",
+            "meta": "Slingshot · v2.0.32 · released 2026-12-27",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.32",
+            "source": "GitHub Releases",
+            "text": "Home screen folders did not behave like Nova, and three things were wrong.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 2.0.32",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.32",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
+    "slug": "2026-12-27--slingshot-launcher--2.0.31",
+    "date": "2026-12-27",
+    "title": "Slingshot 2.0.31: what's new",
+    "dek": "News cards on the launcher had no pictures.",
+    "kind": "updates",
+    "intro": "Slingshot 2.0.31 is out.",
+    "article": [
+      "News cards on the launcher had no pictures.",
+      "BBC, the Guardian and Sky News feeds always carried images, so their cards were fine. Google News top stories and topic pages carried none, so Slingshot had to fetch the article page to find one. The trouble was that Slingshot was sending a made-up consent cookie to Google hosts. Google kept those requests on its \"Before you continue to Google\" consent page, which has no article parameters, so every Google News story failed to resolve to the publisher page and the card stayed blank.",
+      "The fix stops sending that cookie to Google. A consent page is now detected and named in the log instead of being read as an article page. Some publishers, Sky News among them, answer the browser user agent with HTTP 403, so a blocked story page is retried once with the Slingshot user agent.",
+      "Image lookups moved out of the 15 minute background job and into the News page itself: the first 8 stories without a feed image, on 3 worker threads, in the same order. Feeds that carry images keep using them at once. The background job now refreshes feeds only, so Google News pages are not fetched for every source in the background.",
+      "The image cache version went up, so old text-only cards refetch with the new resolver instead of staying blank. Debug builds log the reason for each missing image under the SlingshotNews tag, such as google-consent-wall, blocked (HTTP 403), rate-limited (HTTP 429), timeout, offline, no-image-tag or decode-failed. Release builds do not write those lines.",
+      "Tests cover the cookie rule, consent page detection, the retry, the failure reasons, and the parallel lookup. I have not checked every feed on a real phone."
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 2.0.31",
+            "meta": "Slingshot · v2.0.31 · released 2026-12-27",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.31",
+            "source": "GitHub Releases",
+            "text": "News cards on the launcher had no pictures.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 2.0.31",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.31",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
+    "slug": "2026-12-27--slingshot-launcher--2.0.30",
+    "date": "2026-12-27",
+    "title": "Slingshot 2.0.30: what's new",
+    "dek": "Three things that were quietly broken are fixed in this one: the message centre, home screen folders, and News.",
+    "kind": "updates",
+    "intro": "Slingshot 2.0.30 is out.",
+    "article": [
+      "Three things that were quietly broken are fixed in this one: the message centre, home screen folders, and News.",
+      "The notification listener in the message centre could stop silently, and nothing asked Android to reconnect it. After a restart, no messages loaded until it connected. There is now a 15-minute watchdog with no wake lock that rebinds the listener when it drops, then re-reads active notifications and the archive. It runs on app start, switch on, reboot, app update, and when the page opens. The recent list moved from 48 hours to 7 days.",
+      "Home screen folder icons were growing without limit. They are now capped to app icon size, and an open folder keeps one fixed grid with pages.",
+      "News feeds now refresh in the background on the chosen interval with a saved on-phone cache, so the page shows stories at once. A refresh also starts on app start, News switch on, feed or interval change, page open, and after reboot. Only feed addresses leave the phone.",
+      "Notification capture still needs a real phone check before I trust it."
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 2.0.30",
+            "meta": "Slingshot · v2.0.30 · released 2026-12-27",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.30",
+            "source": "GitHub Releases",
+            "text": "Three things that were quietly broken are fixed in this one: the message centre, home screen folders, and News.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 2.0.30",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.30",
         "source": "GitHub Releases"
       }
     ],
@@ -149,12 +1000,12 @@ export const bundledPosts: Post[] = [
     ],
     "sections": [
       {
-        "heading": "What\u2019s new",
+        "heading": "What’s new",
         "intro": "What changed in this version.",
         "items": [
           {
             "title": "Slingshot 2.0.29",
-            "meta": "Slingshot \u00b7 v2.0.29 \u00b7 released 2026-12-27",
+            "meta": "Slingshot · v2.0.29 · released 2026-12-27",
             "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.29",
             "source": "GitHub Releases",
             "text": "All nine problems from the last round of phone testing are fixed, in one release.",
@@ -190,12 +1041,12 @@ export const bundledPosts: Post[] = [
     ],
     "sections": [
       {
-        "heading": "What\u2019s new",
+        "heading": "What’s new",
         "intro": "What changed in this version.",
         "items": [
           {
             "title": "Second Brain 0.4.0",
-            "meta": "Second Brain \u00b7 v0.4.0 \u00b7 released 2026-12-27",
+            "meta": "Second Brain · v0.4.0 · released 2026-12-27",
             "url": "https://github.com/dirtymangotini-byte/second-brain-android/releases/tag/v0.4.0",
             "source": "CHANGELOG.md",
             "text": "The big change is search by meaning. Second Brain now carries embeddings on the phone, so a search for gardening finds the note about your tomatoes even when that word is nowhere in it. Keyword search works as before, the search screen shows which mode you are in, and the index builds in the background and says when it is only part done.",
@@ -232,12 +1083,12 @@ export const bundledPosts: Post[] = [
     ],
     "sections": [
       {
-        "heading": "What\u2019s new",
+        "heading": "What’s new",
         "intro": "What changed in this version.",
         "items": [
           {
             "title": "Willow Period Tracker 1.8.0",
-            "meta": "Willow Period Tracker \u00b7 v1.8.0 \u00b7 released 2026-12-24",
+            "meta": "Willow Period Tracker · v1.8.0 · released 2026-12-24",
             "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v1.8.0",
             "source": "GitHub Releases",
             "text": "This one is mostly about the everyday things that are easy to forget.",

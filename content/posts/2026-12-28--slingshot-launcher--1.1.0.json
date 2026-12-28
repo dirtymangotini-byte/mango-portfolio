@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-28--slingshot-launcher--1.1.0",
+  "date": "2026-12-28",
+  "title": "Slingshot 1.1.0: what's new",
+  "dek": "Slingshot 1.1.0 is out.",
+  "kind": "updates",
+  "intro": "Slingshot 1.1.0 is out.",
+  "article": [
+    "Slingshot 1.1.0 is out.",
+    "Home screen transition effects: Simple, Zoom, Stack, Cube and Card stack. Set them in Slingshot settings → Page effects. Pages scale, lift or turn as you swipe.",
+    "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.1.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 1.1.0",
+          "meta": "Slingshot · v1.1.0 · released 2026-12-28",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.1.0",
+          "source": "CHANGELOG.md",
+          "text": "Slingshot 1.1.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 1.1.0",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.1.0",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2026-12-28T00:00:00.000Z",
+    "to": "2026-12-28T00:00:00.000Z"
+  }
+}
