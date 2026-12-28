@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-28--slingshot-launcher--2.0.33",
+  "date": "2026-12-28",
+  "title": "Slingshot 2.0.33: what's new",
+  "dek": "13 features went in as one batch, so this post is about shipping a big batch without breaking the launcher.",
+  "kind": "updates",
+  "intro": "Slingshot 2.0.33 is out.",
+  "article": [
+    "13 features went in as one batch, so this post is about shipping a big batch without breaking the launcher.",
+    "Private Space already worked in the Lawnchair 16 base: the drawer section, lock and unlock state, and ACCESS_HIDDEN_PROFILES. This release adds a clear state line in Slingshot extras and hides locked Private Space apps from local search. No launcher PIN lock was added.",
+    "Combo and Live cards can now pick a rule from the existing local rule builder as a When condition. A card with no condition works as before, and a deleted or disabled rule still shows the card. Icon long-press now shows a Notifications block at the top of the sheet with active notification titles and short text. It uses the existing notification access, keeps the text only in memory, and has a switch in Slingshot extras.",
+    "Backup restore gains a Restore in place checkbox. Widgets that stayed in the same cell, span and provider keep their current widget host id; everything else uses the existing staged restore. Widget host and tap paths are unchanged, and a regression test checks that restore mapping never reuses an id.",
+    "Search got three things: app shortcuts now use ShortcutManager, home screen folder names appear as search results that open the folder, and an optional on-phone search history row is off by default. Optional search shortcut chips under the search bar show battery, the next calendar event and unread messages from Slingshot's own data. Also off by default.",
+    "Archived apps now show a cloud mark in the drawer and usage rows, paused apps are greyed, and tapping an archived app keeps the normal system restore flow. A Custom sort option stores a manual drawer order in a small table in launcher.db: long-press enters edit mode, then long-press and drag moves an app.",
+    "Theme packs use a .slingshottheme ZIP in the same manifest family as the backup: Export theme, Import theme with a preview, and Share exported theme. It holds look settings only, never apps. There is an optional local Now page showing predicted apps, Combo card data, saved stories and unread messages from data already on the phone. The centre page can now be Home, Now, Messages, News, the app drawer or search, and the app drawer and search choices open on launcher start. Image stickers are copied into private app storage, drawn over home pages without taking touches, and included in .slingshotbackup; Share home screen picture opens Android's share sheet.",
+    "A layout model and defaults now exist for cover, inner and landscape screens, with a switch in Slingshot extras. Real foldable window switching still needs a foldable device to verify.",
+    "Most of it is off by default, and all of it is on-device: no account, no cloud, no wake lock, no ads, no tracking. Launcher database schema is still 39 and the backup format is still 1. No new runtime permission was added.",
+    "The first CI run failed only because the test device went offline; the rerun passed. Tests added cover restore-in-place mapping, adaptive layout defaults, card condition lookup, private space state helpers, drawer ordering, now page helpers and widget host regression checks. I have not checked every feature on a phone yet."
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 2.0.33",
+          "meta": "Slingshot · v2.0.33 · released 2026-12-28",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.33",
+          "source": "GitHub Releases",
+          "text": "13 features went in as one batch, so this post is about shipping a big batch without breaking the launcher.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 2.0.33",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.33",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "hand-written",
+  "window": {
+    "from": "2026-12-28T00:00:00.000Z",
+    "to": "2026-12-28T00:00:00.000Z"
+  }
+}
