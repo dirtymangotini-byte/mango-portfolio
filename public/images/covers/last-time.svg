@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#e6f0e4"/>
+  <g fill="#2f5a48">
+    <rect x="330" y="150" width="140" height="180" rx="24"/>
+    <circle cx="400" cy="200" r="28" fill="#e6f0e4"/>
+    <rect x="372" y="260" width="56" height="12" rx="6" fill="#e6f0e4"/>
+    <rect x="372" y="282" width="56" height="12" rx="6" fill="#e6f0e4"/>
+  </g>
+  <text x="400" y="470" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#2f5a48">LastTime</text>
+</svg>

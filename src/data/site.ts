@@ -229,6 +229,26 @@ export const projects: Project[] = [
     size: 'small',
     screenshots: [],
   },
+  {
+    slug: 'last-time',
+    title: 'LastTime',
+    category: 'Android app',
+    year: '2026',
+    cover: '/images/covers/last-time.svg',
+    tint: '#e6f0e4',
+    summary: 'A small open-source Android app that tracks how long ago you last did a thing, with Due today and Fine lists, one-tap reset with Undo, per-item history and JSON export and import.',
+    stack: ['Kotlin', 'Jetpack Compose', 'Android'],
+    live: 'https://github.com/dirtymangotini-byte/last-time-android/releases',
+    repo: 'https://github.com/dirtymangotini-byte/last-time-android',
+    body: [
+      'LastTime tracks how long ago you last did a thing: changing the water filter, descaling the kettle, backing up the phone, calling your nan. You give each item a name and a repeat interval.',
+      'The app splits the list into Due today and Fine, colours items amber and red as the day gets close, and resets an item with one tap, with Undo. Each item keeps its own history. Items and history export and import as JSON.',
+      'It is GPL-3.0 and local only: no account, no ads, no analytics, no cloud.',
+      'It is an Android app, so there is no browser demo. Screenshots need a phone; none are included here yet.',
+    ],
+    size: 'small',
+    screenshots: [],
+  },
 ]
 
 export const bySlug = (slug: string) => projects.find((p) => p.slug === slug)
@@ -264,7 +284,7 @@ export const services = [
     body: 'Python pipelines that collect, parse, join and load public data. Idempotent upserts, checksums, audit tables and a tidy schema. See NHS public data and the NHS Provider Atlas.',
   },
   {
-    title: 'Data analysis and dashboards',
+    title: 'Data analysis and dashboard',
     body: 'Analysis written from the data, then dashboards that show it clearly. React and TypeScript, with Leaflet maps, Recharts charts and static builds that run with no server.',
   },
   {
@@ -287,6 +307,7 @@ export const about = {
   ],
   facts: [
     ['Based in', 'United Kingdom'],
+    ['Focus', 'Python, React, TypeScript, Kotlin, SQL'],
     ['Focus', 'Python, React, TypeScript, Kotlin, SQL'],
     ['Hosts', 'GitHub Pages'],
     ['Currently', 'Building NHS public data tools, Android apps and browser games'],

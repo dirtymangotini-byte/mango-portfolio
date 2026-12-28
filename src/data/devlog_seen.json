@@ -80,5 +80,8 @@
   "org-gtd": [
     "1.0.1"
   ],
-  "regexp-download-organizer-firefox": []
+  "regexp-download-organizer-firefox": [],
+  "last-time-android": [
+    "1.0.0"
+  ]
 }

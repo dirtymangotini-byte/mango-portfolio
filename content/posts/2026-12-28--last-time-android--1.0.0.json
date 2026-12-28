@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-28--last-time-android--1.0.0",
+  "date": "2026-12-28",
+  "title": "LastTime 1.0.0: what's new",
+  "dek": "Calendars and notes do not fit a 'when did I last do this' question, so I built a small app that answers it in one glance and one tap. LastTime 1.0.0 is the first release.",
+  "kind": "updates",
+  "intro": "LastTime 1.0.0 is out.",
+  "article": [
+    "Calendars and notes do not fit a 'when did I last do this' question, so I built a small app that answers it in one glance and one tap. LastTime 1.0.0 is the first release.",
+    "The idea came from app-idea research for Mango's portfolio. People on r/androidapps keep asking for a simple 'when did I last do this' tracker, because calendars and notes do not fit it. The point is one glance and one tap.",
+    "LastTime tracks how long ago you last did a thing: changing the water filter, descaling the kettle, backing up the phone, calling your nan. You give each item a name and a repeat interval. The app splits the list into Due today and Fine, colours them amber and red as the day gets close, and resets an item with one tap, with Undo. Each item keeps its own history. Items and history export and import as JSON. It is GPL-3.0, local only: no account, no ads, no analytics, no cloud.",
+    "The build was small but the CI was not. The emulator journey failed twice on the first attempts, and the chat fixed both failures before the release. CI is green on the final commit: unit tests, the full emulator journey and the release job.",
+    "Both v1.0.0 and android-latest carry lasttime-1.0.0.apk, signed with the project sideload key. It was tested on an Android 16 emulator only, not on my Android 17 phone.",
+    "There is no roadmap yet. This is the first version and it does one thing."
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "LastTime 1.0.0",
+          "meta": "LastTime · v1.0.0 · released 2026-12-28",
+          "url": "https://github.com/dirtymangotini-byte/last-time-android/releases/tag/v1.0.0",
+          "source": "GitHub Releases",
+          "text": "Calendars and notes do not fit a 'when did I last do this' question, so I built a small app that answers it in one glance and one tap. LastTime 1.0.0 is the first release.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "LastTime 1.0.0",
+      "url": "https://github.com/dirtymangotini-byte/last-time-android/releases/tag/v1.0.0",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "hand-written",
+  "window": {
+    "from": "2026-12-28T00:00:00.000Z",
+    "to": "2026-12-28T00:00:00.000Z"
+  }
+}
