@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-29--slingshot-launcher--2.0.38",
+  "date": "2026-12-29",
+  "title": "Slingshot 2.0.38: what's new",
+  "dek": "Slingshot 2.0.38 is out.",
+  "kind": "updates",
+  "intro": "Slingshot 2.0.38 is out.",
+  "article": [
+    "Slingshot 2.0.38 is out.",
+    "All stories are back: the news feeds show every story again, with or without an image. Text-only stories use clean text cards. The same headline from more than one feed is grouped so it shows once.",
+    "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.38"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 2.0.38",
+          "meta": "Slingshot · v2.0.38 · released 2026-12-29",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.38",
+          "source": "GitHub Releases",
+          "text": "Slingshot 2.0.38 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 2.0.38",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.38",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2026-12-29T00:00:00.000Z",
+    "to": "2026-12-29T00:00:00.000Z"
+  }
+}

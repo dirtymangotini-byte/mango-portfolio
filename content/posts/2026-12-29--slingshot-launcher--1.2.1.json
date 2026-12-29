@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-29--slingshot-launcher--1.2.1",
+  "date": "2026-12-29",
+  "title": "Slingshot 1.2.1: what's new",
+  "dek": "Slingshot 1.2.1 is out.",
+  "kind": "updates",
+  "intro": "Slingshot 1.2.1 is out.",
+  "article": [
+    "Slingshot 1.2.1 is out.",
+    "One Slingshot settings list: the settings screen opens on the Slingshot list (Home screen, App drawer, Folders, Dock, Icon style, Gestures and inputs, Page effects, Backup and restore, What's new, Check for updates, About). The separate \"Slingshot settings\" row and the old Lawnchair categories (General, Home screen, At a Glance, Dock, App drawer, Search bar) are gone.",
+    "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.1"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 1.2.1",
+          "meta": "Slingshot · v1.2.1 · released 2026-12-29",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.1",
+          "source": "CHANGELOG.md",
+          "text": "Slingshot 1.2.1 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 1.2.1",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.1",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2026-12-29T00:00:00.000Z",
+    "to": "2026-12-29T00:00:00.000Z"
+  }
+}

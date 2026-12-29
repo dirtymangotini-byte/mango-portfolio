@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-29--slingshot-launcher--2.0.37",
+  "date": "2026-12-29",
+  "title": "Slingshot 2.0.37: what's new",
+  "dek": "Slingshot 2.0.37 is out.",
+  "kind": "updates",
+  "intro": "Slingshot 2.0.37 is out.",
+  "article": [
+    "Slingshot 2.0.37 is out.",
+    "Stories without images: the news feeds now hide stories that have no image. The cache still keeps them, and Saved still shows every saved story. If a feed has no stories with images, the panel says so.",
+    "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.37"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 2.0.37",
+          "meta": "Slingshot · v2.0.37 · released 2026-12-29",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.37",
+          "source": "GitHub Releases",
+          "text": "Slingshot 2.0.37 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 2.0.37",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.37",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2026-12-29T00:00:00.000Z",
+    "to": "2026-12-29T00:00:00.000Z"
+  }
+}

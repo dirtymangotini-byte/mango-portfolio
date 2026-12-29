@@ -3,6 +3,672 @@ import type { Post } from './blog'
 
 export const bundledPosts: Post[] = [
   {
+    "slug": "2026-12-29--stargate-mod--0.14.0",
+    "date": "2026-12-29",
+    "title": "Chevron 0.14.0: what's new",
+    "dek": "Chevron 0.14.0 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.14.0 is out.",
+    "article": [
+      "Chevron 0.14.0 is out.",
+      "Automated FE self-test: tools/run_fe_selftest.sh (with ./gradlew runServer -PchevronSelfTest) runs a headless server and checks 7 items: generator push (40 FE/t to a neighbour), online reactor push (400 FE/t), ZPM charge cost (200 FE per 0.1%, including the 199 FE edge case), a single consumer pull respecting the source's per-call transfer limit, the rings buffer charging over ticks at the source",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.14.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.14.0",
+            "meta": "Chevron · v0.14.0 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.14.0",
+            "source": "GitHub Releases",
+            "text": "Chevron 0.14.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.14.0",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.14.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-29--stargate-mod--0.13.0",
+    "date": "2026-12-29",
+    "title": "Chevron 0.13.0: what's new",
+    "dek": "Chevron 0.13.0 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.13.0 is out.",
+    "article": [
+      "Chevron 0.13.0 is out.",
+      "NeoForge Energy (FE) output: the Naquadah Generator makes 40 FE per tick (buffer 100,000 FE, pushes up to 80 FE/t, accepts up to 1,000 FE/t) and the online Naquadah Reactor makes 400 FE per tick (buffer 1,000,000 FE, pushes up to 400 FE/t, accepts up to 4,000 FE/t). Both expose the standard FE capability on all sides, so any FE cable, battery or machine from another mod works with them. No tech",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.13.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.13.0",
+            "meta": "Chevron · v0.13.0 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.13.0",
+            "source": "GitHub Releases",
+            "text": "Chevron 0.13.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.13.0",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.13.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-29--slingshot-launcher--2.0.38",
+    "date": "2026-12-29",
+    "title": "Slingshot 2.0.38: what's new",
+    "dek": "Slingshot 2.0.38 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 2.0.38 is out.",
+    "article": [
+      "Slingshot 2.0.38 is out.",
+      "All stories are back: the news feeds show every story again, with or without an image. Text-only stories use clean text cards. The same headline from more than one feed is grouped so it shows once.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.38"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 2.0.38",
+            "meta": "Slingshot · v2.0.38 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.38",
+            "source": "GitHub Releases",
+            "text": "Slingshot 2.0.38 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 2.0.38",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.38",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-29--slingshot-launcher--2.0.37",
+    "date": "2026-12-29",
+    "title": "Slingshot 2.0.37: what's new",
+    "dek": "Slingshot 2.0.37 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 2.0.37 is out.",
+    "article": [
+      "Slingshot 2.0.37 is out.",
+      "Stories without images: the news feeds now hide stories that have no image. The cache still keeps them, and Saved still shows every saved story. If a feed has no stories with images, the panel says so.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.37"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 2.0.37",
+            "meta": "Slingshot · v2.0.37 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.37",
+            "source": "GitHub Releases",
+            "text": "Slingshot 2.0.37 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 2.0.37",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.37",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-29--slingshot-launcher--2.0.36",
+    "date": "2026-12-29",
+    "title": "Slingshot 2.0.36: what's new",
+    "dek": "Slingshot 2.0.36 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 2.0.36 is out.",
+    "article": [
+      "Slingshot 2.0.36 is out.",
+      "News Saved view exit: Saved is now its own screen with a fixed Back to news button at the top, a system Back action, and a Browse news button in the empty state. It no longer shares the loading or chip-row layout of the news feed, so the Saved view can always be closed, even when it is empty or the feed is still loading.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.36"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 2.0.36",
+            "meta": "Slingshot · v2.0.36 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.36",
+            "source": "GitHub Releases",
+            "text": "Slingshot 2.0.36 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 2.0.36",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.36",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-29--slingshot-launcher--2.0.35",
+    "date": "2026-12-29",
+    "title": "Slingshot 2.0.35: what's new",
+    "dek": "Slingshot 2.0.35 is mostly about making settings do what their names say: the home search bar can now sit top, bottom or off like Nova, app categories actually group the drawer, folders and tabs merge into one setting, and the News Saved view gets a way out. Plus one annoying centre-page bug.",
+    "kind": "updates",
+    "intro": "Slingshot 2.0.35 is out.",
+    "article": [
+      "Slingshot 2.0.35 is mostly about making settings do what their names say: the home search bar can now sit top, bottom or off like Nova, app categories actually group the drawer, folders and tabs merge into one setting, and the News Saved view gets a way out. Plus one annoying centre-page bug.",
+      "The home search bar setting was half-implemented before. It moved a bar but the two bars could disagree, so the setting did not feel like Nova. It now follows Nova exactly. Off hides both bars. Top shows the workspace bar and hides the dock bar. Above the dock shows the dock search bar at the bottom of the home screen and hides the top bar. The default stays the bottom dock bar, as in 2.0.22. Changing the position reloads the home screen at once.",
+      "App categories used to be a filter that did not change the drawer. With categories on, the drawer now defaults to category pages with an All apps tab bar, so the setting changes the drawer instead of leaving a flat A to Z list. Custom app groups no longer replace category grouping: categories still filter the main list, and group tabs sit next to the category tabs.",
+      "Folders and tabs used to be two separate rows in the settings. They are now one App groups setting. Each group has a name and assigned apps, can show as a Folder or a Tab, and has a Show apps in main list choice. Apps in a group with that choice off leave the main list but stay in the folder or tab. Old saved tabs keep working as tabs that show apps in the main list.",
+      "The News Saved view was a trap. Once you tapped the Saved chip you were stuck there. The chip now toggles back to the news feed, and a Back to news button shows beside the Saved heading, so the view is never a dead end.",
+      "The annoying one was the centre page. If you chose App drawer or Search as the centre page and then switched back to Home, the launcher stayed in the drawer state and you were stuck looking at the drawer. It now leaves the drawer state and shows the home pages."
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 2.0.35",
+            "meta": "Slingshot · v2.0.35 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.35",
+            "source": "GitHub Releases",
+            "text": "Slingshot 2.0.35 is mostly about making settings do what their names say: the home search bar can now sit top, bottom or off like Nova, app categories actually group the drawer, folders and tabs merge into one setting, and the News Saved view gets a way out. Plus one annoying centre-page bug.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 2.0.35",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.35",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
+    "slug": "2026-12-29--slingshot-launcher--1.9.0",
+    "date": "2026-12-29",
+    "title": "Slingshot 1.9.0: what's new",
+    "dek": "Slingshot 1.9.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.9.0 is out.",
+    "article": [
+      "Slingshot 1.9.0 is out.",
+      "App categories: every app gets one of 12 built-in categories (Communication, Media, Games, Tools, Shopping, News, Travel, Health, Finance, Food, Work, Other) or a category you add. The suggestion uses the Android app category and a built-in list of common packages; a category you pick by hand always wins and is kept when the app updates. Settings: Slingshot settings → App drawer → App categories",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.9.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.9.0",
+            "meta": "Slingshot · v1.9.0 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.9.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.9.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.9.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.9.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-29--slingshot-launcher--1.8.0",
+    "date": "2026-12-29",
+    "title": "Slingshot 1.8.0: what's new",
+    "dek": "Slingshot 1.8.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.8.0 is out.",
+    "article": [
+      "Slingshot 1.8.0 is out.",
+      "News panel (off by default): a page to the right of the home screen. Swipe the last home page left to open it, swipe in from the left screen edge as a second way in, or set the new \"Open news panel\" action on a gesture (or make it a shortcut icon from Gestures and inputs). It shows Google News RSS, UK edition (hl=en-GB&gl=GB&ceid=GB:en), for top stories, eight topics (World, UK, Business,",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.8.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.8.0",
+            "meta": "Slingshot · v1.8.0 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.8.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.8.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.8.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.8.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-29--slingshot-launcher--1.7.0",
+    "date": "2026-12-29",
+    "title": "Slingshot 1.7.0: what's new",
+    "dek": "Slingshot 1.7.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.7.0 is out.",
+    "article": [
+      "Slingshot 1.7.0 is out.",
+      "Nova import log: every import writes a log that shows the file opened (name, size, first bytes), the archive read with each entry name, size and compression, the SQLite version, schema version, every table and column with row counts, each setting key with its raw value marked decoded, unmapped or skipped, and any exception with its message and stack. The log never contains app names, icons,",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.7.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.7.0",
+            "meta": "Slingshot · v1.7.0 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.7.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.7.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.7.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.7.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-29--slingshot-launcher--1.6.0",
+    "date": "2026-12-29",
+    "title": "Slingshot 1.6.0: what's new",
+    "dek": "Slingshot 1.6.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.6.0 is out.",
+    "article": [
+      "Slingshot 1.6.0 is out.",
+      "Most used row: sits at the top of the app drawer above the apps. It ranks apps by how often they are opened from the launcher on this phone, shows the top N apps in order, and uses the same icons and tap/long-press actions as the drawer. Hidden apps never appear.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.6.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.6.0",
+            "meta": "Slingshot · v1.6.0 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.6.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.6.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.6.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.6.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-29--slingshot-launcher--1.5.0",
+    "date": "2026-12-29",
+    "title": "Slingshot 1.5.0: what's new",
+    "dek": "Slingshot 1.5.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.5.0 is out.",
+    "article": [
+      "Slingshot 1.5.0 is out.",
+      "Immersive folder (full screen): Folders settings → Folder style, Window or Immersive. Immersive opens the folder full screen with no rounded card and no folder name. The open and close animation still starts from the folder icon and reveals to the full screen. Nova folder_window_config style IMMERSIVE now sets it on import.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.5.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.5.0",
+            "meta": "Slingshot · v1.5.0 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.5.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.5.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.5.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.5.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-29--slingshot-launcher--1.4.0",
+    "date": "2026-12-29",
+    "title": "Slingshot 1.4.0: what's new",
+    "dek": "Slingshot 1.4.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.4.0 is out.",
+    "article": [
+      "Slingshot 1.4.0 is out.",
+      "Per-folder colour: each folder can have its own background colour. It applies to the folder icon and the opened folder. New \"Folder colour\" row in the folder Edit sheet. The choice is saved in a new folderColor folder database field. The database moves to schema version 33 with a working migration that keeps old folders.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.4.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.4.0",
+            "meta": "Slingshot · v1.4.0 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.4.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.4.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.4.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.4.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-29--slingshot-launcher--1.3.0",
+    "date": "2026-12-29",
+    "title": "Slingshot 1.3.0: what's new",
+    "dek": "Slingshot 1.3.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.3.0 is out.",
+    "article": [
+      "Slingshot 1.3.0 is out.",
+      "Pinch gestures on the home screen: two-finger pinch in and pinch out each run a chosen action. New \"Pinch in with two fingers\" and \"Pinch out with two fingers\" rows in Gestures and inputs. Pinch in shows the page overview by default; pinch out does nothing by default. New action \"Show page overview\".",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.3.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.3.0",
+            "meta": "Slingshot · v1.3.0 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.3.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.3.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.3.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.3.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-29--slingshot-launcher--1.2.1",
+    "date": "2026-12-29",
+    "title": "Slingshot 1.2.1: what's new",
+    "dek": "Slingshot 1.2.1 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.2.1 is out.",
+    "article": [
+      "Slingshot 1.2.1 is out.",
+      "One Slingshot settings list: the settings screen opens on the Slingshot list (Home screen, App drawer, Folders, Dock, Icon style, Gestures and inputs, Page effects, Backup and restore, What's new, Check for updates, About). The separate \"Slingshot settings\" row and the old Lawnchair categories (General, Home screen, At a Glance, Dock, App drawer, Search bar) are gone.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.1"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.2.1",
+            "meta": "Slingshot · v1.2.1 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.1",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.2.1 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.2.1",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.1",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-29--slingshot-launcher--1.2.0",
+    "date": "2026-12-29",
+    "title": "Slingshot 1.2.0: what's new",
+    "dek": "Slingshot 1.2.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.2.0 is out.",
+    "article": [
+      "Slingshot 1.2.0 is out.",
+      "Nova-style settings list: Home screen, App drawer, Folders, Dock, Icon style, Gestures and inputs, Page effects, About, plus a Backup and restore group with Backup and Import from Nova.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.2.0",
+            "meta": "Slingshot · v1.2.0 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.2.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.2.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-29--slingshot-launcher--1.1.0",
+    "date": "2026-12-29",
+    "title": "Slingshot 1.1.0: what's new",
+    "dek": "Slingshot 1.1.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.1.0 is out.",
+    "article": [
+      "Slingshot 1.1.0 is out.",
+      "Home screen transition effects: Simple, Zoom, Stack, Cube and Card stack. Set them in Slingshot settings → Page effects. Pages scale, lift or turn as you swipe.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.1.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.1.0",
+            "meta": "Slingshot · v1.1.0 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.1.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.1.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.1.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.1.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2026-12-29--slingshot-launcher--1.0.0",
+    "date": "2026-12-29",
+    "title": "Slingshot 1.0.0: what's new",
+    "dek": "Slingshot 1.0.0 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 1.0.0 is out.",
+    "article": [
+      "Slingshot 1.0.0 is out.",
+      "New app name: Slingshot. The app label, settings screen title (\"Slingshot settings\"), What's new, updater text and docs use the new name.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.0.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 1.0.0",
+            "meta": "Slingshot · v1.0.0 · released 2026-12-29",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.0.0",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 1.0.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 1.0.0",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.0.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
     "slug": "2026-12-28--willow-period-tracker--2.0.0",
     "date": "2026-12-28",
     "title": "Willow 2.0.0: what's new",

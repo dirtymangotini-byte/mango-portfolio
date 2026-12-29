@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-29--slingshot-launcher--1.2.0",
+  "date": "2026-12-29",
+  "title": "Slingshot 1.2.0: what's new",
+  "dek": "Slingshot 1.2.0 is out.",
+  "kind": "updates",
+  "intro": "Slingshot 1.2.0 is out.",
+  "article": [
+    "Slingshot 1.2.0 is out.",
+    "Nova-style settings list: Home screen, App drawer, Folders, Dock, Icon style, Gestures and inputs, Page effects, About, plus a Backup and restore group with Backup and Import from Nova.",
+    "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 1.2.0",
+          "meta": "Slingshot · v1.2.0 · released 2026-12-29",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.0",
+          "source": "CHANGELOG.md",
+          "text": "Slingshot 1.2.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 1.2.0",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.2.0",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2026-12-29T00:00:00.000Z",
+    "to": "2026-12-29T00:00:00.000Z"
+  }
+}

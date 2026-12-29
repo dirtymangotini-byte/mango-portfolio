@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-29--slingshot-launcher--2.0.36",
+  "date": "2026-12-29",
+  "title": "Slingshot 2.0.36: what's new",
+  "dek": "Slingshot 2.0.36 is out.",
+  "kind": "updates",
+  "intro": "Slingshot 2.0.36 is out.",
+  "article": [
+    "Slingshot 2.0.36 is out.",
+    "News Saved view exit: Saved is now its own screen with a fixed Back to news button at the top, a system Back action, and a Browse news button in the empty state. It no longer shares the loading or chip-row layout of the news feed, so the Saved view can always be closed, even when it is empty or the feed is still loading.",
+    "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.36"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 2.0.36",
+          "meta": "Slingshot · v2.0.36 · released 2026-12-29",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.36",
+          "source": "GitHub Releases",
+          "text": "Slingshot 2.0.36 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 2.0.36",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.36",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2026-12-29T00:00:00.000Z",
+    "to": "2026-12-29T00:00:00.000Z"
+  }
+}

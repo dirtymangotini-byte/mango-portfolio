@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-29--slingshot-launcher--1.6.0",
+  "date": "2026-12-29",
+  "title": "Slingshot 1.6.0: what's new",
+  "dek": "Slingshot 1.6.0 is out.",
+  "kind": "updates",
+  "intro": "Slingshot 1.6.0 is out.",
+  "article": [
+    "Slingshot 1.6.0 is out.",
+    "Most used row: sits at the top of the app drawer above the apps. It ranks apps by how often they are opened from the launcher on this phone, shows the top N apps in order, and uses the same icons and tap/long-press actions as the drawer. Hidden apps never appear.",
+    "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.6.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 1.6.0",
+          "meta": "Slingshot · v1.6.0 · released 2026-12-29",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.6.0",
+          "source": "CHANGELOG.md",
+          "text": "Slingshot 1.6.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 1.6.0",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.6.0",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2026-12-29T00:00:00.000Z",
+    "to": "2026-12-29T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-29--slingshot-launcher--1.8.0",
+  "date": "2026-12-29",
+  "title": "Slingshot 1.8.0: what's new",
+  "dek": "Slingshot 1.8.0 is out.",
+  "kind": "updates",
+  "intro": "Slingshot 1.8.0 is out.",
+  "article": [
+    "Slingshot 1.8.0 is out.",
+    "News panel (off by default): a page to the right of the home screen. Swipe the last home page left to open it, swipe in from the left screen edge as a second way in, or set the new \"Open news panel\" action on a gesture (or make it a shortcut icon from Gestures and inputs). It shows Google News RSS, UK edition (hl=en-GB&gl=GB&ceid=GB:en), for top stories, eight topics (World, UK, Business,",
+    "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.8.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 1.8.0",
+          "meta": "Slingshot · v1.8.0 · released 2026-12-29",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.8.0",
+          "source": "CHANGELOG.md",
+          "text": "Slingshot 1.8.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 1.8.0",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v1.8.0",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2026-12-29T00:00:00.000Z",
+    "to": "2026-12-29T00:00:00.000Z"
+  }
+}
