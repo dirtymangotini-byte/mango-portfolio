@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-29--slingshot-launcher--2.0.35",
+  "date": "2026-12-29",
+  "title": "Slingshot 2.0.35: what's new",
+  "dek": "Slingshot 2.0.35 is mostly about making settings do what their names say: the home search bar can now sit top, bottom or off like Nova, app categories actually group the drawer, folders and tabs merge into one setting, and the News Saved view gets a way out. Plus one annoying centre-page bug.",
+  "kind": "updates",
+  "intro": "Slingshot 2.0.35 is out.",
+  "article": [
+    "Slingshot 2.0.35 is mostly about making settings do what their names say: the home search bar can now sit top, bottom or off like Nova, app categories actually group the drawer, folders and tabs merge into one setting, and the News Saved view gets a way out. Plus one annoying centre-page bug.",
+    "The home search bar setting was half-implemented before. It moved a bar but the two bars could disagree, so the setting did not feel like Nova. It now follows Nova exactly. Off hides both bars. Top shows the workspace bar and hides the dock bar. Above the dock shows the dock search bar at the bottom of the home screen and hides the top bar. The default stays the bottom dock bar, as in 2.0.22. Changing the position reloads the home screen at once.",
+    "App categories used to be a filter that did not change the drawer. With categories on, the drawer now defaults to category pages with an All apps tab bar, so the setting changes the drawer instead of leaving a flat A to Z list. Custom app groups no longer replace category grouping: categories still filter the main list, and group tabs sit next to the category tabs.",
+    "Folders and tabs used to be two separate rows in the settings. They are now one App groups setting. Each group has a name and assigned apps, can show as a Folder or a Tab, and has a Show apps in main list choice. Apps in a group with that choice off leave the main list but stay in the folder or tab. Old saved tabs keep working as tabs that show apps in the main list.",
+    "The News Saved view was a trap. Once you tapped the Saved chip you were stuck there. The chip now toggles back to the news feed, and a Back to news button shows beside the Saved heading, so the view is never a dead end.",
+    "The annoying one was the centre page. If you chose App drawer or Search as the centre page and then switched back to Home, the launcher stayed in the drawer state and you were stuck looking at the drawer. It now leaves the drawer state and shows the home pages."
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 2.0.35",
+          "meta": "Slingshot · v2.0.35 · released 2026-12-29",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.35",
+          "source": "GitHub Releases",
+          "text": "Slingshot 2.0.35 is mostly about making settings do what their names say: the home search bar can now sit top, bottom or off like Nova, app categories actually group the drawer, folders and tabs merge into one setting, and the News Saved view gets a way out. Plus one annoying centre-page bug.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 2.0.35",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.35",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "hand-written",
+  "window": {
+    "from": "2026-12-29T00:00:00.000Z",
+    "to": "2026-12-29T00:00:00.000Z"
+  }
+}
