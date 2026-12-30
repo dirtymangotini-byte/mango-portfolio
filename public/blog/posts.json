@@ -1,5 +1,47 @@
 [
   {
+    "slug": "2026-12-30--sprout--0.1.25",
+    "date": "2026-12-30",
+    "title": "Sprout 0.1.25: what's new",
+    "dek": "Sprout 0.1.25 cuts the APK from 72 MB to 14 MB, makes quick logs one tap, gives each section its own look, frees the top with a child chip, and hides helper text until it is needed.",
+    "kind": "updates",
+    "intro": "Sprout 0.1.25 is out.",
+    "article": [
+      "Sprout 0.1.25 is out. Sprout is a private, offline baby record and red book for Android. It keeps eight languages, right-to-left layouts and 200% text support.",
+      "The release APK falls from 72.1 MB to 14.2 MB, about 80% smaller. R8 code shrinking and resource shrinking are on. Release builds now ship arm64-v8a and armeabi-v7a only, and bundled BouncyCastle resources are gone. The remaining weight is mostly SQLCipher, needed for the encrypted offline database. Both arm architectures stay supported.",
+      "The Today quick log tiles for breast feed, bottle feed, wet nappy, dirty nappy and sleep now save in one tap and show an Undo message. Bottle feed and sleep used to open the log form and take two taps, with typing for bottle amounts. Now they save straight away. The duplicate Red book and Growth tiles are gone from Today.",
+      "Every section now has its own coloured header band, icon and border in leaf green, indigo and amber. This covers Today, Growth, Log, record lists, Settings and the Red book cards. A compact 48dp child chip in each header opens the child picker and frees the top of the screen. Helper text, disclaimers and source notes hide behind a leaf-green info button until opened, and shorter labels replace longer text where an icon says the same.",
+      "Accessibility and layout checks, unit tests, Android lint, the API 35 emulator journey and the release smoke test pass. The journey covers right-to-left and 200% text screens. Version 0.1.25 has versionCode 1025. The APK and its SHA-256 are attached to the GitHub release.",
+      "Release notes: https://github.com/dirtymangotini-byte/sprout/releases/tag/v0.1.25"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Sprout 0.1.25",
+            "meta": "Sprout · v0.1.25 · released 2026-12-30",
+            "url": "https://github.com/dirtymangotini-byte/sprout/releases/tag/v0.1.25",
+            "source": "GitHub Releases",
+            "text": "Smaller APK, one-tap quick logs, distinct sections, compact child chip and hidden helper text.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sprout 0.1.25",
+        "url": "https://github.com/dirtymangotini-byte/sprout/releases/tag/v0.1.25",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
     "slug": "2026-12-30--slingshot-launcher--2.0.39",
     "date": "2026-12-30",
     "title": "Slingshot 2.0.39: what's new",

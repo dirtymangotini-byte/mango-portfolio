@@ -4,6 +4,12 @@
 <title>Dirty Mangotini — Dev log</title>
 <link>https://dirtymangotini-byte.github.io/blog</link>
 <item>
+<title>Sprout 0.1.25: what&apos;s new</title>
+<link>https://dirtymangotini-byte.github.io/blog/2026-12-30--sprout--0.1.25</link>
+<pubDate>Wed, 30 Dec 2026 08:00:00 GMT</pubDate>
+<description>Sprout 0.1.25 cuts the APK from 72 MB to 14 MB, makes quick logs one tap, gives each section its own look, frees the top with a child chip, and hides helper text until it is needed.</description>
+</item>
+<item>
 <title>Slingshot 2.0.39: what&apos;s new</title>
 <link>https://dirtymangotini-byte.github.io/blog/2026-12-30--slingshot-launcher--2.0.39</link>
 <pubDate>Wed, 30 Dec 2026 08:00:00 GMT</pubDate>
@@ -176,12 +182,6 @@
 <link>https://dirtymangotini-byte.github.io/blog/2026-12-28--slingshot-launcher--1.3.0</link>
 <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
 <description>Slingshot 1.3.0 is out.</description>
-</item>
-<item>
-<title>Slingshot 1.2.1: what&apos;s new</title>
-<link>https://dirtymangotini-byte.github.io/blog/2026-12-28--slingshot-launcher--1.2.1</link>
-<pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
-<description>Slingshot 1.2.1 is out.</description>
 </item>
 </channel>
 </rss>
