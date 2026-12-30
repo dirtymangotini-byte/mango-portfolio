@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-30--slingshot-launcher--2.0.39",
+    "date": "2026-12-30",
+    "title": "Slingshot 2.0.39: what's new",
+    "dek": "Slingshot 2.0.39 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 2.0.39 is out.",
+    "article": [
+      "Slingshot 2.0.39 is out.",
+      "One tab row: Personal, Work, All apps, the categories and your app group tabs now share one row. Scroll the row sideways when the tabs do not fit. The second category bar is gone.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.39"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 2.0.39",
+            "meta": "Slingshot · v2.0.39 · released 2026-12-30",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.39",
+            "source": "GitHub Releases",
+            "text": "Slingshot 2.0.39 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 2.0.39",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.39",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
     "slug": "2026-12-29--stargate-mod--0.14.0",
     "date": "2026-12-29",
     "title": "Chevron 0.14.0: what's new",
