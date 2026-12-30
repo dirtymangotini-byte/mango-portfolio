@@ -3,6 +3,90 @@ import type { Post } from './blog'
 
 export const bundledPosts: Post[] = [
   {
+    "slug": "2026-12-30--willow-period-tracker--2.0.2",
+    "date": "2026-12-30",
+    "title": "Willow 2.0.2: what's new",
+    "dek": "Willow 2.0.2 fixes a predicted period that could stay on the day before a newly logged period. Predictions now move with the new cycle.",
+    "kind": "updates",
+    "intro": "Willow Period Tracker 2.0.2 is out.",
+    "article": [
+      "Willow 2.0.2 fixes a predicted period that could stay on the day before a newly logged period. Predictions now move with the new cycle.",
+      "Mango found this in issue #73. She logged a period that started on 30 December. The calendar still showed a predicted period on 29 December, and the next forecast stayed on the old dates. A predicted day should never sit on or before the latest recorded period.",
+      "The cause was in the predictor. A cycle that had finished kept its predicted period and period range when the next recorded start came soon after it. Now, when you add, change or remove a period, Willow recalculates from the latest period and its history. The next predicted period and fertile days start after the new period. A finished cycle in a normal gap shows no predicted period. Estimates still appear where a log was missed for an unusually long time.",
+      "I also closed a small race that the new tests found. Saving and deleting a period now run one at a time, and the last period start is written from the latest saved profile. A quick save then delete cannot leave the old start date behind.",
+      "One thing has not changed. Fertile estimates for older recorded cycles still show as before. With the 30 December period, 10 to 15 December still carries the fertile estimate for the cycle that ended earlier. That is the older estimate feature, not a forecast for the new cycle.",
+      "I tested this with the full unit test suite, including new tests for the 30 December case in the predictor, the past-month view, the calendar screen and the ViewModel. I also checked the build on an Android emulator: normal text, 200% text and Arabic right-to-left. After logging 30 December, the 29th is plain, the 30th and 31st are recorded, the next fertile window is 8 to 13 January and the next predicted period is 27 to 31 January.",
+      "No new text was added to the app, so all 12 translated languages and the default English are unchanged. As before, Willow has no account, no server, no cloud and no analytics."
+    ],
+    "sections": [
+      {
+        "heading": "What's new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Willow Period Tracker 2.0.2",
+            "meta": "Willow Period Tracker · v2.0.2 · released 2026-12-30",
+            "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.0.2",
+            "source": "GitHub Releases",
+            "text": "Willow 2.0.2 fixes a predicted period that could stay on the day before a newly logged period. Predictions now move with the new cycle.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Willow Period Tracker 2.0.2",
+        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.0.2",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
+    "slug": "2026-12-30--willow-period-tracker--2.0.1",
+    "date": "2026-12-30",
+    "title": "Willow 2.0.1: what's new",
+    "dek": "Willow 2.0.1 makes the calendar scroll without cards breaking up the months, moves the extra cards into a Coming up panel, and fills in the rest of a period from its first day.",
+    "kind": "updates",
+    "intro": "Willow Period Tracker 2.0.1 is out.",
+    "article": [
+      "Willow 2.0.1 makes the calendar scroll without cards breaking up the months, moves the extra cards into a Coming up panel, and fills in the rest of a period from its first day.",
+      "The calendar was a list of cards between every month. When you scrolled from one month to the next, the cards for your pregnant range, notes and upcoming days sat between the grids. Now the month grid follows the next month directly. The extra cards are still there: a button beside the Today button opens a Coming up panel with the same cards and a Close button.",
+      "When you log the first day of a period, Willow now marks the rest of that period for you. It uses your average period length, and it marks days after today too. Those days stay editable and removable. Undo removes the whole auto-filled run.",
+      "I tested the build on an Android emulator before release. I checked the auto-filled days across the end of December and the start of January, and I checked that the months scroll without cards between them. I also checked large text at 200% and Arabic right-to-left layout. That check found two problems, and I fixed both: a pregnant range date wrapped one character per line, and the bottom tab labels broke in the middle of a word. The Coming up button is 48dp square and has a clear screen-reader label; I checked it in English and Arabic.",
+      "No new text was added to the app, so all 12 translated languages and the default English are unchanged. As before, Willow has no account, no server, no cloud and no analytics."
+    ],
+    "sections": [
+      {
+        "heading": "What's new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Willow Period Tracker 2.0.1",
+            "meta": "Willow Period Tracker · v2.0.1 · released 2026-12-30",
+            "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.0.1",
+            "source": "GitHub Releases",
+            "text": "Willow 2.0.1 makes the calendar scroll without cards breaking up the months, moves the extra cards into a Coming up panel, and fills in the rest of a period from its first day.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Willow Period Tracker 2.0.1",
+        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.0.1",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
     "slug": "2026-12-30--sprout--0.1.25",
     "date": "2026-12-30",
     "title": "Sprout 0.1.25: what's new",
