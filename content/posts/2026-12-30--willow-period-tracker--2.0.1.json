@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-30--willow-period-tracker--2.0.1",
+  "date": "2026-12-30",
+  "title": "Willow 2.0.1: what's new",
+  "dek": "Willow 2.0.1 makes the calendar scroll without cards breaking up the months, moves the extra cards into a Coming up panel, and fills in the rest of a period from its first day.",
+  "kind": "updates",
+  "intro": "Willow Period Tracker 2.0.1 is out.",
+  "article": [
+    "Willow 2.0.1 makes the calendar scroll without cards breaking up the months, moves the extra cards into a Coming up panel, and fills in the rest of a period from its first day.",
+    "The calendar was a list of cards between every month. When you scrolled from one month to the next, the cards for your pregnant range, notes and upcoming days sat between the grids. Now the month grid follows the next month directly. The extra cards are still there: a button beside the Today button opens a Coming up panel with the same cards and a Close button.",
+    "When you log the first day of a period, Willow now marks the rest of that period for you. It uses your average period length, and it marks days after today too. Those days stay editable and removable. Undo removes the whole auto-filled run.",
+    "I tested the build on an Android emulator before release. I checked the auto-filled days across the end of December and the start of January, and I checked that the months scroll without cards between them. I also checked large text at 200% and Arabic right-to-left layout. That check found two problems, and I fixed both: a pregnant range date wrapped one character per line, and the bottom tab labels broke in the middle of a word. The Coming up button is 48dp square and has a clear screen-reader label; I checked it in English and Arabic.",
+    "No new text was added to the app, so all 12 translated languages and the default English are unchanged. As before, Willow has no account, no server, no cloud and no analytics."
+  ],
+  "sections": [
+    {
+      "heading": "What's new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Willow Period Tracker 2.0.1",
+          "meta": "Willow Period Tracker · v2.0.1 · released 2026-12-30",
+          "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.0.1",
+          "source": "GitHub Releases",
+          "text": "Willow 2.0.1 makes the calendar scroll without cards breaking up the months, moves the extra cards into a Coming up panel, and fills in the rest of a period from its first day.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Willow Period Tracker 2.0.1",
+      "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.0.1",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "hand-written",
+  "window": {
+    "from": "2026-12-30T00:00:00.000Z",
+    "to": "2026-12-30T00:00:00.000Z"
+  }
+}
