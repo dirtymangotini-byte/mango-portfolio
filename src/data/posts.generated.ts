@@ -3,6 +3,32 @@ import type { Post } from './blog'
 
 export const bundledPosts: Post[] = [
   {
+    "slug": "2026-12-31--slingshot-launcher--2.0.42",
+    "date": "2026-12-31",
+    "title": "Slingshot 2.0.42: named places and a drawer that swipes through every tab",
+    "dek": "Named prediction places, a fixed drawer swipe and the Work tab inside the normal drawer.",
+    "kind": "notes",
+    "intro": "2.0.42 is out. This one adds named places for predictions and fixes how the app drawer moves between tabs.",
+    "article": [
+      "Named places: every learned place now has its own place id and name, not just Home, Work and a shared other place. Home and Work keep their automatic names. Other places get names like Place 1 and Place 2, and I can rename them to Gym or Tesco. A prediction rule can target one place, so an app rule for Gym fires at the gym and not at the Tesco down the road.",
+      "Machine-translated place strings ship as they are in this release.",
+      "Drawer swipe: a sideways swipe now moves to the next or previous tab in tab-row order, in both directions, through All apps, Work, Shopping and any other tab I set up. At the end of the row it stays on the last tab, and swiping the other way comes back. It follows the layout direction in right-to-left languages, and the tab row scrolls to show the selected tab.",
+      "Work tab: the Work tab now opens the same drawer view as the other tabs, filtered to work apps. Most used and Predicted show above the apps when they are on in settings. The separate Work profile page is gone, so a swipe never lands on a view outside the tab row. Tap, long press and folders still work.",
+      "2.0.42 is up on GitHub."
+    ],
+    "sections": [],
+    "sources": [
+      {
+        "title": "Slingshot 2.0.42",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.42",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "manual",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
     "slug": "2026-12-31--slingshot-launcher--2.0.41",
     "date": "2026-12-31",
     "title": "Slingshot 2.0.41: what's new",
