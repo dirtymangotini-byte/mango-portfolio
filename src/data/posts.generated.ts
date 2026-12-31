@@ -5,27 +5,41 @@ export const bundledPosts: Post[] = [
   {
     "slug": "2026-12-31--slingshot-launcher--2.0.41",
     "date": "2026-12-31",
-    "title": "Slingshot 2.0.41: drawer tabs that swipe in order and bug notes that stay",
-    "dek": "A drawer swipe fix and a bug capture note that no longer vanishes when I add more screenshots.",
-    "kind": "notes",
-    "intro": "Two small bugs this time, both annoying in the same way: the launcher did something different from what the screen showed.",
+    "title": "Slingshot 2.0.41: what's new",
+    "dek": "Slingshot 2.0.41 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 2.0.41 is out.",
     "article": [
-      "The drawer swipe was jumping to the wrong tab. Swiping from a category took me to Work instead of the next category, so the order on screen did not match the way my finger moved. Now a sideways swipe follows the tab row: Personal, Work, All apps, the categories, then my own tabs. The row also scrolls to show the tab that got picked.",
-      "The bug capture note was the other one. I typed what went wrong, added another screenshot, and the note was gone when I came back. The sheet now keeps the note while I add or remove screenshots, and the note lands in the GitHub issue with the images.",
-      "Both are fixed in 2.0.41. The tab swipe goes the right way in Arabic too.",
-      "2.0.41 is up on GitHub."
+      "Slingshot 2.0.41 is out.",
+      "Drawer tab swipe order (#81): a sideways swipe on the app drawer moves to the next or previous tab in the same order as the tab row: Personal, Work, All apps, the categories and app group tabs. A swipe from a category tab no longer jumps to the Work page. The tab row scrolls to show the selected tab.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.41"
     ],
-    "sections": [],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 2.0.41",
+            "meta": "Slingshot · v2.0.41 · released 2026-12-31",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.41",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 2.0.41 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "Slingshot 2.0.41",
         "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.41",
-        "source": "GitHub Releases"
+        "source": "CHANGELOG.md"
       }
     ],
-    "generated": "manual",
+    "generated": "auto",
     "model": "none",
-    "synthesis": "hand-written"
+    "synthesis": "rule-based"
   },
   {
     "slug": "2026-12-31--slingshot-launcher--2.0.40",
