@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-31--slingshot-launcher--2.0.40",
+  "date": "2026-12-31",
+  "title": "Slingshot 2.0.40: drawer swipes and a calmer News page",
+  "dek": "Three news fixes, sideways tab swipes in the app drawer, and a cleanup of the patch workflows.",
+  "kind": "notes",
+  "intro": "I spent most of this one on the News page. It was getting crowded at the top, and sorting feeds was doing more than it should.",
+  "article": [
+    "Sort feeds was showing feeds I had switched off, which made the list feel wrong. Now it only lists the feeds that are on. I can drag one by its handle or send it straight to the top or bottom, and the order stays put.",
+    "The header is smaller too. The privacy line is gone, Refresh and Settings are just icons, and the feed pills stay at the top when I scroll the stories. Settings opens its own little page with Sort feeds and Add news source.",
+    "The bit I wanted most is the drawer swipe. Swipe left or right on the app drawer and it moves to the next or previous tab, like Nova. Vertical scrolling and dragging tabs still work, and it goes the right way in Arabic.",
+    "Then I cleaned up after myself. The one-off patch workflows I used to get these fixes in are gone from the repo, so the release workflow is the only one doing release work now.",
+    "2.0.40 is up on GitHub."
+  ],
+  "sections": [],
+  "sources": [
+    {
+      "title": "Slingshot 2.0.40",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.40",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "manual",
+  "model": "none",
+  "synthesis": "hand-written"
+}
