@@ -156,6 +156,50 @@
     "synthesis": "rule-based"
   },
   {
+    "slug": "2027-01-01--slingshot-launcher--2.0.45",
+    "date": "2027-01-01",
+    "title": "Slingshot 2.0.45: much faster startup and one Default tab",
+    "dek": "Cold start falls from 10.4 s to 4.1 s, folder open from 931 ms to 33 ms, and All apps and Personal become one Default tab.",
+    "kind": "updates",
+    "intro": "Slingshot 2.0.45 makes the launcher much faster and combines the All apps and Personal tabs into one first tab called Default.",
+    "article": [
+      "Slingshot 2.0.45 is a speed release first. On the emulator timing check, median cold start fell from 10.4 s to 4.1 s, returning home from 3.6 s to 1.6 s, opening the app drawer from 202 ms to 30 ms, switching tabs from 298 ms to 72 ms on the fixed build (117 ms to a category tab on the final build), opening a folder from 931 ms to 33 ms, and launching an app from 267 ms to 41 ms.",
+      "The timings are medians of three runs on the shared test emulator, before and after the fixes. Single runs vary by 2 to 4 times because the emulator shares a busy host.",
+      "The measurements showed where the time went. About 1.6 s of cold start was prediction setup on the main thread: reading rules and widgets. Those reads now run on a background thread, and the database checkpoint also runs on a background thread. Tab switches rebuilt the hidden Work list every time; that list no longer rebuilds. The drawer also skips hidden-app work when nothing is hidden and reads group settings once per rebuild.",
+      "The second change is the tab row. All apps and Personal are now one first tab called Default. Personal is gone, and a fresh install creates no Personal tab.",
+      "Existing installs migrate on first run. The Personal tab's place becomes Default, its apps and folders move into Default, and the other tabs keep their order. A saved Personal selection opens Default. Old backups with Personal still restore and migrate. Placement rules and custom tabs are unchanged.",
+      "Slingshot 2.0.45 is on [GitHub](https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.45), with the debug APK and its SHA-256 on the release page. The [drawer screenshots](https://github.com/dirtymangotini-byte/slingshot-launcher/tree/main/docs/screenshots/drawer-default-tab-2.0.45) are in the repo."
+    ],
+    "sections": [],
+    "sources": [
+      {
+        "title": "Slingshot 2.0.45",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.45",
+        "source": "GitHub Releases"
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/posts/2027-01-01-slingshot-2.0.45/fresh-install-default-tab.png",
+        "alt": "Fresh Slingshot install app drawer with the Default tab selected first and no Personal tab",
+        "caption": "Fresh install: the first tab is Default. Personal and All apps are gone."
+      },
+      {
+        "src": "/images/posts/2027-01-01-slingshot-2.0.45/migrated-default-tab.png",
+        "alt": "Migrated app drawer with the Default tab selected, old tabs in order, and a migrated Docs folder in Default",
+        "caption": "Migrated from 2.0.44: Default is first and selected, Personal is gone, and the old Personal folder Docs now sits in Default."
+      },
+      {
+        "src": "/images/posts/2027-01-01-slingshot-2.0.45/migrated-folder-docs.png",
+        "alt": "The migrated Docs folder open inside the Default tab with its two apps",
+        "caption": "The migrated Docs folder opens inside Default and shows its apps."
+      }
+    ],
+    "generated": "manual",
+    "model": "none",
+    "synthesis": "hand-written"
+  },
+  {
     "slug": "2027-01-01--slingshot-launcher--2.0.44",
     "date": "2027-01-01",
     "title": "Slingshot 2.0.44: pull down at the top of the app drawer to close it",
