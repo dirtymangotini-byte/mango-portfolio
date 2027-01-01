@@ -1,0 +1,30 @@
+name: Apply 2.0.44 blog post
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download and apply patch
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 --retry-delay 2 -o /tmp/portfolio.patch 'https://tmpfiles.org/dl/1798826251.5c964251ecf4f7d0/wJeMeCDHal8u/portfolio-2.0.44.patch'
+          echo "e80cc55c7b5e968030e1c4f0a8bdfe1a63f1f212a18e94469e4fbb31b7658879  /tmp/portfolio.patch" | sha256sum -c -
+          git apply --binary --whitespace=nowarn /tmp/portfolio.patch
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name 'Dirty Mangotini'
+          git config user.email 'dirtymangotini@gmail.com'
+          git add -A
+          git status --short
+          git commit -m 'Update Slingshot 2.0.44 dev log post with the feature lead and screenshots' -m 'Lead with pull down at the top of the app drawer to close it, show the two emulator screenshots, and add optional post images to the blog renderer.'
+          git push origin HEAD:main
