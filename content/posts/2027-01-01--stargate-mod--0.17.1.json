@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-01--stargate-mod--0.17.1",
+  "date": "2027-01-01",
+  "title": "Chevron 0.17.1: what's new",
+  "dek": "Chevron 0.17.1 is out.",
+  "kind": "updates",
+  "intro": "Chevron 0.17.1 is out.",
+  "article": [
+    "Chevron 0.17.1 is out.",
+    "Held-gun arm pose: the P90 and MP5 now use a client item extension. In third person, the arm holding the gun points forward (crossbow hold). In first person, the gun sits slightly lower and tilts 4 degrees down.",
+    "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.17.1"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Chevron 0.17.1",
+          "meta": "Chevron · v0.17.1 · released 2027-01-01",
+          "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.17.1",
+          "source": "GitHub Releases",
+          "text": "Chevron 0.17.1 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chevron 0.17.1",
+      "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.17.1",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-01T00:00:00.000Z",
+    "to": "2027-01-01T00:00:00.000Z"
+  }
+}

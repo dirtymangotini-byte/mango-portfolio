@@ -1,5 +1,239 @@
 [
   {
+    "slug": "2027-01-01--stargate-mod--0.17.1",
+    "date": "2027-01-01",
+    "title": "Chevron 0.17.1: what's new",
+    "dek": "Chevron 0.17.1 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.17.1 is out.",
+    "article": [
+      "Chevron 0.17.1 is out.",
+      "Held-gun arm pose: the P90 and MP5 now use a client item extension. In third person, the arm holding the gun points forward (crossbow hold). In first person, the gun sits slightly lower and tilts 4 degrees down.",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.17.1"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.17.1",
+            "meta": "Chevron · v0.17.1 · released 2027-01-01",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.17.1",
+            "source": "GitHub Releases",
+            "text": "Chevron 0.17.1 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.17.1",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.17.1",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-01--stargate-mod--0.17.0",
+    "date": "2027-01-01",
+    "title": "Chevron 0.17.0: what's new",
+    "dek": "Chevron 0.17.0 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.17.0 is out.",
+    "article": [
+      "Chevron 0.17.0 is out.",
+      "Living Stargate: incoming warning state and sound on the target gate, vortex particles, configurable gateOpenSeconds (default 30, 0 = never), shutdown warning and gate_shutdown sound, DHD Close button, recent-address history buttons, sneak + right-click DHD to close. DHD screen widened for history.",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.17.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.17.0",
+            "meta": "Chevron · v0.17.0 · released 2027-01-01",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.17.0",
+            "source": "GitHub Releases",
+            "text": "Chevron 0.17.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.17.0",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.17.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-01--stargate-mod--0.16.0",
+    "date": "2027-01-01",
+    "title": "Chevron 0.16.0: what's new",
+    "dek": "Chevron 0.16.0 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.16.0 is out.",
+    "article": [
+      "Chevron 0.16.0 is out.",
+      "Gun ammo and reload: P90 and MP5 now hold 30 rounds and start empty. Each shot uses a round. New items P90 Magazine and MP5 Magazine refill the matching gun (30 rounds). Hold the gun and press R (key binding key.chevron.reload) to reload. New recipes: P90 Magazine (iron ingots and gunpowder, 2) and MP5 Magazine (iron ingots, gunpowder and flint, 2). Gun tooltips show rounds.",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.16.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.16.0",
+            "meta": "Chevron · v0.16.0 · released 2027-01-01",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.16.0",
+            "source": "GitHub Releases",
+            "text": "Chevron 0.16.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.16.0",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.16.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-01--stargate-mod--0.15.0",
+    "date": "2027-01-01",
+    "title": "Chevron 0.15.0: what's new",
+    "dek": "Chevron 0.15.0 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.15.0 is out.",
+    "article": [
+      "Chevron 0.15.0 is out.",
+      "FE tooltips: hovering over the Transport Rings, Iris Control, City Shield Core, Naquadah Generator, Reactor Controller or a ZPM now shows its FE buffer, charging rule and costs in game (client side, FeTooltips). All text uses translation keys in en_us.json.",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.15.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.15.0",
+            "meta": "Chevron · v0.15.0 · released 2027-01-01",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.15.0",
+            "source": "GitHub Releases",
+            "text": "Chevron 0.15.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.15.0",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.15.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-01--slingshot-launcher--2.0.44",
+    "date": "2027-01-01",
+    "title": "Slingshot 2.0.44: what's new",
+    "dek": "Slingshot 2.0.44 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 2.0.44 is out.",
+    "article": [
+      "Slingshot 2.0.44 is out.",
+      "Pull down to close the app drawer: when a drawer list is already at the very top, keep pulling down to close the drawer. A small pull does not close it, and the drawer closes before the finger lifts once the pull is clear. This works on every tab, in a folder's app list and with the Most used and Predicted rows. The top-edge pull-down close and the selected tab stay the same. Screen readers also",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.44"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 2.0.44",
+            "meta": "Slingshot · v2.0.44 · released 2027-01-01",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.44",
+            "source": "CHANGELOG.md",
+            "text": "Slingshot 2.0.44 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 2.0.44",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.44",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-01--slingshot-launcher--2.0.43",
+    "date": "2027-01-01",
+    "title": "Slingshot 2.0.43: what's new",
+    "dek": "Slingshot 2.0.43 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 2.0.43 is out.",
+    "article": [
+      "Slingshot 2.0.43 is out.",
+      "Tabs at the top level: Organise drawer has a clear Add tab action. A new tab has a name field, can be renamed or deleted (default tabs stay locked), and shows a Tab badge, app count, drag handle and Move to top / Move to bottom buttons. Tabs drag and reorder in the same order as the drawer tab row.",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.43"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 2.0.43",
+            "meta": "Slingshot · v2.0.43 · released 2027-01-01",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.43",
+            "source": "GitHub Releases",
+            "text": "Slingshot 2.0.43 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 2.0.43",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.43",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
     "slug": "2026-12-31--slingshot-launcher--2.0.42",
     "date": "2026-12-31",
     "title": "Slingshot 2.0.42: named places and a drawer that swipes through every tab",

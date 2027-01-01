@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-01--stargate-mod--0.16.0",
+  "date": "2027-01-01",
+  "title": "Chevron 0.16.0: what's new",
+  "dek": "Chevron 0.16.0 is out.",
+  "kind": "updates",
+  "intro": "Chevron 0.16.0 is out.",
+  "article": [
+    "Chevron 0.16.0 is out.",
+    "Gun ammo and reload: P90 and MP5 now hold 30 rounds and start empty. Each shot uses a round. New items P90 Magazine and MP5 Magazine refill the matching gun (30 rounds). Hold the gun and press R (key binding key.chevron.reload) to reload. New recipes: P90 Magazine (iron ingots and gunpowder, 2) and MP5 Magazine (iron ingots, gunpowder and flint, 2). Gun tooltips show rounds.",
+    "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.16.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Chevron 0.16.0",
+          "meta": "Chevron · v0.16.0 · released 2027-01-01",
+          "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.16.0",
+          "source": "GitHub Releases",
+          "text": "Chevron 0.16.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chevron 0.16.0",
+      "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.16.0",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-01T00:00:00.000Z",
+    "to": "2027-01-01T00:00:00.000Z"
+  }
+}

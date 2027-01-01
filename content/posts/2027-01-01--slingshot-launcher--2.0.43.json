@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-01--slingshot-launcher--2.0.43",
+  "date": "2027-01-01",
+  "title": "Slingshot 2.0.43: what's new",
+  "dek": "Slingshot 2.0.43 is out.",
+  "kind": "updates",
+  "intro": "Slingshot 2.0.43 is out.",
+  "article": [
+    "Slingshot 2.0.43 is out.",
+    "Tabs at the top level: Organise drawer has a clear Add tab action. A new tab has a name field, can be renamed or deleted (default tabs stay locked), and shows a Tab badge, app count, drag handle and Move to top / Move to bottom buttons. Tabs drag and reorder in the same order as the drawer tab row.",
+    "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.43"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 2.0.43",
+          "meta": "Slingshot · v2.0.43 · released 2027-01-01",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.43",
+          "source": "GitHub Releases",
+          "text": "Slingshot 2.0.43 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 2.0.43",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.43",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-01T00:00:00.000Z",
+    "to": "2027-01-01T00:00:00.000Z"
+  }
+}

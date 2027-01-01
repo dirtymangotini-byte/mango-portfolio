@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-01--stargate-mod--0.15.0",
+  "date": "2027-01-01",
+  "title": "Chevron 0.15.0: what's new",
+  "dek": "Chevron 0.15.0 is out.",
+  "kind": "updates",
+  "intro": "Chevron 0.15.0 is out.",
+  "article": [
+    "Chevron 0.15.0 is out.",
+    "FE tooltips: hovering over the Transport Rings, Iris Control, City Shield Core, Naquadah Generator, Reactor Controller or a ZPM now shows its FE buffer, charging rule and costs in game (client side, FeTooltips). All text uses translation keys in en_us.json.",
+    "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.15.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Chevron 0.15.0",
+          "meta": "Chevron · v0.15.0 · released 2027-01-01",
+          "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.15.0",
+          "source": "GitHub Releases",
+          "text": "Chevron 0.15.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chevron 0.15.0",
+      "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.15.0",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-01T00:00:00.000Z",
+    "to": "2027-01-01T00:00:00.000Z"
+  }
+}

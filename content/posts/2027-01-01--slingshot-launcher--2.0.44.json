@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-01--slingshot-launcher--2.0.44",
+  "date": "2027-01-01",
+  "title": "Slingshot 2.0.44: what's new",
+  "dek": "Slingshot 2.0.44 is out.",
+  "kind": "updates",
+  "intro": "Slingshot 2.0.44 is out.",
+  "article": [
+    "Slingshot 2.0.44 is out.",
+    "Pull down to close the app drawer: when a drawer list is already at the very top, keep pulling down to close the drawer. A small pull does not close it, and the drawer closes before the finger lifts once the pull is clear. This works on every tab, in a folder's app list and with the Most used and Predicted rows. The top-edge pull-down close and the selected tab stay the same. Screen readers also",
+    "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.44"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 2.0.44",
+          "meta": "Slingshot · v2.0.44 · released 2027-01-01",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.44",
+          "source": "CHANGELOG.md",
+          "text": "Slingshot 2.0.44 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 2.0.44",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.44",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-01T00:00:00.000Z",
+    "to": "2027-01-01T00:00:00.000Z"
+  }
+}
