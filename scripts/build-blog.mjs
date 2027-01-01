@@ -4,7 +4,7 @@ import{fileURLToPath}from'node:url'
 const root=join(dirname(fileURLToPath(import.meta.url)),'..')
 const pd=join(root,'content','posts'),pf=join(root,'public','blog','posts.json'),bf=join(root,'src','data','posts.generated.ts')
 mkdirSync(pd,{recursive:true})
-const posts=readdirSync(pd).filter(n=>n.endsWith('.json')).map(n=>JSON.parse(readFileSync(join(pd,n),'utf8'))).filter(p=>p.kind!=='ai').map(p=>({slug:p.slug||p.date,date:p.date,title:p.title,dek:p.dek||'',kind:p.kind||'notes',intro:p.intro||'',article:Array.isArray(p.article)?p.article:[],sections:Array.isArray(p.sections)?p.sections:[],sources:Array.isArray(p.sources)?p.sources:[],generated:p.generated||'manual',model:p.model,synthesis:p.synthesis})).sort((a,b)=>a.date<b.date?1:-1)
+const posts=readdirSync(pd).filter(n=>n.endsWith('.json')).map(n=>JSON.parse(readFileSync(join(pd,n),'utf8'))).filter(p=>p.kind!=='ai').map(p=>({slug:p.slug||p.date,date:p.date,title:p.title,dek:p.dek||'',kind:p.kind||'notes',intro:p.intro||'',article:Array.isArray(p.article)?p.article:[],sections:Array.isArray(p.sections)?p.sections:[],sources:Array.isArray(p.sources)?p.sources:[],...(Array.isArray(p.images)&&p.images.length?{images:p.images}:{}),generated:p.generated||'manual',model:p.model,synthesis:p.synthesis})).sort((a,b)=>a.date<b.date?1:-1)
 mkdirSync(dirname(pf),{recursive:true});writeFileSync(pf,JSON.stringify(posts,null,2)+'\n')
 mkdirSync(dirname(bf),{recursive:true});writeFileSync(bf,`// Generated\nimport type { Post } from './blog'\n\nexport const bundledPosts: Post[] = ${JSON.stringify(posts,null,2)}\n`)
 const ORIGIN='https://dirtymangotini-byte.github.io'

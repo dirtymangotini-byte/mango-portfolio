@@ -27,6 +27,12 @@ export interface PostSource {
   feed?: string
 }
 
+export interface PostImage {
+  src: string
+  alt: string
+  caption?: string
+}
+
 export interface Post {
   slug: string
   date: string
@@ -37,6 +43,8 @@ export interface Post {
   // Synthesised article paragraphs (markdown inline links allowed). Used for
   // the daily AI watch post. Empty/absent for release-note style posts.
   article?: string[]
+  // Optional figures shown after the article paragraphs.
+  images?: PostImage[]
   sections: PostSection[]
   sources: PostSource[]
   generated: 'auto' | 'manual'

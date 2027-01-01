@@ -28,10 +28,10 @@
 <description>Chevron 0.15.0 is out.</description>
 </item>
 <item>
-<title>Slingshot 2.0.44: what&apos;s new</title>
+<title>Slingshot 2.0.44: pull down at the top of the app drawer to close it</title>
 <link>https://dirtymangotini-byte.github.io/blog/2027-01-01--slingshot-launcher--2.0.44</link>
 <pubDate>Fri, 01 Jan 2027 08:00:00 GMT</pubDate>
-<description>Slingshot 2.0.44 is out.</description>
+<description>A normal swipe scrolls the apps. Keep pulling down at the top of the list and the drawer closes, on every tab and folder.</description>
 </item>
 <item>
 <title>Slingshot 2.0.43: what&apos;s new</title>

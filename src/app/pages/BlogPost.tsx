@@ -135,6 +135,25 @@ function PostView({ post, posts }: { post: Post; posts: Post[] }) {
             </div>
           )}
 
+          {post.images && post.images.length > 0 && (
+            <div className="mt-10 grid gap-5 sm:grid-cols-2">
+              {post.images.map((image) => (
+                <figure key={image.src} className="rounded-card border border-line bg-surface p-3">
+                  <a href={image.src} target="_blank" rel="noreferrer" className="block">
+                    <img
+                      src={image.src}
+                      alt={image.alt}
+                      loading="lazy"
+                      decoding="async"
+                      className="mx-auto w-full max-w-[320px] rounded-[10px] border border-line"
+                    />
+                  </a>
+                  {image.caption && <figcaption className="mt-3 text-center text-[13.5px] leading-relaxed text-muted">{image.caption}</figcaption>}
+                </figure>
+              ))}
+            </div>
+          )}
+
           {post.sections.map((section) => (
             <section key={section.heading} className="mt-14">
               <h2 id={slugify(section.heading)} className="font-display scroll-mt-24 text-[36px] sm:text-[46px]">
@@ -172,7 +191,7 @@ function PostView({ post, posts }: { post: Post; posts: Post[] }) {
             </section>
           ))}
 
-          {post.sections.length === 0 && (
+          {post.sections.length === 0 && !(post.article && post.article.length) && (
             <div className="mt-10 rounded-card border border-line bg-surface p-6 text-[16px] leading-relaxed text-muted">
               No new releases and no new AI items were found in the public sources for this date. The post stays short instead of filling the space.
             </div>

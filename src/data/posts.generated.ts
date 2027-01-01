@@ -161,41 +161,40 @@ export const bundledPosts: Post[] = [
   {
     "slug": "2027-01-01--slingshot-launcher--2.0.44",
     "date": "2027-01-01",
-    "title": "Slingshot 2.0.44: what's new",
-    "dek": "Slingshot 2.0.44 is out.",
+    "title": "Slingshot 2.0.44: pull down at the top of the app drawer to close it",
+    "dek": "A normal swipe scrolls the apps. Keep pulling down at the top of the list and the drawer closes, on every tab and folder.",
     "kind": "updates",
-    "intro": "Slingshot 2.0.44 is out.",
+    "intro": "In the app drawer, a normal swipe scrolls the apps, and a continued pull down at the top of the list closes the drawer.",
     "article": [
-      "Slingshot 2.0.44 is out.",
-      "Pull down to close the app drawer: when a drawer list is already at the very top, keep pulling down to close the drawer. A small pull does not close it, and the drawer closes before the finger lifts once the pull is clear. This works on every tab, in a folder's app list and with the Most used and Predicted rows. The top-edge pull-down close and the selected tab stay the same. Screen readers also",
-      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.44"
+      "In the app drawer, a normal vertical swipe up or down scrolls the app list as it does now. When the list is already at the very top and you keep dragging down past the top, the drawer closes.",
+      "The pull uses the drag distance, so a small accidental pull does not close the drawer and a deliberate continued pull does. The drawer closes during the drag, before the finger lifts, once the gesture reads clearly.",
+      "It works on every drawer page that scrolls: the default tab, custom tabs, a folder's app list, and the Most used and Predicted rows when they scroll. The selected tab and the category filter stay the same when the drawer closes and reopens.",
+      "The existing pull-down-from-the-top-edge close still works, and Back still closes the drawer. Screen readers get a Close app drawer action.",
+      "Slingshot 2.0.44 is on [GitHub](https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.44), with the APK and its SHA-256 on the release page. The [pull-to-close screenshots](https://github.com/dirtymangotini-byte/slingshot-launcher/tree/main/docs/screenshots/drawer-pull-close-2.0.44) are in the repo."
     ],
-    "sections": [
-      {
-        "heading": "What’s new",
-        "intro": "What changed in this version.",
-        "items": [
-          {
-            "title": "Slingshot 2.0.44",
-            "meta": "Slingshot · v2.0.44 · released 2027-01-01",
-            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.44",
-            "source": "CHANGELOG.md",
-            "text": "Slingshot 2.0.44 is out.",
-            "bullets": []
-          }
-        ]
-      }
-    ],
+    "sections": [],
     "sources": [
       {
         "title": "Slingshot 2.0.44",
         "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.44",
-        "source": "CHANGELOG.md"
+        "source": "GitHub Releases"
       }
     ],
-    "generated": "auto",
+    "images": [
+      {
+        "src": "/images/posts/2027-01-01-slingshot-2.0.44/drawer-closed-after-swipe-down.png",
+        "alt": "Home screen right after the app drawer closed from a pull down at the top of the list",
+        "caption": "The home screen right after the drawer closes from a pull down at the top of the list."
+      },
+      {
+        "src": "/images/posts/2027-01-01-slingshot-2.0.44/drawer-reopened-same-tab.png",
+        "alt": "App drawer reopened on the same Archive tab with the Most used row",
+        "caption": "The drawer reopens on the same Archive tab, with the Most used row still there."
+      }
+    ],
+    "generated": "manual",
     "model": "none",
-    "synthesis": "rule-based"
+    "synthesis": "hand-written"
   },
   {
     "slug": "2027-01-01--slingshot-launcher--2.0.43",
