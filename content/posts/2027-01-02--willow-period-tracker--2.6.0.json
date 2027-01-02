@@ -1,28 +1,26 @@
 {
   "slug": "2027-01-02--willow-period-tracker--2.6.0",
   "date": "2027-01-02",
-  "title": "Willow 2.6.0: smaller, and easier to read",
-  "dek": "The app got about half its size back, and a lot of small things that matter if you use a screen reader or a bigger font.",
+  "title": "Willow Period Tracker 2.6.0: what's new",
+  "dek": "Willow Period Tracker 2.6.0 is out.",
   "kind": "updates",
   "intro": "Willow Period Tracker 2.6.0 is out.",
   "article": [
-    "The biggest change is size. The release APK used to be about 32 MB. Now it is about 16 MB on a 64-bit phone and about 15 MB on a 32-bit one. That comes from turning on R8 code shrinking and resource shrinking, and from shipping a separate APK for each chip type instead of one big universal file.",
-    "The updater now picks the right one. When it checks for an update, it reads the phone's supported chip types and downloads the matching split. If only a universal build is available, it falls back to that. If the file it downloaded does not match the phone's chip type, it refuses to install it.",
-    "Accessibility got a real pass. Every day on the calendar now has a spoken label with the date and its state, and the cycle ring has one too. I tested every screen at 200% font scale and fixed the places where text was cut off. I did an Arabic RTL pass and fixed the layouts that broke. Reduced motion is now a real setting: when it is on, the screen transitions stop.",
-    "There are also four new docs in the repo: how the app is built, a feature parity list, a roadmap, and a limits page that says what the app does not do. None of that changes what you see, but it makes the project easier to read.",
-    "521 unit tests pass, lint passes, and the release builds for both chip types. I have not run this on a real phone yet."
+    "Willow Period Tracker 2.6.0 is out.",
+    "APK size: split per ABI (arm64-v8a and armeabi-v7a), R8 with full resource shrinking, debug symbols stripped, and unused resources removed. Release APK is about half the previous size.",
+    "Release notes: https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.6.0"
   ],
   "sections": [
     {
-      "heading": "What's new",
+      "heading": "What’s new",
       "intro": "What changed in this version.",
       "items": [
         {
           "title": "Willow Period Tracker 2.6.0",
-          "meta": "Willow Period Tracker \u00b7 v2.6.0 \u00b7 released 2027-01-02",
+          "meta": "Willow Period Tracker · v2.6.0 · released 2027-01-02",
           "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.6.0",
-          "source": "CHANGELOG.md",
-          "text": "Smaller APKs, ABI-aware updater, accessibility pass, reduced motion, docs.",
+          "source": "GitHub Releases",
+          "text": "Willow Period Tracker 2.6.0 is out.",
           "bullets": []
         }
       ]
@@ -32,12 +30,12 @@
     {
       "title": "Willow Period Tracker 2.6.0",
       "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.6.0",
-      "source": "CHANGELOG.md"
+      "source": "GitHub Releases"
     }
   ],
   "generated": "auto",
   "model": "none",
-  "synthesis": "hand-written",
+  "synthesis": "rule-based",
   "window": {
     "from": "2027-01-02T00:00:00.000Z",
     "to": "2027-01-02T00:00:00.000Z"

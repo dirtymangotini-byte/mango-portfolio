@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02--stargate-mod--0.19.0",
+  "date": "2027-01-02",
+  "title": "Chevron 0.19.0: what's new",
+  "dek": "Chevron 0.19.0 is out.",
+  "kind": "updates",
+  "intro": "Chevron 0.19.0 is out.",
+  "article": [
+    "Chevron 0.19.0 is out.",
+    "Planet discovery: show worlds now start unknown and the Address Book lists a world only after the player finds its address or dials it. Players can type any address by hand on the DHD: a show address travels there at once, and any other valid address dials a generated world. Show addresses are hardcoded from the TV show (GateAddresses.SHOW_WORLDS, nine worlds).",
+    "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.19.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Chevron 0.19.0",
+          "meta": "Chevron · v0.19.0 · released 2027-01-02",
+          "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.19.0",
+          "source": "CHANGELOG.md",
+          "text": "Chevron 0.19.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chevron 0.19.0",
+      "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.19.0",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-02T00:00:00.000Z",
+    "to": "2027-01-02T00:00:00.000Z"
+  }
+}

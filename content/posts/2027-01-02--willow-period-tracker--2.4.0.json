@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02--willow-period-tracker--2.4.0",
+  "date": "2027-01-02",
+  "title": "Willow Period Tracker 2.4.0: what's new",
+  "dek": "Willow Period Tracker 2.4.0 is out.",
+  "kind": "updates",
+  "intro": "Willow Period Tracker 2.4.0 is out.",
+  "article": [
+    "Willow Period Tracker 2.4.0 is out.",
+    "Perimenopause mode adds a 28-day tracking-burden snapshot across five symptom domains (hot flushes, sleep, mood, cycle and body), a six-window trend, plain observations with no stage or prediction, and a relief notebook.",
+    "Release notes: https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.4.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Willow Period Tracker 2.4.0",
+          "meta": "Willow Period Tracker · v2.4.0 · released 2027-01-02",
+          "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.4.0",
+          "source": "GitHub Releases",
+          "text": "Willow Period Tracker 2.4.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Willow Period Tracker 2.4.0",
+      "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.4.0",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-02T00:00:00.000Z",
+    "to": "2027-01-02T00:00:00.000Z"
+  }
+}

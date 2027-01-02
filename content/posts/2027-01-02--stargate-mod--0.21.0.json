@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02--stargate-mod--0.21.0",
+  "date": "2027-01-02",
+  "title": "Chevron 0.21.0: what's new",
+  "dek": "Chevron 0.21.0 is out.",
+  "kind": "updates",
+  "intro": "Chevron 0.21.0 is out.",
+  "article": [
+    "Chevron 0.21.0 is out.",
+    "World gate sites: buried and pedestal gate sites spawn rarely (about one site in 180 chunks) in the Overworld, Abydos, Chulak and Lantea. Each site has a gate, a DHD, a cartouche and a loot chest. Some sites also have a gate-keeper villager.",
+    "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.21.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Chevron 0.21.0",
+          "meta": "Chevron · v0.21.0 · released 2027-01-02",
+          "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.21.0",
+          "source": "CHANGELOG.md",
+          "text": "Chevron 0.21.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chevron 0.21.0",
+      "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.21.0",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-02T00:00:00.000Z",
+    "to": "2027-01-02T00:00:00.000Z"
+  }
+}

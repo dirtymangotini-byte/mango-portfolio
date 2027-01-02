@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02--stargate-mod--0.20.0",
+  "date": "2027-01-02",
+  "title": "Chevron 0.20.0: what's new",
+  "dek": "Chevron 0.20.0 is out.",
+  "kind": "updates",
+  "intro": "Chevron 0.20.0 is out.",
+  "article": [
+    "Chevron 0.20.0 is out.",
+    "Network model: galaxies (Milky Way, Pegasus, Ori Galaxy, Universe) and regions, with every world, generated world and gate placed in one. New GateNetwork resolves the galaxy and region of any dimension.",
+    "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.20.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Chevron 0.20.0",
+          "meta": "Chevron · v0.20.0 · released 2027-01-02",
+          "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.20.0",
+          "source": "CHANGELOG.md",
+          "text": "Chevron 0.20.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chevron 0.20.0",
+      "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.20.0",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-02T00:00:00.000Z",
+    "to": "2027-01-02T00:00:00.000Z"
+  }
+}

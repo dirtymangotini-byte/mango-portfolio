@@ -3,6 +3,708 @@ import type { Post } from './blog'
 
 export const bundledPosts: Post[] = [
   {
+    "slug": "2027-01-02--willow-period-tracker--2.6.0",
+    "date": "2027-01-02",
+    "title": "Willow Period Tracker 2.6.0: what's new",
+    "dek": "Willow Period Tracker 2.6.0 is out.",
+    "kind": "updates",
+    "intro": "Willow Period Tracker 2.6.0 is out.",
+    "article": [
+      "Willow Period Tracker 2.6.0 is out.",
+      "APK size: split per ABI (arm64-v8a and armeabi-v7a), R8 with full resource shrinking, debug symbols stripped, and unused resources removed. Release APK is about half the previous size.",
+      "Release notes: https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.6.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Willow Period Tracker 2.6.0",
+            "meta": "Willow Period Tracker · v2.6.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.6.0",
+            "source": "GitHub Releases",
+            "text": "Willow Period Tracker 2.6.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Willow Period Tracker 2.6.0",
+        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.6.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--willow-period-tracker--2.5.0",
+    "date": "2027-01-02",
+    "title": "Willow Period Tracker 2.5.0: what's new",
+    "dek": "Willow Period Tracker 2.5.0 is out.",
+    "kind": "updates",
+    "intro": "Willow Period Tracker 2.5.0 is out.",
+    "article": [
+      "Willow Period Tracker 2.5.0 is out.",
+      "The doctor report has date presets (last 3, 6 or 12 months, this year, custom) and opt-in section toggles for mood, sexual and intimacy, tests, plans, symptoms and cycles. The preview names what is left out and choices are not stored.",
+      "Release notes: https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.5.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Willow Period Tracker 2.5.0",
+            "meta": "Willow Period Tracker · v2.5.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.5.0",
+            "source": "GitHub Releases",
+            "text": "Willow Period Tracker 2.5.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Willow Period Tracker 2.5.0",
+        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.5.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--willow-period-tracker--2.4.0",
+    "date": "2027-01-02",
+    "title": "Willow Period Tracker 2.4.0: what's new",
+    "dek": "Willow Period Tracker 2.4.0 is out.",
+    "kind": "updates",
+    "intro": "Willow Period Tracker 2.4.0 is out.",
+    "article": [
+      "Willow Period Tracker 2.4.0 is out.",
+      "Perimenopause mode adds a 28-day tracking-burden snapshot across five symptom domains (hot flushes, sleep, mood, cycle and body), a six-window trend, plain observations with no stage or prediction, and a relief notebook.",
+      "Release notes: https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.4.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Willow Period Tracker 2.4.0",
+            "meta": "Willow Period Tracker · v2.4.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.4.0",
+            "source": "GitHub Releases",
+            "text": "Willow Period Tracker 2.4.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Willow Period Tracker 2.4.0",
+        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.4.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--willow-period-tracker--2.3.0",
+    "date": "2027-01-02",
+    "title": "Willow Period Tracker 2.3.0: what's new",
+    "dek": "Willow Period Tracker 2.3.0 is out.",
+    "kind": "updates",
+    "intro": "Willow Period Tracker 2.3.0 is out.",
+    "article": [
+      "Willow Period Tracker 2.3.0 is out.",
+      "The log now holds 32 symptoms (each with optional severity and an optional limited-my-routine flag), 14 moods, 9 discharge states in every mode, 12 intimacy events including drive levels, and period clots.",
+      "Release notes: https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.3.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Willow Period Tracker 2.3.0",
+            "meta": "Willow Period Tracker · v2.3.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.3.0",
+            "source": "GitHub Releases",
+            "text": "Willow Period Tracker 2.3.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Willow Period Tracker 2.3.0",
+        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.3.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--willow-period-tracker--2.2.0",
+    "date": "2027-01-02",
+    "title": "Willow Period Tracker 2.2.0: what's new",
+    "dek": "Willow Period Tracker 2.2.0 is out.",
+    "kind": "updates",
+    "intro": "Willow Period Tracker 2.2.0 is out.",
+    "article": [
+      "Willow Period Tracker 2.2.0 is out.",
+      "Trying to conceive now shows a TTC overview with today's fertility band, the test-plan date, temperature shift and OPK evidence lines, sex days in the estimated fertile window, and prenatal-vitamin days from the last 14 days.",
+      "Release notes: https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.2.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Willow Period Tracker 2.2.0",
+            "meta": "Willow Period Tracker · v2.2.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.2.0",
+            "source": "GitHub Releases",
+            "text": "Willow Period Tracker 2.2.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Willow Period Tracker 2.2.0",
+        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.2.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--willow-period-tracker--2.1.0",
+    "date": "2027-01-02",
+    "title": "Willow Period Tracker 2.1.0: what's new",
+    "dek": "Willow Period Tracker 2.1.0 is out.",
+    "kind": "updates",
+    "intro": "Willow Period Tracker 2.1.0 is out.",
+    "article": [
+      "Willow Period Tracker 2.1.0 is out.",
+      "The next-period forecast now uses the median of up to six cycles, and the range comes from how spread out those cycles are (1.4826 x MAD and the 80th-percentile residual, plus 2 days, between 2 and 14 days each side). Range-first wording stays the same.",
+      "Release notes: https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.1.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Willow Period Tracker 2.1.0",
+            "meta": "Willow Period Tracker · v2.1.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.1.0",
+            "source": "GitHub Releases",
+            "text": "Willow Period Tracker 2.1.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Willow Period Tracker 2.1.0",
+        "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.1.0",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--stargate-mod--0.27.0",
+    "date": "2027-01-02",
+    "title": "Chevron 0.27.0: what's new",
+    "dek": "Chevron 0.27.0 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.27.0 is out.",
+    "article": [
+      "Chevron 0.27.0 is out.",
+      "Follow-up bundle leftovers: the six follow-up bundles (first gate and discovery, gate building and looks, gate control and security, power and crystal industry, computer control and modpack links, gear and decor extras) were already shipped in v0.21.0 to v0.23.0. v0.27.0 adds the two optional pieces that were still missing.",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.27.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.27.0",
+            "meta": "Chevron · v0.27.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.27.0",
+            "source": "CHANGELOG.md",
+            "text": "Chevron 0.27.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.27.0",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.27.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--stargate-mod--0.26.0",
+    "date": "2027-01-02",
+    "title": "Chevron 0.26.0: what's new",
+    "dek": "Chevron 0.26.0 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.26.0 is out.",
+    "article": [
+      "Chevron 0.26.0 is out.",
+      "Gene trait (Gap 12): rare Ancient gene trait rolled once per player on first join or first gate use, stored on the player and copied on respawn. The Field Manual shows the plain gene line on every page. Craftable gene scanner reads a player in chat. Craftable gene therapy lets a non-carrier pass gene locks for 2:00 (2400 ticks), shows the remaining time and wears off; the tooltip states the 2:00",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.26.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.26.0",
+            "meta": "Chevron · v0.26.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.26.0",
+            "source": "CHANGELOG.md",
+            "text": "Chevron 0.26.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.26.0",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.26.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--stargate-mod--0.25.0",
+    "date": "2027-01-02",
+    "title": "Chevron 0.25.0: what's new",
+    "dek": "Chevron 0.25.0 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.25.0 is out.",
+    "article": [
+      "Chevron 0.25.0 is out.",
+      "Worlds, terrain profiles and skies (Gap 9): every existing world keeps its own biome sky and fog colours and gains its own dimension terrain setting. Abydos has a huge stepped pyramid and four tall spires, Chulak a temple arena, Lantea an ocean city platform built from Atlantis wall, floor and light blocks, Destiny long dark corridors under an End-dimension dark sky, and Celestis an Ori hall with",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.25.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.25.0",
+            "meta": "Chevron · v0.25.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.25.0",
+            "source": "CHANGELOG.md",
+            "text": "Chevron 0.25.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.25.0",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.25.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--stargate-mod--0.24.0",
+    "date": "2027-01-02",
+    "title": "Chevron 0.24.0: what's new",
+    "dek": "Chevron 0.24.0 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.24.0 is out.",
+    "article": [
+      "Chevron 0.24.0 is out.",
+      "Ships and vehicles through gates (Gap 14): any Chevron ship or another mod's vehicle (boats, minecarts, mod vehicles) with a player rider passes an open gate when its bounding box touches the event horizon; the ship and all riders arrive on the far side. Gate travel checks the destination shield and clears a landing area sized for the vehicle. New config: puddleJumperDhdRange (default 32),",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.24.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.24.0",
+            "meta": "Chevron · v0.24.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.24.0",
+            "source": "CHANGELOG.md",
+            "text": "Chevron 0.24.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.24.0",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.24.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--stargate-mod--0.23.0",
+    "date": "2027-01-02",
+    "title": "Chevron 0.23.0: what's new",
+    "dek": "Chevron 0.23.0 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.23.0 is out.",
+    "article": [
+      "Chevron 0.23.0 is out.",
+      "Iris tiers and heat (Gap 6): craftable Iris Emitter items in two tiers (iris_basic, iris_advanced). Use one on a Stargate to install or upgrade its iris. Tier 1 has a heat limit of 16 and burns out after a few moves; tier 2 holds 64. Each iris move adds heat, idle gates cool every second, and a burned-out iris opens fully and removes its tier. Iris openness is now a 0 to 15 value; a redstone",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.23.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.23.0",
+            "meta": "Chevron · v0.23.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.23.0",
+            "source": "CHANGELOG.md",
+            "text": "Chevron 0.23.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.23.0",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.23.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--stargate-mod--0.22.0",
+    "date": "2027-01-02",
+    "title": "Chevron 0.22.0: what's new",
+    "dek": "Chevron 0.22.0 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.22.0 is out.",
+    "article": [
+      "Chevron 0.22.0 is out.",
+      "Liquid naquadah fluid: a new liquid naquadah fluid source and flowing block, a liquid naquadah bucket item, and a Liquidizer machine that turns raw naquadah into 250 mB liquid every 40 ticks. The Liquidizer tank holds 4000 mB and accepts or fills buckets.",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.22.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.22.0",
+            "meta": "Chevron · v0.22.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.22.0",
+            "source": "CHANGELOG.md",
+            "text": "Chevron 0.22.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.22.0",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.22.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--stargate-mod--0.21.0",
+    "date": "2027-01-02",
+    "title": "Chevron 0.21.0: what's new",
+    "dek": "Chevron 0.21.0 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.21.0 is out.",
+    "article": [
+      "Chevron 0.21.0 is out.",
+      "World gate sites: buried and pedestal gate sites spawn rarely (about one site in 180 chunks) in the Overworld, Abydos, Chulak and Lantea. Each site has a gate, a DHD, a cartouche and a loot chest. Some sites also have a gate-keeper villager.",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.21.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.21.0",
+            "meta": "Chevron · v0.21.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.21.0",
+            "source": "CHANGELOG.md",
+            "text": "Chevron 0.21.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.21.0",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.21.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--stargate-mod--0.20.0",
+    "date": "2027-01-02",
+    "title": "Chevron 0.20.0: what's new",
+    "dek": "Chevron 0.20.0 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.20.0 is out.",
+    "article": [
+      "Chevron 0.20.0 is out.",
+      "Network model: galaxies (Milky Way, Pegasus, Ori Galaxy, Universe) and regions, with every world, generated world and gate placed in one. New GateNetwork resolves the galaxy and region of any dimension.",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.20.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.20.0",
+            "meta": "Chevron · v0.20.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.20.0",
+            "source": "CHANGELOG.md",
+            "text": "Chevron 0.20.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.20.0",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.20.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--stargate-mod--0.19.0",
+    "date": "2027-01-02",
+    "title": "Chevron 0.19.0: what's new",
+    "dek": "Chevron 0.19.0 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.19.0 is out.",
+    "article": [
+      "Chevron 0.19.0 is out.",
+      "Planet discovery: show worlds now start unknown and the Address Book lists a world only after the player finds its address or dials it. Players can type any address by hand on the DHD: a show address travels there at once, and any other valid address dials a generated world. Show addresses are hardcoded from the TV show (GateAddresses.SHOW_WORLDS, nine worlds).",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.19.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.19.0",
+            "meta": "Chevron · v0.19.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.19.0",
+            "source": "CHANGELOG.md",
+            "text": "Chevron 0.19.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.19.0",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.19.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--stargate-mod--0.18.1",
+    "date": "2027-01-02",
+    "title": "Chevron 0.18.1: what's new",
+    "dek": "Chevron 0.18.1 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.18.1 is out.",
+    "article": [
+      "Chevron 0.18.1 is out.",
+      "Destination gate now opens when its chunk is not loaded: when a wormhole opens, the source gate keeps the destination gate's chunk loaded until the wormhole closes. The destination gate now ticks through incoming, opening and active on its own, so normal gate travel works without /chevron tp. The forced-chunk state saves with the gate and is released when the gate closes or is broken.",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.18.1"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.18.1",
+            "meta": "Chevron · v0.18.1 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.18.1",
+            "source": "CHANGELOG.md",
+            "text": "Chevron 0.18.1 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.18.1",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.18.1",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--stargate-mod--0.18.0",
+    "date": "2027-01-02",
+    "title": "Chevron 0.18.0: what's new",
+    "dek": "Chevron 0.18.0 is out.",
+    "kind": "updates",
+    "intro": "Chevron 0.18.0 is out.",
+    "article": [
+      "Chevron 0.18.0 is out.",
+      "MALP remote: new malp_remote item. Right-click a MALP to link it. Use to open a control screen (Forward, Back, Turn left, Turn right, Stop, Scan). Sneak + use scans the linked MALP and prints health, position, world, blocks around it and light level to chat. Recipe uses iron, gold, control crystal and redstone.",
+      "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.18.0"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Chevron 0.18.0",
+            "meta": "Chevron · v0.18.0 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.18.0",
+            "source": "CHANGELOG.md",
+            "text": "Chevron 0.18.0 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chevron 0.18.0",
+        "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.18.0",
+        "source": "CHANGELOG.md"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
+    "slug": "2027-01-02--slingshot-launcher--2.0.46",
+    "date": "2027-01-02",
+    "title": "Slingshot 2.0.46: what's new",
+    "dek": "Slingshot 2.0.46 is out.",
+    "kind": "updates",
+    "intro": "Slingshot 2.0.46 is out.",
+    "article": [
+      "Slingshot 2.0.46 is out.",
+      "Placement selection (#99): the Placement screen now lets you pick any tab, including Default, category tabs and custom tabs, and the chosen tab and folder show as selected. Tapping a category tab moves the app to that category tab, tapping Default takes it out of custom tabs and folders, and folders inside the chosen tab are listed and selectable. The Work profile tab is left out because a normal",
+      "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.46"
+    ],
+    "sections": [
+      {
+        "heading": "What’s new",
+        "intro": "What changed in this version.",
+        "items": [
+          {
+            "title": "Slingshot 2.0.46",
+            "meta": "Slingshot · v2.0.46 · released 2027-01-02",
+            "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.46",
+            "source": "GitHub Releases",
+            "text": "Slingshot 2.0.46 is out.",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slingshot 2.0.46",
+        "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.46",
+        "source": "GitHub Releases"
+      }
+    ],
+    "generated": "auto",
+    "model": "none",
+    "synthesis": "rule-based"
+  },
+  {
     "slug": "2027-01-01--stargate-mod--0.17.1",
     "date": "2027-01-01",
     "title": "Chevron 0.17.1: what's new",

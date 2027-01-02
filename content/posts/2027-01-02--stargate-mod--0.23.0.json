@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02--stargate-mod--0.23.0",
+  "date": "2027-01-02",
+  "title": "Chevron 0.23.0: what's new",
+  "dek": "Chevron 0.23.0 is out.",
+  "kind": "updates",
+  "intro": "Chevron 0.23.0 is out.",
+  "article": [
+    "Chevron 0.23.0 is out.",
+    "Iris tiers and heat (Gap 6): craftable Iris Emitter items in two tiers (iris_basic, iris_advanced). Use one on a Stargate to install or upgrade its iris. Tier 1 has a heat limit of 16 and burns out after a few moves; tier 2 holds 64. Each iris move adds heat, idle gates cool every second, and a burned-out iris opens fully and removes its tier. Iris openness is now a 0 to 15 value; a redstone",
+    "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.23.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Chevron 0.23.0",
+          "meta": "Chevron · v0.23.0 · released 2027-01-02",
+          "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.23.0",
+          "source": "CHANGELOG.md",
+          "text": "Chevron 0.23.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chevron 0.23.0",
+      "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.23.0",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-02T00:00:00.000Z",
+    "to": "2027-01-02T00:00:00.000Z"
+  }
+}

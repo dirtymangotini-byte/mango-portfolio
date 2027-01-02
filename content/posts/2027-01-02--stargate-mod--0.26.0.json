@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02--stargate-mod--0.26.0",
+  "date": "2027-01-02",
+  "title": "Chevron 0.26.0: what's new",
+  "dek": "Chevron 0.26.0 is out.",
+  "kind": "updates",
+  "intro": "Chevron 0.26.0 is out.",
+  "article": [
+    "Chevron 0.26.0 is out.",
+    "Gene trait (Gap 12): rare Ancient gene trait rolled once per player on first join or first gate use, stored on the player and copied on respawn. The Field Manual shows the plain gene line on every page. Craftable gene scanner reads a player in chat. Craftable gene therapy lets a non-carrier pass gene locks for 2:00 (2400 ticks), shows the remaining time and wears off; the tooltip states the 2:00",
+    "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.26.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Chevron 0.26.0",
+          "meta": "Chevron · v0.26.0 · released 2027-01-02",
+          "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.26.0",
+          "source": "CHANGELOG.md",
+          "text": "Chevron 0.26.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chevron 0.26.0",
+      "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.26.0",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-02T00:00:00.000Z",
+    "to": "2027-01-02T00:00:00.000Z"
+  }
+}

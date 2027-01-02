@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02--willow-period-tracker--2.5.0",
+  "date": "2027-01-02",
+  "title": "Willow Period Tracker 2.5.0: what's new",
+  "dek": "Willow Period Tracker 2.5.0 is out.",
+  "kind": "updates",
+  "intro": "Willow Period Tracker 2.5.0 is out.",
+  "article": [
+    "Willow Period Tracker 2.5.0 is out.",
+    "The doctor report has date presets (last 3, 6 or 12 months, this year, custom) and opt-in section toggles for mood, sexual and intimacy, tests, plans, symptoms and cycles. The preview names what is left out and choices are not stored.",
+    "Release notes: https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.5.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Willow Period Tracker 2.5.0",
+          "meta": "Willow Period Tracker · v2.5.0 · released 2027-01-02",
+          "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.5.0",
+          "source": "GitHub Releases",
+          "text": "Willow Period Tracker 2.5.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Willow Period Tracker 2.5.0",
+      "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.5.0",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-02T00:00:00.000Z",
+    "to": "2027-01-02T00:00:00.000Z"
+  }
+}

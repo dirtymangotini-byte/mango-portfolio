@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02--stargate-mod--0.27.0",
+  "date": "2027-01-02",
+  "title": "Chevron 0.27.0: what's new",
+  "dek": "Chevron 0.27.0 is out.",
+  "kind": "updates",
+  "intro": "Chevron 0.27.0 is out.",
+  "article": [
+    "Chevron 0.27.0 is out.",
+    "Follow-up bundle leftovers: the six follow-up bundles (first gate and discovery, gate building and looks, gate control and security, power and crystal industry, computer control and modpack links, gear and decor extras) were already shipped in v0.21.0 to v0.23.0. v0.27.0 adds the two optional pieces that were still missing.",
+    "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.27.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Chevron 0.27.0",
+          "meta": "Chevron · v0.27.0 · released 2027-01-02",
+          "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.27.0",
+          "source": "CHANGELOG.md",
+          "text": "Chevron 0.27.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chevron 0.27.0",
+      "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.27.0",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-02T00:00:00.000Z",
+    "to": "2027-01-02T00:00:00.000Z"
+  }
+}

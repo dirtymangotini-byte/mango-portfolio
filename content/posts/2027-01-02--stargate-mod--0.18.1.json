@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02--stargate-mod--0.18.1",
+  "date": "2027-01-02",
+  "title": "Chevron 0.18.1: what's new",
+  "dek": "Chevron 0.18.1 is out.",
+  "kind": "updates",
+  "intro": "Chevron 0.18.1 is out.",
+  "article": [
+    "Chevron 0.18.1 is out.",
+    "Destination gate now opens when its chunk is not loaded: when a wormhole opens, the source gate keeps the destination gate's chunk loaded until the wormhole closes. The destination gate now ticks through incoming, opening and active on its own, so normal gate travel works without /chevron tp. The forced-chunk state saves with the gate and is released when the gate closes or is broken.",
+    "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.18.1"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Chevron 0.18.1",
+          "meta": "Chevron · v0.18.1 · released 2027-01-02",
+          "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.18.1",
+          "source": "CHANGELOG.md",
+          "text": "Chevron 0.18.1 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chevron 0.18.1",
+      "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.18.1",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-02T00:00:00.000Z",
+    "to": "2027-01-02T00:00:00.000Z"
+  }
+}

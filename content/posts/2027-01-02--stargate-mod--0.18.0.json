@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02--stargate-mod--0.18.0",
+  "date": "2027-01-02",
+  "title": "Chevron 0.18.0: what's new",
+  "dek": "Chevron 0.18.0 is out.",
+  "kind": "updates",
+  "intro": "Chevron 0.18.0 is out.",
+  "article": [
+    "Chevron 0.18.0 is out.",
+    "MALP remote: new malp_remote item. Right-click a MALP to link it. Use to open a control screen (Forward, Back, Turn left, Turn right, Stop, Scan). Sneak + use scans the linked MALP and prints health, position, world, blocks around it and light level to chat. Recipe uses iron, gold, control crystal and redstone.",
+    "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.18.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Chevron 0.18.0",
+          "meta": "Chevron · v0.18.0 · released 2027-01-02",
+          "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.18.0",
+          "source": "CHANGELOG.md",
+          "text": "Chevron 0.18.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chevron 0.18.0",
+      "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.18.0",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-02T00:00:00.000Z",
+    "to": "2027-01-02T00:00:00.000Z"
+  }
+}

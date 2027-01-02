@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02--slingshot-launcher--2.0.46",
+  "date": "2027-01-02",
+  "title": "Slingshot 2.0.46: what's new",
+  "dek": "Slingshot 2.0.46 is out.",
+  "kind": "updates",
+  "intro": "Slingshot 2.0.46 is out.",
+  "article": [
+    "Slingshot 2.0.46 is out.",
+    "Placement selection (#99): the Placement screen now lets you pick any tab, including Default, category tabs and custom tabs, and the chosen tab and folder show as selected. Tapping a category tab moves the app to that category tab, tapping Default takes it out of custom tabs and folders, and folders inside the chosen tab are listed and selectable. The Work profile tab is left out because a normal",
+    "Release notes: https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.46"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Slingshot 2.0.46",
+          "meta": "Slingshot · v2.0.46 · released 2027-01-02",
+          "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.46",
+          "source": "GitHub Releases",
+          "text": "Slingshot 2.0.46 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slingshot 2.0.46",
+      "url": "https://github.com/dirtymangotini-byte/slingshot-launcher/releases/tag/v2.0.46",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-02T00:00:00.000Z",
+    "to": "2027-01-02T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02--willow-period-tracker--2.3.0",
+  "date": "2027-01-02",
+  "title": "Willow Period Tracker 2.3.0: what's new",
+  "dek": "Willow Period Tracker 2.3.0 is out.",
+  "kind": "updates",
+  "intro": "Willow Period Tracker 2.3.0 is out.",
+  "article": [
+    "Willow Period Tracker 2.3.0 is out.",
+    "The log now holds 32 symptoms (each with optional severity and an optional limited-my-routine flag), 14 moods, 9 discharge states in every mode, 12 intimacy events including drive levels, and period clots.",
+    "Release notes: https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.3.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Willow Period Tracker 2.3.0",
+          "meta": "Willow Period Tracker · v2.3.0 · released 2027-01-02",
+          "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.3.0",
+          "source": "GitHub Releases",
+          "text": "Willow Period Tracker 2.3.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Willow Period Tracker 2.3.0",
+      "url": "https://github.com/dirtymangotini-byte/willow-period-tracker/releases/tag/v2.3.0",
+      "source": "GitHub Releases"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-02T00:00:00.000Z",
+    "to": "2027-01-02T00:00:00.000Z"
+  }
+}

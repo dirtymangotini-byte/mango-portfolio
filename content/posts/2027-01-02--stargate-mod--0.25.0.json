@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02--stargate-mod--0.25.0",
+  "date": "2027-01-02",
+  "title": "Chevron 0.25.0: what's new",
+  "dek": "Chevron 0.25.0 is out.",
+  "kind": "updates",
+  "intro": "Chevron 0.25.0 is out.",
+  "article": [
+    "Chevron 0.25.0 is out.",
+    "Worlds, terrain profiles and skies (Gap 9): every existing world keeps its own biome sky and fog colours and gains its own dimension terrain setting. Abydos has a huge stepped pyramid and four tall spires, Chulak a temple arena, Lantea an ocean city platform built from Atlantis wall, floor and light blocks, Destiny long dark corridors under an End-dimension dark sky, and Celestis an Ori hall with",
+    "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.25.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Chevron 0.25.0",
+          "meta": "Chevron · v0.25.0 · released 2027-01-02",
+          "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.25.0",
+          "source": "CHANGELOG.md",
+          "text": "Chevron 0.25.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chevron 0.25.0",
+      "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.25.0",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-02T00:00:00.000Z",
+    "to": "2027-01-02T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "2027-01-02--stargate-mod--0.22.0",
+  "date": "2027-01-02",
+  "title": "Chevron 0.22.0: what's new",
+  "dek": "Chevron 0.22.0 is out.",
+  "kind": "updates",
+  "intro": "Chevron 0.22.0 is out.",
+  "article": [
+    "Chevron 0.22.0 is out.",
+    "Liquid naquadah fluid: a new liquid naquadah fluid source and flowing block, a liquid naquadah bucket item, and a Liquidizer machine that turns raw naquadah into 250 mB liquid every 40 ticks. The Liquidizer tank holds 4000 mB and accepts or fills buckets.",
+    "Release notes: https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.22.0"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new",
+      "intro": "What changed in this version.",
+      "items": [
+        {
+          "title": "Chevron 0.22.0",
+          "meta": "Chevron · v0.22.0 · released 2027-01-02",
+          "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.22.0",
+          "source": "CHANGELOG.md",
+          "text": "Chevron 0.22.0 is out.",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chevron 0.22.0",
+      "url": "https://github.com/dirtymangotini-byte/stargate-mod/releases/tag/v0.22.0",
+      "source": "CHANGELOG.md"
+    }
+  ],
+  "generated": "auto",
+  "model": "none",
+  "synthesis": "rule-based",
+  "window": {
+    "from": "2027-01-02T00:00:00.000Z",
+    "to": "2027-01-02T00:00:00.000Z"
+  }
+}
